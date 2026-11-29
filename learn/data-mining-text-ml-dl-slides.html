@@ -291,9 +291,37 @@ td{font-size:13.5px;padding:10px 10px;line-height:1.45}
   line-height:1.68;
 }
 
+/* ===== 음성 대본 듣기 — 현재 슬라이드의 script-note를 읽어주는 패널 ===== */
+.voice-dock{
+  position:fixed; right:18px; bottom:72px; z-index:30;
+  background:#fff; border:1px solid #d8dee8; border-radius:16px;
+  box-shadow:0 10px 28px rgba(15,23,42,.14);
+  padding:10px 12px; display:flex; align-items:center; gap:8px;
+  font-size:12.5px; color:#334155;
+}
+.voice-dock button{
+  border:0; background:#1f3b64; color:#fff; border-radius:9px;
+  padding:8px 12px; font-weight:800; font-size:13px; cursor:pointer;
+}
+.voice-dock button:disabled{opacity:.4;cursor:default}
+.voice-dock .vd-rate{display:flex;align-items:center;gap:5px}
+.voice-dock input[type=range]{width:64px;accent-color:#1f3b64}
+.voice-dock .vd-status{min-width:58px;color:#64748b}
+@media(max-width:900px){
+  .voice-dock{left:10px;right:10px;bottom:64px;font-size:11.5px}
+  .voice-dock .vd-rate input{width:48px}
+}
+@media print{.voice-dock{display:none!important}}
+
 </style>
 </head>
 <body>
+<div class="voice-dock" role="region" aria-label="현재 장 대본 음성으로 듣기">
+  <button type="button" id="vdPlay">🔊 대본 듣기</button>
+  <button type="button" id="vdStop" disabled>■ 정지</button>
+  <span class="vd-rate"><label for="vdRate">속도</label><input type="range" id="vdRate" min="0.75" max="2" step="0.25" value="1.5"><span id="vdRateLabel">1.5x</span></span>
+  <span class="vd-status" id="vdStatus"></span>
+</div>
 <div class="deck">
 <section class="slide active">
 <div class="slide-header">
@@ -1022,6 +1050,7 @@ function syncTopNav(){
 
 function show(i){
   idx=Math.max(0,Math.min(slides.length-1,i));
+  if(window.stopVoice) window.stopVoice();
   slides.forEach((s,j)=>s.classList.toggle('active',j===idx));
   [...dots.children].forEach((d,j)=>d.classList.toggle('active',j===idx));
   now.textContent=idx+1;
@@ -1056,6 +1085,54 @@ function answer(btn,isCorrect,id){
 
 syncTopNav();
 show(0);
+
+/* ===== 음성 대본 듣기 ===== */
+(function(){
+  const synth=window.speechSynthesis;
+  const playBtn=document.getElementById('vdPlay');
+  const stopBtn=document.getElementById('vdStop');
+  const rateInput=document.getElementById('vdRate');
+  const rateLabel=document.getElementById('vdRateLabel');
+  const status=document.getElementById('vdStatus');
+  let rate=1.5, koVoice=null;
+  function pickVoice(){
+    const vs=synth.getVoices().filter(v=>/^ko/i.test(v.lang));
+    koVoice=vs.sort((a,b)=>Number(/google/i.test(b.name))-Number(/google/i.test(a.name)))[0]||null;
+  }
+  if(synth){
+    pickVoice();
+    synth.addEventListener('voiceschanged',pickVoice);
+  }else{
+    playBtn.disabled=true;
+    status.textContent='음성 미지원';
+  }
+  rateInput.addEventListener('input',()=>{
+    rate=Number(rateInput.value);
+    rateLabel.textContent=rate+'x';
+  });
+  window.stopVoice=function(){
+    if(synth) synth.cancel();
+    playBtn.disabled=false;
+    stopBtn.disabled=true;
+    status.textContent='';
+  };
+  playBtn.onclick=()=>{
+    if(!synth) return;
+    synth.cancel();
+    const note=slides[idx].querySelector('.script-note');
+    const text=note?note.textContent.trim():'';
+    if(!text){status.textContent='대본 없음';return}
+    const u=new SpeechSynthesisUtterance(text);
+    u.lang='ko-KR'; u.rate=rate;
+    if(koVoice) u.voice=koVoice;
+    u.onstart=()=>{playBtn.disabled=true;stopBtn.disabled=false;status.textContent=(idx+1)+'장 읽는 중…'};
+    u.onend=()=>{playBtn.disabled=false;stopBtn.disabled=true;status.textContent=''};
+    u.onerror=()=>{playBtn.disabled=false;stopBtn.disabled=true;status.textContent='재생 오류'};
+    synth.speak(u);
+  };
+  stopBtn.onclick=()=>window.stopVoice();
+  window.addEventListener('pagehide',()=>{if(synth)synth.cancel()});
+})();
 </script>
 </body>
 </html>
