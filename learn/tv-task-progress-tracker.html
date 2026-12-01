@@ -95,27 +95,28 @@ const submissions = [
 ];
 const weeks = Object.fromEntries(submissions.filter(item=>item.title).map(item=>[item.week,item]));
 const roundSubmissions = [
-  {name:'서용주',sid:'20241332',marks:['✓','✓','✓','✓']},
-  {name:'고은서',sid:'20240261',marks:['✓','✓','✓','X']},
-  {name:'이영훈',sid:'20190067',marks:['✓','✓','✓','✓']},
-  {name:'김대호',sid:'20230032',marks:['✓','X','X','X']},
-  {name:'김한철',sid:'20210044',marks:['✓','✓','✓','✓']},
-  {name:'차진희',sid:'20231054',marks:['✓','✓','✓','✓']},
-  {name:'김다애',sid:'20240262',marks:['✓','✓','✓','X']},
-  {name:'박상준',sid:'20210664',marks:['✓','✓','✓','✓']},
-  {name:'임준혁',sid:'20211045',marks:['✓','✓','✓','✓']},
-  {name:'박준영',sid:'20200065',marks:['✓','✓','✓','✓']},
-  {name:'김재윤',sid:'20230034',marks:['X','X','X','X']},
-  {name:'김준호',sid:'20230035',marks:['X','X','X','X']},
-  {name:'김현민',sid:'20210045',marks:['✓','X','✓','✓']}
+  {name:'서용주',sid:'20241332',marks:['✓','✓','✓','✓','✓']},
+  {name:'고은서',sid:'20240261',marks:['✓','✓','✓','X','X']},
+  {name:'이영훈',sid:'20190067',marks:['✓','✓','✓','✓','✓']},
+  {name:'김대호',sid:'20230032',marks:['✓','X','X','X','X']},
+  {name:'김한철',sid:'20210044',marks:['✓','✓','✓','✓','✓']},
+  {name:'차진희',sid:'20231054',marks:['✓','✓','✓','✓','X']},
+  {name:'김다애',sid:'20240262',marks:['✓','✓','✓','X','X']},
+  {name:'박상준',sid:'20210664',marks:['✓','✓','✓','✓','✓']},
+  {name:'임준혁',sid:'20211045',marks:['✓','✓','✓','✓','✓']},
+  {name:'박준영',sid:'20200065',marks:['✓','✓','✓','✓','✓']},
+  {name:'김재윤',sid:'20230034',marks:['X','X','X','X','X']},
+  {name:'김준호',sid:'20230035',marks:['X','X','X','X','X']},
+  {name:'김현민',sid:'20210045',marks:['✓','X','✓','✓','✓']}
 ].map(s=>({...s,count:s.marks.filter(m=>m!=='X').length}));
 const roundWatchlist = [
-  ['김재윤 · 김준호','0/4','전 차수 미제출'],
-  ['김대호','1/4','2~4차 연속 미제출'],
-  ['고은서 · 김다애','3/4','4차 과제 미제출'],
-  ['김현민','3/4','2차 과제 미제출 (1차는 이메일로 제출 확인됨)']
+  ['김재윤 · 김준호','0/5','전 차수 미제출'],
+  ['김대호','1/5','2~5차 연속 미제출'],
+  ['고은서 · 김다애','3/5','4~5차 연속 미제출'],
+  ['차진희','4/5','5차 과제 미제출'],
+  ['김현민','4/5','2차 과제 미제출 (1차는 이메일로 제출 확인됨)']
 ];
-const upcomingRounds = ['5차','6차','7차','최종'];
+const upcomingRounds = ['6차','7차','최종'];
 const forms = [
   ['3-1',12,'상품·서비스·인프라 개발','고객문제와 연결한 개발 산출물, 시제품·시범 운영, 단계별 검증·완성 기준'],
   ['3-2',12,'홍보 및 판로개척','타깃별 채널과 콘텐츠, 홍보 일정, 예약·결제 경로, 전환 지표'],
@@ -133,7 +134,7 @@ const forms = [
 const formBy = Object.fromEntries(forms.map(f=>[f.code,f]));
 const guideLink = 'https://chatgpt.com/library?file_id=libfile_fc2382b6129c81919f62a71d6af22ad0&account_id=personal';
 const legacyLink = 'https://chatgpt.com/library?file_id=libfile_439a411241ac8191bae040ed553a1e85&account_id=personal';
-const views = {submissions:['flag','1~4차 제출 현황'],board:['board','전체 현황'],schedule:['calendar','제출 일정'],student:['users','학생별 상세'],weekly:['calendar','주차별 점검'],priority:['flag','지도 우선순위'],guide:['book','작성지도'],data:['folder','자료·백업']};
+const views = {submissions:['flag','1~5차 제출 현황'],board:['board','전체 현황'],schedule:['calendar','제출 일정'],student:['users','학생별 상세'],weekly:['calendar','주차별 점검'],priority:['flag','지도 우선순위'],guide:['book','작성지도'],data:['folder','자료·백업']};
 const blank = () => ({version:1,revision:0,students:[],tasks:{},docs:[],logs:[]});
 const freshTask = () => ({status:'check',basis:'',done:'',gaps:'',risk:'',next:'',gapsResolved:false,riskResolved:false,resolved:[]});
 let db, actual = blank(), example = null, demo = false, writing = false;
@@ -315,33 +316,33 @@ function schedulePage(){
     '<thead><tr><th scope="col">회차</th><th scope="col">주차·수업일</th><th scope="col">제출 기한</th><th scope="col">작성 범위</th></tr></thead><tbody>'+scheduleRows(submissions)+'</tbody></table></div></section>';
 }
 function submissionsPage(){
-  const upcoming=submissions.filter(item=>['3차','4차','5차','6차','7차','최종'].includes(item.round));
-  return head('1~4차 제출 현황','제출된 과제의 실제 체크 결과와, 앞으로 남은 제출 일정을 한 화면에서 봅니다.','',  '2026년 2학기 · 경국대학교')+
-    '<section class="panel" id="upcoming-schedule">'+panelHead('남은 제출 일정 · 3차~최종',submissionRule,btn('1차~최종 전체 일정','go',{style:'small',data:{view:'schedule'}}))+
+  const upcoming=submissions.filter(item=>['6차','7차','최종'].includes(item.round));
+  return head('1~5차 제출 현황','제출된 과제의 실제 체크 결과와, 앞으로 남은 제출 일정을 한 화면에서 봅니다.','',  '2026년 2학기 · 경국대학교')+
+    '<section class="panel" id="upcoming-schedule">'+panelHead('남은 제출 일정 · 6차~최종',submissionRule,btn('1차~최종 전체 일정','go',{style:'small',data:{view:'schedule'}}))+
     '<div class="schedule-wrap" tabindex="0" role="region" aria-label="남은 제출 일정"><table class="schedule-table">'+
     '<thead><tr><th scope="col">회차</th><th scope="col">주차·수업일</th><th scope="col">제출 기한</th><th scope="col">작성 범위</th></tr></thead><tbody>'+scheduleRows(upcoming)+'</tbody></table></div></section>'+
     submissionReportPanel();
 }
 function submissionReportPanel(){
-  const totals=[0,1,2,3].map(i=>roundSubmissions.filter(r=>r.marks[i]!=='X').length);
-  const metricCards=['1차*','2차','3차','4차'].map((label,i)=>'<div class="metric"><span class="metric-title">'+label+'</span><strong>'+totals[i]+'</strong><small>미제출 '+(roundSubmissions.length-totals[i])+'명</small></div>').join('');
+  const totals=[0,1,2,3,4].map(i=>roundSubmissions.filter(r=>r.marks[i]!=='X').length);
+  const metricCards=['1차*','2차','3차','4차','5차'].map((label,i)=>'<div class="metric"><span class="metric-title">'+label+'</span><strong>'+totals[i]+'</strong><small>미제출 '+(roundSubmissions.length-totals[i])+'명</small></div>').join('');
   const markCell=(m)=>'<td class="rsub-'+(m==='✓'?'ok':m==='X'?'no':'q')+'">'+m+'</td>';
   const dueByRound=Object.fromEntries(submissions.map(s=>[s.round,s.due]));
   const upcomingHeadCells=upcomingRounds.map(r=>'<th scope="col" title="'+h(dueByRound[r]||'')+'">'+h(r)+'</th>').join('');
   const upcomingCell='<td class="rsub-pending" title="아직 마감 전">–</td>'.repeat(upcomingRounds.length);
-  const rows=roundSubmissions.map(r=>'<tr><th scope="row">'+h(r.name)+'<small class="muted">'+h(r.sid)+'</small></th>'+r.marks.map(markCell).join('')+upcomingCell+'<td><b>'+r.count+'</b>/4</td></tr>').join('');
+  const rows=roundSubmissions.map(r=>'<tr><th scope="row">'+h(r.name)+'<small class="muted">'+h(r.sid)+'</small></th>'+r.marks.map(markCell).join('')+upcomingCell+'<td><b>'+r.count+'</b>/5</td></tr>').join('');
   const watch=roundWatchlist.map(([name,ratio,note])=>'<tr><th scope="row">'+h(name)+'</th><td>'+h(ratio)+'</td><td>'+h(note)+'</td></tr>').join('');
   return '<section class="panel" id="submission-report">'+panelHead('학생별 1~최종 통합 제출표','체크 ✓ 제출 · X 미제출 · – 아직 마감 전 · 전체 '+roundSubmissions.length+'명')+
     '<div class="metrics" style="padding:0 20px 14px">'+metricCards+'</div>'+
     '<div class="schedule-wrap" tabindex="0" role="region" aria-label="학생별 1~최종 제출표"><table class="schedule-table rsub-table">'+
-    '<thead><tr><th scope="col">학생</th><th scope="col">1차*</th><th scope="col">2차</th><th scope="col">3차</th><th scope="col">4차</th>'+upcomingHeadCells+'<th scope="col">제출</th></tr></thead><tbody>'+rows+'</tbody></table></div>'+
-    '<p class="footnote" style="padding:0 20px 16px">* 1차는 자료에 차수가 명시되지 않아 기존 2·3·4차와 구분되는 과제로 잠정 분류했습니다. 5차~최종은 아직 마감 전이라 제출 여부가 비어 있습니다(제출 n/4는 1~4차 기준).</p></section>'+
+    '<thead><tr><th scope="col">학생</th><th scope="col">1차*</th><th scope="col">2차</th><th scope="col">3차</th><th scope="col">4차</th><th scope="col">5차</th>'+upcomingHeadCells+'<th scope="col">제출</th></tr></thead><tbody>'+rows+'</tbody></table></div>'+
+    '<p class="footnote" style="padding:0 20px 16px">* 1차는 자료에 차수가 명시되지 않아 기존 2·3·4차와 구분되는 과제로 잠정 분류했습니다. 5차는 "3-3,3-4.hwp" 제출로 집계(표절률과 무관하게 정상제출 여부만 반영 · 채점은 별도). 6차~최종은 아직 마감 전이라 제출 여부가 비어 있습니다(제출 n/5는 1~5차 기준).</p></section>'+
     '<section class="panel">'+panelHead('과제 관리에서 특히 확인할 학생')+
     '<div class="schedule-wrap"><table class="schedule-table"><thead><tr><th scope="col">학생</th><th scope="col">제출 이력</th><th scope="col">관리 사항</th></tr></thead><tbody>'+watch+'</tbody></table></div></section>'+
     '<section class="panel">'+panelHead('점수 기록의 특이사항')+
     '<div style="display:grid;gap:10px;padding:0 20px 18px">'+
     '<div class="callout">김현민(20210045)의 1차 제출이 "미제출"로 집계돼 있었는데, 교수자 확인 결과 <b>이메일로 직접 제출</b>한 것으로 확인되어 제출로 정정했습니다 — 점수 1점/1점 기록과도 일치합니다. 이메일 제출은 공식 제출 경로(LMS 등)에 자동 집계되지 않으니, 비슷한 사례가 더 있는지 확인이 필요합니다.</div>'+
-    '<p class="footnote">4개 차수 제출 건수는 총 38건/52건(73.1%)입니다.</p></div></section>';
+    '<p class="footnote">5개 차수 제출 건수는 총 45건/65건(69.2%)입니다.</p></div></section>';
 }
 function roadmap(){
   return '<section class="panel">'+panelHead('12~15주차 작성 흐름','주차를 선택하면 해당 양식만 표시합니다.',btn('작성지도 보기','go',{style:'small',data:{view:'guide'}}))+'<div class="roadmap">'+Object.entries(weeks).map(([w,d])=>'<button class="road-card" type="button" data-action="filter-week" data-week="'+w+'"><span class="eyebrow">'+w+'주차 · '+d.round+'</span><b>'+d.title+'</b><small>'+d.short+'</small><small>'+d.classDay+' · 제출 '+d.due+'</small></button>').join('')+'</div></section>';
