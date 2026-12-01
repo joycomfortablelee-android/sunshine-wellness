@@ -1452,6 +1452,21 @@
     .learn-article a.shine-it { position: relative; overflow: hidden; }
     .learn-article a.shine-it::after { content: ""; position: absolute; top: 0; bottom: 0; left: -60%; width: 40%; background: linear-gradient(100deg, transparent, rgba(255,255,255,.85), transparent); transform: skewX(-20deg); animation: shine-sweep 2.8s ease-in-out infinite; pointer-events: none; }
     @media (prefers-reduced-motion: reduce) { .learn-article a.shine-it::after { animation: none; } }
+    /* 머신러닝 vs 데이터마이닝 — 공간절약형 VS 카드 (2026-12-01) */
+    .learn-article .vswrap{position:relative;margin:14px 0 4px}
+    .learn-article .vsgrid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+    .learn-article .vscol{border:1px solid #dce5ee;border-radius:12px;padding:12px;background:#fbfcfe;min-width:0}
+    .learn-article .vsroot{background:#193b59;color:#fff;border-radius:10px;text-align:center;padding:10px;font-weight:800;font-size:13px;margin-bottom:9px}
+    .learn-article .vsroot .ri{display:block;font-size:24px;line-height:1;margin-bottom:2px}
+    .learn-article .vsroot small{display:block;font-weight:400;color:#c9dded;font-size:11px;margin-top:2px}
+    .learn-article .vsbadge{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:38px;height:38px;border-radius:50%;background:#183652;color:#fff;display:flex;align-items:center;justify-content:center;font-weight:900;font-size:12px;box-shadow:0 3px 10px rgba(27,55,80,.3);z-index:2}
+    .learn-article .vs-chiprow{display:flex;flex-direction:column;gap:7px}
+    .learn-article .vs-chip{display:flex;align-items:flex-start;gap:9px;border:1px solid #dce5ee;border-radius:9px;padding:8px 10px;background:#fff}
+    .learn-article .vs-chip .ci{font-size:20px;flex:0 0 auto;line-height:1.3}
+    .learn-article .vs-chip .ct{min-width:0}
+    .learn-article .vs-chip .ct b{display:block;font-size:12.5px;color:#172739}
+    .learn-article .vs-chip .ct span{display:block;font-size:11px;color:#62748a;line-height:1.45}
+    @media(max-width:740px){.learn-article .vsgrid{grid-template-columns:1fr;gap:26px}.learn-article .vsbadge{top:-14px}}
 
 .d16-part{background:#fff;border:2px dashed #e0b43a;border-radius:16px;padding:14px 16px 12px;margin:16px 0 22px}.d16-h{font-weight:900;color:#17365d;font-size:16px;margin:0 0 10px}.d16-tag{display:inline-block;background:#e0b43a;color:#3d2a00;border-radius:999px;padding:2px 11px;font-size:12.5px;margin-right:8px}.d16-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}.d16-col{background:#fbfcfe;border:1px solid #e3eaf2;border-radius:11px;padding:8px 10px}.d16-t{font-weight:900;color:#17365d;margin:4px 0 6px;font-size:14px}.d16-pills{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 6px}.d16-p{display:inline-flex;align-items:center;padding:4px 11px;border-radius:999px;font-size:12.8px;font-weight:800;text-decoration:none;border:1px solid #c9d6e2;background:#fff;color:#17365d}.d16-p.hot{background:linear-gradient(115deg,#0f766e,#14a38f 55%,#0f766e);color:#fff;border-color:#0f766e}.d16-p.g{background:#e9f6ef;border-color:#9fd1b4;color:#1d5e3a}.d16-p.y{background:#fff6cf;border-color:#e6cd6a;color:#5a4300}.d16-p.nav{background:#eef2f7;border-style:dashed}.d16-p:hover{filter:brightness(.95)}.d16-part .d16-figs{display:grid;grid-template-columns:1.6fr 1fr;gap:10px;margin:10px 0}.d16-part .d16-figs figure{margin:0;background:#fff;border:1px solid #e3eaf2;border-radius:11px;padding:8px;text-align:center}.d16-part .d16-figs img{max-width:100%;height:auto;border-radius:6px}.d16-part .d16-figs figcaption{font-size:12.5px;color:#4a5a6a;margin-top:4px;text-align:left}@media(max-width:820px){.d16-grid,.d16-part .d16-figs{grid-template-columns:1fr}}
 
@@ -2073,6 +2088,28 @@
         </li>
       </ul>
       <p class="dm-note"><b>위 두 글을 세 갈래로 다시 묶으면</b> — <b>① 핵심 목적</b> 데이터마이닝은 기존 데이터에서 새로운 인사이트·패턴을 <b>발견</b>하는 데, 머신러닝은 학습한 모델로 새로운 데이터·미래 결과를 <b>예측·자동화</b>하는 데 초점을 둡니다. <b>② 무게중심</b> 데이터마이닝은 사람이 이해·활용할 수 있는 패턴·규칙(해석 가능성)에, 머신러닝은 새 입력에 대한 예측 정확도(모델 성능)에 비중을 둡니다. <b>③ 활용 관계</b> 둘은 배타적이지 않고 상호보완적입니다 — 데이터마이닝 과정에서 머신러닝 기법을 쓰기도 하고, 머신러닝의 데이터 탐색·전처리 단계에 데이터마이닝 접근이 쓰이기도 합니다.</p>
+      <div class="vswrap">
+        <div class="vsgrid">
+          <div class="vscol">
+            <div class="vsroot"><span class="ri">🤖</span>Machine Learning<small>경험을 쌓아 성능이 향상된다</small></div>
+            <div class="vs-chiprow">
+              <div class="vs-chip"><span class="ci">🏷️</span><span class="ct"><b>지도학습 Supervised</b><span>label 있는 데이터로 예측 — 회귀·분류</span></span></div>
+              <div class="vs-chip"><span class="ci">🔍</span><span class="ct"><b>비지도학습 Unsupervised</b><span>label 없는 데이터에서 패턴 발견 — 군집화</span></span></div>
+              <div class="vs-chip"><span class="ci">🏆</span><span class="ct"><b>강화학습 Reinforcement</b><span>경험·시행착오의 보상(점수)으로 지속 개선</span></span></div>
+            </div>
+          </div>
+          <div class="vscol">
+            <div class="vsroot"><span class="ri">⛏️</span>Data Mining<small>과거 데이터의 추세에 의존한다</small></div>
+            <div class="vs-chiprow">
+              <div class="vs-chip"><span class="ci">🛒</span><span class="ct"><b>연관 분석 Association</b><span>예) 장바구니 내 상품 간 상관관계 식별</span></span></div>
+              <div class="vs-chip"><span class="ci">📈</span><span class="ct"><b>회귀 분석 Regression</b><span>예) 소득 수준·판매가격 → 예상 판매실적</span></span></div>
+              <div class="vs-chip"><span class="ci">🗂️</span><span class="ct"><b>분류 Classification</b><span>의사결정나무 · 수학공식 · if-then 규칙</span></span></div>
+            </div>
+          </div>
+        </div>
+        <div class="vsbadge">VS</div>
+      </div>
+      <p class="note" style="font-size:12px;color:#8a938f;margin:4px 0 0">더 자세한 가지치기 그림은 <a href="data-mining-mindmap.html#ml-vs-dm" target="_blank" rel="noopener">데이터 마이닝 마인드맵 ↗</a>에도 있습니다.</p>
       <h3>데이터 마이닝과 머신러닝 — 머신러닝의 두 갈래: 지도학습 · 비지도학습</h3>
       <p class="dltags" style="border-top:0;padding-top:0;margin:4px 0 6px"><a class="mapl form hot shine-it" href="data-mining-mindmap.html" target="_blank" rel="noopener">🗺 데이터 마이닝 마인드맵 — 6영역 · 기법 · 머신러닝 vs 데이터마이닝 · CRISP-DM · 관광 적용 ↗</a><span class="dl-src">11/16 수업 — 전체 그림을 먼저 보고 군집분석 실습으로</span></p>
       <p class="dm-note"><b>헷갈리기 쉬운 점</b> — 지도 · 비지도로 나뉘는 것은 <b>머신러닝(학습 방식)</b>입니다. 데이터 마이닝은 데이터에서 쓸모 있는 패턴을 찾는 <b>일(과정) 전체</b>이고, 그 안에서 분류 · 예측은 지도학습, 군집 · 연관규칙은 비지도학습 <b>기법을 가져다 씁니다</b>.</p>
