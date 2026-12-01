@@ -386,6 +386,12 @@
     .learn-article .a1map a.a1-r { background: #a43f35; border: 1px solid #a43f35; color: #fff; font-weight: 800; }
     .learn-article .a1map .a1-go a:hover { filter: brightness(.95); }
     .learn-article .a1map .a1-f { margin: 12px 0 0; font-size: 12px; color: #56697c; }
+    /* ADsP 1~3과목 지도 전체를 가로질러 검색 — 절 제목·키워드·쪽수 */
+    .a1-search { margin: 14px 0; padding: 10px 14px; border: 1px solid #c3dcc0; border-radius: 12px; background: #fff; display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+    .a1-search input[type="search"] { flex: 1 1 240px; min-width: 180px; padding: 8px 12px; border: 1.5px solid #bcd8bb; border-radius: 9px; font-size: 13.5px; color: #1f4a2e; background: #f7fbf6; font: inherit; }
+    .a1-search input[type="search"]:focus { outline: none; border-color: #2f7d57; background: #fff; }
+    .a1-search .a1-search-count { font-size: 12px; font-weight: 700; color: #56697c; white-space: nowrap; }
+    .a1map .a1-ch.a1-hide, .a1map .a1-list.a1-hide, .a1map .a1-list > li.a1-hide { display: none; }
     /* 4장·5장 한눈에 보기 — 교재 목차 표를 그대로 압축해 둔다 */
     .learn-article .a1map .a1-glance { width: 100%; border-collapse: collapse; margin: 2px 0 16px; font-size: 12.5px; }
     .learn-article .a1map .a1-glance caption { text-align: left; font-size: 12.5px; font-weight: 800; color: #1f4a2e; margin-bottom: 6px; }
@@ -2527,6 +2533,7 @@
           <span class="meta">학습 가이드 · ChatGPT 대화 정리 · 윤종식 ADsP 교재 80~100쪽 범위</span>
         </li>
       </ul>
+      <p class="a1-search"><input type="search" id="a1search" placeholder="ADsP 1~3과목 지도 검색 — 절 제목 · 키워드 · 쪽수 (예: 앙상블, p424, 로지스틱)" aria-label="ADsP 1~3과목 지도 검색" /><span class="a1-search-count" id="a1searchCount" aria-live="polite"></span></p>
       <div class="a1map" id="ADsP1과목지도">
         <p class="a1-t"><b class="a1-n">ADsP 1과목 지도</b>1장 데이터의 이해 · 2장 데이터의 가치와 미래 · 3장 가치 창조를 위한 데이터 사이언스와 전략 인사이트 <span class="a1-s">윤종식 민트책 32~100쪽 · LMS 1~4주</span></p>
         <p class="a1-d"><strong>기억이 가물가물하면 교재 쪽수부터 찾으십시오.</strong> 한 줄이 교재의 한 절입니다 — 왼쪽이 <em>교재 쪽 · 배운 주</em>, 가운데가 <em>그 절의 핵심어</em>, 오른쪽이 <em>함께 푼 자료</em>. <strong>핵심어를 먼저 훑고</strong>, 설명이 안 떠오르는 절만 엽니다. 알약은 <b class="a1-key c">초록 = 개념</b> <b class="a1-key q">노랑 = 기출</b> 순서로 놓았습니다.</p>
@@ -2912,6 +2919,34 @@
       if (Date.now() >= Date.parse(box.getAttribute('data-close'))) box.classList.add('is-closed');
     });
   })();
+</script>
+<script>
+/* ADsP 1~3과목 지도 검색 — 절 제목·키워드·쪽수로 a1-list li를 필터링한다 */
+(function () {
+  var input = document.getElementById('a1search');
+  var countEl = document.getElementById('a1searchCount');
+  if (!input) return;
+  var items = Array.prototype.slice.call(document.querySelectorAll('.a1map .a1-list > li'));
+  var total = items.length;
+  function render() {
+    var q = input.value.trim().toLowerCase();
+    var shown = 0;
+    items.forEach(function (li) {
+      var hit = !q || li.textContent.toLowerCase().indexOf(q) !== -1;
+      li.classList.toggle('a1-hide', !hit);
+      if (hit) shown++;
+    });
+    document.querySelectorAll('.a1map .a1-ch').forEach(function (ch) {
+      var list = ch.nextElementSibling;
+      if (!list || !list.classList.contains('a1-list')) return;
+      var anyVisible = Array.prototype.some.call(list.children, function (li) { return !li.classList.contains('a1-hide'); });
+      ch.classList.toggle('a1-hide', !anyVisible);
+      list.classList.toggle('a1-hide', !anyVisible);
+    });
+    countEl.textContent = q ? (shown + ' / ' + total + '개 절 표시') : '';
+  }
+  input.addEventListener('input', render);
+})();
 </script>
 <script>
 /* 주소의 #앵커가 접힌 상자(details)이면 열어 준다 — 파트 06 「파트 03 상자로 ↑」 링크 등 */
