@@ -60,6 +60,9 @@ body{overflow-x:hidden}
 .question-card.featured .question-head{border-bottom-color:#f3e2b0}
 .featured-badge{display:block;margin:0 0 10px;font-size:11.5px;font-weight:900;color:#8a6500;background:#fff3cf;border:1px solid #ecd27a;border-radius:999px;padding:5px 11px;width:fit-content}
 .pgref{margin-top:11px;font-size:12.5px;color:#7a6f52;font-style:italic}
+.compare-fig{margin:12px 0 0;padding:0}
+.compare-fig img{width:100%;max-width:100%;border-radius:12px;border:1px solid var(--line);display:block}
+.compare-fig figcaption{margin-top:7px;font-size:12.5px;color:var(--muted);line-height:1.5}
 .bottom-nav{max-width:1280px;margin:0 auto 28px;display:flex;justify-content:center;align-items:center;gap:12px;padding:0 12px}
 .dots{display:flex;gap:8px;flex-wrap:wrap;justify-content:center}
 .dot{width:12px;height:12px;border:0;border-radius:50%;background:#bdccda;cursor:pointer;padding:0}
@@ -210,6 +213,10 @@ body{overflow-x:hidden}
           </div>
           <div class="memory">핵심 암기 · 고차원 → 저차원 지도 = SOM</div>
           <p class="pgref">🎥 참고 영상 · <a href="https://www.youtube.com/watch?v=EN1NTt8Sm-I" target="_blank" rel="noopener">「R을 활용한 머신러닝 (29) 자기조직화지도(SOM)」 ↗</a></p>
+          <figure class="compare-fig">
+            <img src="../images/adsp3-four-techniques-decision-tree-association-rf-som.png" alt="데이터를 다루는 4가지 기법 비교 그림 — ① 의사결정나무(비가 오나요 예/아니요로 가지치기), ② 연관규칙(우유를 사면 빵도 함께 살 가능성), ③ 랜덤포레스트(나무 여러 개의 다수결 투표), ④ 자기조직화지도 SOM(고차원 동물 특징을 2차원 벌집 지도로 정리)" loading="lazy">
+            <figcaption>①~④ 보기 네 개를 한 장으로 비교한 그림 — 특히 ④ SOM이 "고차원 → 저차원 지도"로 정리되는 과정을 벌집 그림으로 보면 바로 이해됩니다.</figcaption>
+          </figure>
         </div>
       </article>
     </section>
