@@ -49,6 +49,12 @@ body{overflow-x:hidden}
 .answer p{margin:8px 0 11px}
 .memory{background:#fff8e7;border:1px solid #f0ddb0;border-radius:10px;padding:11px 13px;font-weight:800}
 .fromtag{display:inline-block;margin:0 0 14px;font-size:11.5px;font-weight:800;color:#5b3aa3;background:#ece4fb;border:1px solid #cbb8ef;border-radius:999px;padding:5px 11px}
+.question-card.featured{border:2px solid #e3b23c;background:linear-gradient(180deg,#fffbea,#fff)}
+.question-card.featured .question-head{border-bottom-color:#f3e2b0}
+.featured-badge{display:block;margin:0 0 10px;font-size:11.5px;font-weight:900;color:#8a6500;background:#fff3cf;border:1px solid #ecd27a;border-radius:999px;padding:5px 11px;width:fit-content}
+.wrong-why{margin:6px 0;color:#3b4a5a;font-size:14px;line-height:1.55}
+.wrong-why b{color:#1c6b5e}
+.pgref{margin-top:11px;font-size:12.5px;color:#7a6f52;font-style:italic}
 .bottom-nav{max-width:1280px;margin:0 auto 28px;display:flex;justify-content:center;align-items:center;gap:12px;padding:0 12px}
 .dots{display:flex;gap:8px;flex-wrap:wrap;justify-content:center}
 .dot{width:12px;height:12px;border:0;border-radius:50%;background:#bdccda;cursor:pointer;padding:0}
@@ -89,13 +95,46 @@ body{overflow-x:hidden}
 
     <section class="slide active" data-index="0">
       <div class="slide-head">
-        <div><div class="eyebrow">EASY 01 / 개념</div><h2>회귀분석 설명 중 부적절한 것</h2></div>
+        <div><div class="eyebrow">EASY 01 / 결정계수</div><h2>결정계수(R²) 설명으로 부적절한 것</h2></div>
         <div class="count">1 / 5</div>
+      </div>
+      <article class="question-card featured">
+        <span class="featured-badge">★ 추천 문항 · 꼭 보기</span>
+        <span class="fromtag">출처 · 회귀분석 기본·가정·R² 개념 + 기출 3문제</span>
+        <div class="question-head">
+          <div><div class="qnum">QUESTION 01</div><h3>R²는 설명된 비율인가, 설명 안 된 비율인가</h3></div>
+          <div class="source">18회 기출</div>
+        </div>
+        <div class="label">문제</div>
+        <div class="question">회귀분석에서 결정계수(R²)에 대한 설명으로 부적절한 것은?</div>
+        <div class="options" data-correct="0">
+          <button type="button" class="option" data-i="0" onclick="selectOption(this)">① 총 변동 중에서 설명이 되지 않는 오차에 의한 변동이 차지하는 비율이다.</button>
+          <button type="button" class="option" data-i="1" onclick="selectOption(this)">② 회귀모형에서 입력 변수가 증가하면 결정계수도 증가한다.</button>
+          <button type="button" class="option" data-i="2" onclick="selectOption(this)">③ 다중회귀분석에서는 최적 모형의 선정기준으로 결정계수 값보다는 수정된 결정계수 값을 사용하는 것이 적절하다.</button>
+          <button type="button" class="option" data-i="3" onclick="selectOption(this)">④ 수정된 결정계수는 유의하지 않은 독립변수들이 회귀식에 포함되었을 때 그 값이 감소한다.</button>
+        </div>
+        <button class="answer-btn" onclick="toggleAnswer(this)">정답 · 해설 확인</button>
+        <div class="answer">
+          <div class="answer-title">정답 <strong>①</strong></div>
+          <p>결정계수(R²)는 총변동 중 회귀식으로 "설명되는" 변동의 비율이다. "설명되지 않는" 오차 비율이라는 설명은 정의가 뒤바뀐 것이라 부적절하다.</p>
+          <p class="wrong-why"><b>② 옳은 설명</b> — 변수가 늘면 쓸모가 있든 없든 R²는 줄지 않고 늘어나거나 그대로다(기계적 증가). 그래서 R² 하나만으로는 변수를 늘릴수록 유리해 보이는 착시가 생긴다.</p>
+          <p class="wrong-why"><b>③ 옳은 설명</b> — R²는 변수 수가 늘면 저절로 커지므로, 다중회귀 모형끼리 비교할 때는 변수 개수를 보정한 수정된 결정계수(Adjusted R²)를 기준으로 삼는 것이 적절하다.</p>
+          <p class="wrong-why"><b>④ 옳은 설명</b> — 수정된 결정계수는 설명력이 없는(유의하지 않은) 변수가 추가되면 그만큼 값이 줄어들도록 설계되어 있다 — 그래서 보통 R²보다 작거나 같다.</p>
+          <div class="memory">핵심 암기 · R² = 설명된 비율 (설명 안 된 비율 아님)</div>
+          <p class="pgref">📖 교재(윤종식 민트책) p.287~290 — 3절①② 회귀분석 개요·가정 범위에서 결정계수(R²) 정의 부분을 보면 됩니다.</p>
+        </div>
+      </article>
+    </section>
+
+    <section class="slide" data-index="1">
+      <div class="slide-head">
+        <div><div class="eyebrow">EASY 02 / 개념</div><h2>회귀분석 설명 중 부적절한 것</h2></div>
+        <div class="count">2 / 5</div>
       </div>
       <article class="question-card">
         <span class="fromtag">출처 · 회귀분석 기본·가정·R² 개념 + 기출 3문제</span>
         <div class="question-head">
-          <div><div class="qnum">QUESTION 01</div><h3>잔차와 독립변수의 관계</h3></div>
+          <div><div class="qnum">QUESTION 02</div><h3>잔차와 독립변수의 관계</h3></div>
           <div class="source">34회 기출</div>
         </div>
         <div class="label">문제</div>
@@ -115,15 +154,15 @@ body{overflow-x:hidden}
       </article>
     </section>
 
-    <section class="slide" data-index="1">
+    <section class="slide" data-index="2">
       <div class="slide-head">
-        <div><div class="eyebrow">EASY 02 / 가정</div><h2>회귀분석의 가정이 아닌 것</h2></div>
-        <div class="count">2 / 5</div>
+        <div><div class="eyebrow">EASY 03 / 가정</div><h2>회귀분석의 가정이 아닌 것</h2></div>
+        <div class="count">3 / 5</div>
       </div>
       <article class="question-card">
         <span class="fromtag">출처 · 회귀분석 기본·가정·R² 개념 + 기출 3문제</span>
         <div class="question-head">
-          <div><div class="qnum">QUESTION 02</div><h3>등분산성 vs 이분산성</h3></div>
+          <div><div class="qnum">QUESTION 03</div><h3>등분산성 vs 이분산성</h3></div>
           <div class="source">10회 기출</div>
         </div>
         <div class="label">문제</div>
@@ -139,34 +178,6 @@ body{overflow-x:hidden}
           <div class="answer-title">정답 <strong>④</strong></div>
           <p>회귀분석의 네 가지 가정은 선형성·독립성·등분산성·정규성이다. 이분산성은 등분산성 가정이 깨진(위반된) 상태를 가리키는 말이라 가정 목록에 들어가지 않는다.</p>
           <div class="memory">핵심 암기 · 가정 = 등분산성 / 위반 상태 = 이분산성</div>
-        </div>
-      </article>
-    </section>
-
-    <section class="slide" data-index="2">
-      <div class="slide-head">
-        <div><div class="eyebrow">EASY 03 / 결정계수</div><h2>결정계수(R²) 설명으로 부적절한 것</h2></div>
-        <div class="count">3 / 5</div>
-      </div>
-      <article class="question-card">
-        <span class="fromtag">출처 · 회귀분석 기본·가정·R² 개념 + 기출 3문제</span>
-        <div class="question-head">
-          <div><div class="qnum">QUESTION 03</div><h3>R²는 설명된 비율인가, 설명 안 된 비율인가</h3></div>
-          <div class="source">18회 기출</div>
-        </div>
-        <div class="label">문제</div>
-        <div class="question">회귀분석에서 결정계수(R²)에 대한 설명으로 부적절한 것은?</div>
-        <div class="options" data-correct="0">
-          <button type="button" class="option" data-i="0" onclick="selectOption(this)">① 총 변동 중에서 설명이 되지 않는 오차에 의한 변동이 차지하는 비율이다.</button>
-          <button type="button" class="option" data-i="1" onclick="selectOption(this)">② 회귀모형에서 입력 변수가 증가하면 결정계수도 증가한다.</button>
-          <button type="button" class="option" data-i="2" onclick="selectOption(this)">③ 다중회귀분석에서는 최적 모형의 선정기준으로 결정계수 값보다는 수정된 결정계수 값을 사용하는 것이 적절하다.</button>
-          <button type="button" class="option" data-i="3" onclick="selectOption(this)">④ 수정된 결정계수는 유의하지 않은 독립변수들이 회귀식에 포함되었을 때 그 값이 감소한다.</button>
-        </div>
-        <button class="answer-btn" onclick="toggleAnswer(this)">정답 · 해설 확인</button>
-        <div class="answer">
-          <div class="answer-title">정답 <strong>①</strong></div>
-          <p>결정계수(R²)는 총변동 중 회귀식으로 "설명되는" 변동의 비율이다. "설명되지 않는" 오차 비율이라는 설명은 정의가 뒤바뀐 것이라 부적절하다.</p>
-          <div class="memory">핵심 암기 · R² = 설명된 비율 (설명 안 된 비율 아님)</div>
         </div>
       </article>
     </section>
@@ -194,7 +205,12 @@ body{overflow-x:hidden}
         <div class="answer">
           <div class="answer-title">정답 <strong>①</strong></div>
           <p>잔차 진단은 독립성 · 등분산성 · 정규성 세 가지를 확인하는 과정이다. 불편성·효율성은 추정량의 성질을 가리키는 다른 개념이고, 유일성은 이 맥락의 잔차 진단 기준이 아니다.</p>
+          <p class="wrong-why"><b>② 틀림</b> — 불편성(Unbiasedness)은 "추정량의 기댓값이 모수와 같다"는, 회귀계수 추정량 자체의 성질이다. 잔차 그림을 보고 확인하는 진단 항목이 아니다.</p>
+          <p class="wrong-why"><b>③ 틀림</b> — 효율성(Efficiency)도 추정량의 성질(같은 불편추정량 중 분산이 가장 작은가, Gauss-Markov 정리)이지, 잔차를 눈으로 점검하는 진단 기준이 아니다.</p>
+          <p class="wrong-why"><b>④ 틀림</b> — 유일성(Uniqueness)은 이 단원에서 다루는 잔차 진단·추정량 성질 어디에도 속하지 않는, 맥락과 무관한 용어다.</p>
+          <p class="wrong-why">※ ①만 독립성·등분산성·정규성 세 가지를 한 보기에 묶었고, ②③④는 서로 다른 개념 하나씩을 넣은 전형적인 「통째 정답 vs 낱개 오답」 구성입니다 — 보기 개수가 안 맞아 보이는 게 정상입니다.</p>
           <div class="memory">핵심 암기 · 잔차 3대 점검 = 독립성 · 등분산성 · 정규성</div>
+          <p class="pgref">📖 교재(윤종식 민트책) p.287~290 — 기출 33–36 시각화 자료 범위입니다.</p>
         </div>
       </article>
     </section>

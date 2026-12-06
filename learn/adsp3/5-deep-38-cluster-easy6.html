@@ -56,6 +56,10 @@ body{overflow-x:hidden}
 .choicecheck .crow.ok b{color:var(--green)}
 .choicecheck .crow.no b{color:#b3541e}
 .fromtag{display:inline-block;margin:0 0 14px;font-size:11.5px;font-weight:800;color:#5b3aa3;background:#ece4fb;border:1px solid #cbb8ef;border-radius:999px;padding:5px 11px}
+.question-card.featured{border:2px solid #e3b23c;background:linear-gradient(180deg,#fffbea,#fff)}
+.question-card.featured .question-head{border-bottom-color:#f3e2b0}
+.featured-badge{display:block;margin:0 0 10px;font-size:11.5px;font-weight:900;color:#8a6500;background:#fff3cf;border:1px solid #ecd27a;border-radius:999px;padding:5px 11px;width:fit-content}
+.pgref{margin-top:11px;font-size:12.5px;color:#7a6f52;font-style:italic}
 .bottom-nav{max-width:1280px;margin:0 auto 28px;display:flex;justify-content:center;align-items:center;gap:12px;padding:0 12px}
 .dots{display:flex;gap:8px;flex-wrap:wrap;justify-content:center}
 .dot{width:12px;height:12px;border:0;border-radius:50%;background:#bdccda;cursor:pointer;padding:0}
@@ -105,7 +109,8 @@ body{overflow-x:hidden}
         <div><div class="eyebrow">EASY 01 / 개요</div><h2>군집분석에 맞는 분석 방법 고르기</h2></div>
         <div class="count">1 / 6</div>
       </div>
-      <article class="question-card">
+      <article class="question-card featured">
+        <span class="featured-badge">★ 추천 문항 · 꼭 보기</span>
         <span class="fromtag">출처 · 군집분석 개요 슬라이드 (p446–466)</span>
         <div class="question-head">
           <div><div class="qnum">QUESTION 01</div><h3>붓꽃 데이터로 군집을 나눌 때 적절한 기법</h3></div>
@@ -130,6 +135,7 @@ body{overflow-x:hidden}
             <div class="crow no"><b>④ 오답</b>연관분석은 항목 간 동시발생 규칙을 찾는 기법이다 — "군으로 나누기"와 목적이 다르다.</div>
           </div>
           <div class="memory">핵심 암기 · "몇 개의 군으로 나누자" → 군집분석</div>
+          <p class="pgref">📖 교재(윤종식 민트책) p.446~449 — 6절 군집분석 개요·개념 소개 부분을 보면 됩니다.</p>
         </div>
       </article>
     </section>
