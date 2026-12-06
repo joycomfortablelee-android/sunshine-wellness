@@ -97,7 +97,7 @@ body{overflow-x:hidden}
         <p>6절의 보라색 알약 12개를 전부 살펴 "바로 답이 보이는" 문제만 하나씩 추렸습니다. 전체 복습 전 가볍게 먼저 풀어보세요.</p>
       </div>
       <div style="display:flex;gap:8px;align-items:center;flex-wrap:wrap">
-        <div class="header-badge">★ 추천 문항 1 / 6</div>
+        <div class="header-badge">★ 추천 문항 5 / 6</div>
         <div class="header-badge">← → 방향키 지원</div>
       </div>
     </div>
@@ -109,14 +109,49 @@ body{overflow-x:hidden}
 
     <section class="slide active" data-index="0">
       <div class="slide-head">
-        <div><div class="eyebrow">EASY 01 / 개요</div><h2>군집분석에 맞는 분석 방법 고르기</h2></div>
+        <div><div class="eyebrow">EASY 01 / 연결법</div><h2>가장 먼 거리로 정의하는 연결법</h2></div>
         <div class="count">1 / 6</div>
+      </div>
+      <article class="question-card featured">
+        <span class="featured-badge">★ 추천 문항 · 꼭 보기</span>
+        <span class="fromtag">출처 · 계층적군집분석 이론정복 (p452–455)</span>
+        <div class="question-head">
+          <div><div class="qnum">QUESTION 01</div><h3>군집 간 거리를 가장 먼 거리로 정의하는 연결법</h3></div>
+          <div class="source">38회 기출 · 44번</div>
+        </div>
+        <div class="label">문제</div>
+        <div class="question">두 군집에 속한 개체 간 거리 중 가장 먼 거리를 군집 간 거리로 정의하는 연결법은 무엇인가?</div>
+        <div class="options" data-correct="1">
+          <button type="button" class="option" data-i="0" onclick="selectOption(this)">① 최단연결법</button>
+          <button type="button" class="option" data-i="1" onclick="selectOption(this)">② 최장연결법</button>
+          <button type="button" class="option" data-i="2" onclick="selectOption(this)">③ 평균연결법</button>
+          <button type="button" class="option" data-i="3" onclick="selectOption(this)">④ 중심연결법</button>
+        </div>
+        <button class="answer-btn" onclick="toggleAnswer(this)">정답 · 해설 확인</button>
+        <div class="answer">
+          <div class="answer-title">정답 <strong>②</strong></div>
+          <p>최장연결법만 두 군집에서 가장 먼 개체 간의 거리를 기준으로 삼는다.</p>
+          <div class="choicecheck">
+            <div class="crow no"><b>① 오답</b>최단연결법은 <em>가장 가까운</em> 개체 간 거리를 기준으로 한다 — "가장 먼"과 반대다.</div>
+            <div class="crow ok"><b>② 정답</b>핵심 암기 · 최장 = 먼 둘.</div>
+            <div class="crow no"><b>③ 오답</b>평균연결법은 모든 개체 쌍의 <em>평균</em> 거리를 쓴다 — 극값 기준이 아니다.</div>
+            <div class="crow no"><b>④ 오답</b>중심연결법은 개체 간 거리가 아니라 군집의 <em>중심(centroid)</em> 간 거리를 쓴다.</div>
+          </div>
+          <div class="memory">핵심 암기 · 최단=가까운 둘 / 최장=먼 둘 / 평균=전체평균 / 중심=중심끼리</div>
+        </div>
+      </article>
+    </section>
+
+    <section class="slide" data-index="1">
+      <div class="slide-head">
+        <div><div class="eyebrow">EASY 02 / 개요</div><h2>군집분석에 맞는 분석 방법 고르기</h2></div>
+        <div class="count">2 / 6</div>
       </div>
       <article class="question-card featured">
         <span class="featured-badge">★ 추천 문항 · 꼭 보기</span>
         <span class="fromtag">출처 · 군집분석 개요 슬라이드 (p446–466)</span>
         <div class="question-head">
-          <div><div class="qnum">QUESTION 01</div><h3>붓꽃 데이터로 군집을 나눌 때 적절한 기법</h3></div>
+          <div><div class="qnum">QUESTION 02</div><h3>붓꽃 데이터로 군집을 나눌 때 적절한 기법</h3></div>
           <div class="source">12회 기출 · 37번</div>
         </div>
         <div class="label">문제</div>
@@ -143,15 +178,125 @@ body{overflow-x:hidden}
       </article>
     </section>
 
-    <section class="slide" data-index="1">
+    <section class="slide" data-index="2">
       <div class="slide-head">
-        <div><div class="eyebrow">EASY 02 / 거리·유사도</div><h2>상관성을 고려하는 거리 측도</h2></div>
-        <div class="count">2 / 6</div>
+        <div><div class="eyebrow">EASY 03 / SOM</div><h2>고차원→저차원 지도로 정렬하는 기법</h2></div>
+        <div class="count">3 / 6</div>
+      </div>
+      <article class="question-card featured">
+        <span class="featured-badge">★ 추천 문항 · 꼭 보기</span>
+        <span class="fromtag">출처 · 자기조직화지도(SOM) (p462–463)</span>
+        <div class="question-head">
+          <div><div class="qnum">QUESTION 03</div><h3>고차원 데이터를 저차원 뉴런 지도로 정렬</h3></div>
+          <div class="source">11회 기출 · 48번</div>
+        </div>
+        <div class="label">문제</div>
+        <div class="question">고차원 데이터를 이해하기 쉬운 저차원의 뉴런으로 정렬하여 지도의 형태로 형상화하는 클러스터링 방법으로 적절한 것은?</div>
+        <div class="options" data-correct="3">
+          <button type="button" class="option" data-i="0" onclick="selectOption(this)">① 의사결정나무(Decision Tree)</button>
+          <button type="button" class="option" data-i="1" onclick="selectOption(this)">② 연관규칙(Association Rule)</button>
+          <button type="button" class="option" data-i="2" onclick="selectOption(this)">③ 랜덤포레스트(Random Forest)</button>
+          <button type="button" class="option" data-i="3" onclick="selectOption(this)">④ 자기조직화지도(SOM)</button>
+        </div>
+        <button class="answer-btn" onclick="toggleAnswer(this)">정답 · 해설 확인</button>
+        <div class="answer">
+          <div class="answer-title">정답 <strong>④</strong></div>
+          <p>SOM(Self-Organizing Map)은 비지도 신경망으로, 고차원 입력을 저차원(보통 2차원) 격자의 뉴런에 정렬해 지도 형태로 보여준다.</p>
+          <div class="choicecheck">
+            <div class="crow no"><b>① 오답</b>의사결정나무는 분류 규칙을 트리로 쪼개는 기법 — 저차원 지도 형상화와 무관하다.</div>
+            <div class="crow no"><b>② 오답</b>연관규칙은 항목 간 동시발생 패턴을 찾는 기법이다.</div>
+            <div class="crow no"><b>③ 오답</b>랜덤포레스트는 여러 트리를 앙상블하는 분류·회귀 기법이다.</div>
+            <div class="crow ok"><b>④ 정답</b>"고차원 → 저차원 지도" 표현이 곧 SOM을 가리킨다.</div>
+          </div>
+          <div class="memory">핵심 암기 · 고차원 → 저차원 지도 = SOM</div>
+          <p class="pgref">🎥 참고 영상 · <a href="https://www.youtube.com/watch?v=EN1NTt8Sm-I" target="_blank" rel="noopener">「R을 활용한 머신러닝 (29) 자기조직화지도(SOM)」 ↗</a></p>
+        </div>
+      </article>
+    </section>
+
+    <section class="slide" data-index="3">
+      <div class="slide-head">
+        <div><div class="eyebrow">EASY 04 / 최신 기법</div><h2>군집분석 "기법"이 아닌 것 고르기</h2></div>
+        <div class="count">4 / 6</div>
+      </div>
+      <article class="question-card featured">
+        <span class="featured-badge">★ 추천 문항 · 꼭 보기</span>
+        <span class="fromtag">출처 · 최신 군집분석 5기법 (p463–465)</span>
+        <div class="question-head">
+          <div><div class="qnum">QUESTION 04</div><h3>군집분석 기법으로 가장 적절하지 않은 것</h3></div>
+          <div class="source">36회 기출 · 50번</div>
+        </div>
+        <div class="label">문제</div>
+        <div class="question">군집분석 기법으로 가장 적절하지 않은 것은?</div>
+        <div class="options" data-correct="2">
+          <button type="button" class="option" data-i="0" onclick="selectOption(this)">① K-Means Clustering</button>
+          <button type="button" class="option" data-i="1" onclick="selectOption(this)">② 계층적 군집화(Hierarchical Clustering)</button>
+          <button type="button" class="option" data-i="2" onclick="selectOption(this)">③ Silhouette Coefficient</button>
+          <button type="button" class="option" data-i="3" onclick="selectOption(this)">④ DBSCAN</button>
+        </div>
+        <button class="answer-btn" onclick="toggleAnswer(this)">정답 · 해설 확인</button>
+        <div class="answer">
+          <div class="answer-title">정답 <strong>③</strong></div>
+          <p>Silhouette Coefficient(실루엣 계수)는 군집을 나누는 기법이 아니라, 이미 나뉜 군집의 품질을 평가하는 지표다. -1~1 사이 값을 가지며, 1에 가까울수록 "자기 군집과는 가깝고 다른 군집과는 멀리" 잘 분리됐다는 뜻이다.</p>
+          <div class="choicecheck">
+            <div class="crow ok"><b>① 군집분석 기법</b>중심 기반으로 군집을 나누는 대표적 알고리즘이다 — 정답 후보 아님.</div>
+            <div class="crow ok"><b>② 군집분석 기법</b>덴드로그램으로 군집을 병합·분리하는 알고리즘이다 — 정답 후보 아님.</div>
+            <div class="crow no"><b>③ 정답(기법 아님)</b>군집을 나누는 알고리즘이 아니라, 나뉜 결과의 응집도·분리도를 재는 <em>평가지표</em>다.</div>
+            <div class="crow ok"><b>④ 군집분석 기법</b>밀도 기반으로 군집을 나누는 알고리즘이다 — 정답 후보 아님.</div>
+          </div>
+          <div class="memory">핵심 암기 · "~계수·~지수"는 대개 평가지표, "~화·~means"는 군집 기법</div>
+          <p class="pgref">🎥 참고 영상 · <a href="https://www.youtube.com/watch?v=5TPldC_dC0s" target="_blank" rel="noopener">「Getting Started with Orange 13: Silhouette」 ↗</a> (영어, Orange 위젯으로 직접 계산)</p>
+        </div>
+      </article>
+    </section>
+
+    <section class="slide" data-index="4">
+      <div class="slide-head">
+        <div><div class="eyebrow">EASY 05 / 지도·비지도</div><h2>비지도학습 군집화 알고리즘 고르기</h2></div>
+        <div class="count">5 / 6</div>
+      </div>
+      <article class="question-card featured">
+        <span class="featured-badge">★ 추천 문항 · 꼭 보기</span>
+        <span class="fromtag">출처 · 덤문제 · 군집분석 3문제 풀이</span>
+        <div class="question-head">
+          <div><div class="qnum">QUESTION 05</div><h3>비지도학습에 해당하는 군집화 알고리즘</h3></div>
+          <div class="source">학생용 복습</div>
+        </div>
+        <div class="label">문제</div>
+        <div class="question">비지도학습 중 군집화 알고리즘에 해당하는 것은?</div>
+        <div class="options" data-correct="3">
+          <button type="button" class="option" data-i="0" onclick="selectOption(this)">① 나이브베이즈</button>
+          <button type="button" class="option" data-i="1" onclick="selectOption(this)">② K-NN</button>
+          <button type="button" class="option" data-i="2" onclick="selectOption(this)">③ 로지스틱 회귀</button>
+          <button type="button" class="option" data-i="3" onclick="selectOption(this)">④ K-means</button>
+          <button type="button" class="option" data-i="4" onclick="selectOption(this)">⑤ SVM</button>
+        </div>
+        <button class="answer-btn" onclick="toggleAnswer(this)">정답 · 해설 확인</button>
+        <div class="answer">
+          <div class="answer-title">정답 <strong>④</strong></div>
+          <p>K-means는 정답(레이블) 없이 유사성만으로 군집을 형성하는 대표적 비지도학습 알고리즘이다.</p>
+          <div class="choicecheck">
+            <div class="crow no"><b>① 오답</b>나이브베이즈는 확률 기반 <em>지도학습</em> 분류 기법이다.</div>
+            <div class="crow no"><b>② 오답</b>K-NN은 레이블을 참고하는 <em>지도학습</em> 분류·회귀 기법이다.</div>
+            <div class="crow no"><b>③ 오답</b>로지스틱 회귀도 레이블이 필요한 <em>지도학습</em> 분류 기법이다.</div>
+            <div class="crow ok"><b>④ 정답</b>레이블 없이 유사성으로 그룹을 찾는 비지도학습 군집화 알고리즘이다.</div>
+            <div class="crow no"><b>⑤ 오답</b>SVM도 레이블 기반 <em>지도학습</em> 분류·회귀 기법이다.</div>
+          </div>
+          <div class="memory">핵심 암기 · K-means · DBSCAN · 계층적 군집화 = 비지도 군집분석</div>
+          <p class="pgref">🎥 참고 영상 · <a href="https://www.youtube.com/watch?v=0pr4gbuc5E0" target="_blank" rel="noopener">「[인공지능을 위한 머신러닝 101] K-평균 클러스터링 알고리즘을 소개합니다!」 ↗</a></p>
+        </div>
+      </article>
+    </section>
+
+    <section class="slide" data-index="5">
+      <div class="slide-head">
+        <div><div class="eyebrow">EASY 06 / 거리·유사도</div><h2>상관성을 고려하는 거리 측도</h2></div>
+        <div class="count">6 / 6</div>
       </div>
       <article class="question-card">
         <span class="fromtag">출처 · 거리·유사도 측도 (p449–451)</span>
         <div class="question-head">
-          <div><div class="qnum">QUESTION 02</div><h3>변수 간 상관성을 고려한 통계적 거리</h3></div>
+          <div><div class="qnum">QUESTION 06</div><h3>변수 간 상관성을 고려한 통계적 거리</h3></div>
           <div class="source">31회 기출 · 40번</div>
         </div>
         <div class="label">문제</div>
@@ -235,144 +380,6 @@ body{overflow-x:hidden}
             </div>
           </div>
           <div class="memory">핵심 암기 · "상관관계·공분산" → 마할라노비스 거리</div>
-        </div>
-      </article>
-    </section>
-
-    <section class="slide" data-index="2">
-      <div class="slide-head">
-        <div><div class="eyebrow">EASY 03 / 연결법</div><h2>가장 먼 거리로 정의하는 연결법</h2></div>
-        <div class="count">3 / 6</div>
-      </div>
-      <article class="question-card">
-        <span class="fromtag">출처 · 계층적군집분석 이론정복 (p452–455)</span>
-        <div class="question-head">
-          <div><div class="qnum">QUESTION 03</div><h3>군집 간 거리를 가장 먼 거리로 정의하는 연결법</h3></div>
-          <div class="source">38회 기출 · 44번</div>
-        </div>
-        <div class="label">문제</div>
-        <div class="question">두 군집에 속한 개체 간 거리 중 가장 먼 거리를 군집 간 거리로 정의하는 연결법은 무엇인가?</div>
-        <div class="options" data-correct="1">
-          <button type="button" class="option" data-i="0" onclick="selectOption(this)">① 최단연결법</button>
-          <button type="button" class="option" data-i="1" onclick="selectOption(this)">② 최장연결법</button>
-          <button type="button" class="option" data-i="2" onclick="selectOption(this)">③ 평균연결법</button>
-          <button type="button" class="option" data-i="3" onclick="selectOption(this)">④ 중심연결법</button>
-        </div>
-        <button class="answer-btn" onclick="toggleAnswer(this)">정답 · 해설 확인</button>
-        <div class="answer">
-          <div class="answer-title">정답 <strong>②</strong></div>
-          <p>최장연결법만 두 군집에서 가장 먼 개체 간의 거리를 기준으로 삼는다.</p>
-          <div class="choicecheck">
-            <div class="crow no"><b>① 오답</b>최단연결법은 <em>가장 가까운</em> 개체 간 거리를 기준으로 한다 — "가장 먼"과 반대다.</div>
-            <div class="crow ok"><b>② 정답</b>핵심 암기 · 최장 = 먼 둘.</div>
-            <div class="crow no"><b>③ 오답</b>평균연결법은 모든 개체 쌍의 <em>평균</em> 거리를 쓴다 — 극값 기준이 아니다.</div>
-            <div class="crow no"><b>④ 오답</b>중심연결법은 개체 간 거리가 아니라 군집의 <em>중심(centroid)</em> 간 거리를 쓴다.</div>
-          </div>
-          <div class="memory">핵심 암기 · 최단=가까운 둘 / 최장=먼 둘 / 평균=전체평균 / 중심=중심끼리</div>
-        </div>
-      </article>
-    </section>
-
-    <section class="slide" data-index="3">
-      <div class="slide-head">
-        <div><div class="eyebrow">EASY 04 / SOM</div><h2>고차원→저차원 지도로 정렬하는 기법</h2></div>
-        <div class="count">4 / 6</div>
-      </div>
-      <article class="question-card">
-        <span class="fromtag">출처 · 자기조직화지도(SOM) (p462–463)</span>
-        <div class="question-head">
-          <div><div class="qnum">QUESTION 04</div><h3>고차원 데이터를 저차원 뉴런 지도로 정렬</h3></div>
-          <div class="source">11회 기출 · 48번</div>
-        </div>
-        <div class="label">문제</div>
-        <div class="question">고차원 데이터를 이해하기 쉬운 저차원의 뉴런으로 정렬하여 지도의 형태로 형상화하는 클러스터링 방법으로 적절한 것은?</div>
-        <div class="options" data-correct="3">
-          <button type="button" class="option" data-i="0" onclick="selectOption(this)">① 의사결정나무(Decision Tree)</button>
-          <button type="button" class="option" data-i="1" onclick="selectOption(this)">② 연관규칙(Association Rule)</button>
-          <button type="button" class="option" data-i="2" onclick="selectOption(this)">③ 랜덤포레스트(Random Forest)</button>
-          <button type="button" class="option" data-i="3" onclick="selectOption(this)">④ 자기조직화지도(SOM)</button>
-        </div>
-        <button class="answer-btn" onclick="toggleAnswer(this)">정답 · 해설 확인</button>
-        <div class="answer">
-          <div class="answer-title">정답 <strong>④</strong></div>
-          <p>SOM(Self-Organizing Map)은 비지도 신경망으로, 고차원 입력을 저차원(보통 2차원) 격자의 뉴런에 정렬해 지도 형태로 보여준다.</p>
-          <div class="choicecheck">
-            <div class="crow no"><b>① 오답</b>의사결정나무는 분류 규칙을 트리로 쪼개는 기법 — 저차원 지도 형상화와 무관하다.</div>
-            <div class="crow no"><b>② 오답</b>연관규칙은 항목 간 동시발생 패턴을 찾는 기법이다.</div>
-            <div class="crow no"><b>③ 오답</b>랜덤포레스트는 여러 트리를 앙상블하는 분류·회귀 기법이다.</div>
-            <div class="crow ok"><b>④ 정답</b>"고차원 → 저차원 지도" 표현이 곧 SOM을 가리킨다.</div>
-          </div>
-          <div class="memory">핵심 암기 · 고차원 → 저차원 지도 = SOM</div>
-        </div>
-      </article>
-    </section>
-
-    <section class="slide" data-index="4">
-      <div class="slide-head">
-        <div><div class="eyebrow">EASY 05 / 최신 기법</div><h2>군집분석 "기법"이 아닌 것 고르기</h2></div>
-        <div class="count">5 / 6</div>
-      </div>
-      <article class="question-card">
-        <span class="fromtag">출처 · 최신 군집분석 5기법 (p463–465)</span>
-        <div class="question-head">
-          <div><div class="qnum">QUESTION 05</div><h3>군집분석 기법으로 가장 적절하지 않은 것</h3></div>
-          <div class="source">36회 기출 · 50번</div>
-        </div>
-        <div class="label">문제</div>
-        <div class="question">군집분석 기법으로 가장 적절하지 않은 것은?</div>
-        <div class="options" data-correct="2">
-          <button type="button" class="option" data-i="0" onclick="selectOption(this)">① K-Means Clustering</button>
-          <button type="button" class="option" data-i="1" onclick="selectOption(this)">② 계층적 군집화(Hierarchical Clustering)</button>
-          <button type="button" class="option" data-i="2" onclick="selectOption(this)">③ Silhouette Coefficient</button>
-          <button type="button" class="option" data-i="3" onclick="selectOption(this)">④ DBSCAN</button>
-        </div>
-        <button class="answer-btn" onclick="toggleAnswer(this)">정답 · 해설 확인</button>
-        <div class="answer">
-          <div class="answer-title">정답 <strong>③</strong></div>
-          <p>Silhouette Coefficient(실루엣 계수)는 군집을 나누는 기법이 아니라, 이미 나뉜 군집의 품질을 평가하는 지표다.</p>
-          <div class="choicecheck">
-            <div class="crow ok"><b>① 군집분석 기법</b>중심 기반으로 군집을 나누는 대표적 알고리즘이다 — 정답 후보 아님.</div>
-            <div class="crow ok"><b>② 군집분석 기법</b>덴드로그램으로 군집을 병합·분리하는 알고리즘이다 — 정답 후보 아님.</div>
-            <div class="crow no"><b>③ 정답(기법 아님)</b>군집을 나누는 알고리즘이 아니라, 나뉜 결과의 응집도·분리도를 재는 <em>평가지표</em>다.</div>
-            <div class="crow ok"><b>④ 군집분석 기법</b>밀도 기반으로 군집을 나누는 알고리즘이다 — 정답 후보 아님.</div>
-          </div>
-          <div class="memory">핵심 암기 · "~계수·~지수"는 대개 평가지표, "~화·~means"는 군집 기법</div>
-        </div>
-      </article>
-    </section>
-
-    <section class="slide" data-index="5">
-      <div class="slide-head">
-        <div><div class="eyebrow">EASY 06 / 지도·비지도</div><h2>비지도학습 군집화 알고리즘 고르기</h2></div>
-        <div class="count">6 / 6</div>
-      </div>
-      <article class="question-card">
-        <span class="fromtag">출처 · 덤문제 · 군집분석 3문제 풀이</span>
-        <div class="question-head">
-          <div><div class="qnum">QUESTION 06</div><h3>비지도학습에 해당하는 군집화 알고리즘</h3></div>
-          <div class="source">학생용 복습</div>
-        </div>
-        <div class="label">문제</div>
-        <div class="question">비지도학습 중 군집화 알고리즘에 해당하는 것은?</div>
-        <div class="options" data-correct="3">
-          <button type="button" class="option" data-i="0" onclick="selectOption(this)">① 나이브베이즈</button>
-          <button type="button" class="option" data-i="1" onclick="selectOption(this)">② K-NN</button>
-          <button type="button" class="option" data-i="2" onclick="selectOption(this)">③ 로지스틱 회귀</button>
-          <button type="button" class="option" data-i="3" onclick="selectOption(this)">④ K-means</button>
-          <button type="button" class="option" data-i="4" onclick="selectOption(this)">⑤ SVM</button>
-        </div>
-        <button class="answer-btn" onclick="toggleAnswer(this)">정답 · 해설 확인</button>
-        <div class="answer">
-          <div class="answer-title">정답 <strong>④</strong></div>
-          <p>K-means는 정답(레이블) 없이 유사성만으로 군집을 형성하는 대표적 비지도학습 알고리즘이다.</p>
-          <div class="choicecheck">
-            <div class="crow no"><b>① 오답</b>나이브베이즈는 확률 기반 <em>지도학습</em> 분류 기법이다.</div>
-            <div class="crow no"><b>② 오답</b>K-NN은 레이블을 참고하는 <em>지도학습</em> 분류·회귀 기법이다.</div>
-            <div class="crow no"><b>③ 오답</b>로지스틱 회귀도 레이블이 필요한 <em>지도학습</em> 분류 기법이다.</div>
-            <div class="crow ok"><b>④ 정답</b>레이블 없이 유사성으로 그룹을 찾는 비지도학습 군집화 알고리즘이다.</div>
-            <div class="crow no"><b>⑤ 오답</b>SVM도 레이블 기반 <em>지도학습</em> 분류·회귀 기법이다.</div>
-          </div>
-          <div class="memory">핵심 암기 · K-means · DBSCAN · 계층적 군집화 = 비지도 군집분석</div>
         </div>
       </article>
     </section>
