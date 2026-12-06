@@ -72,6 +72,16 @@ body{overflow-x:hidden}
 .answer strong{font-size:22px;color:var(--green)}
 .answer p{margin:8px 0 11px}
 .memory{background:#fff8e7;border:1px solid #f0ddb0;border-radius:10px;padding:11px 13px;font-weight:800}
+.teach-box{background:#f3f8fd;border:1px solid #c9ddf1;border-left:5px solid var(--blue);border-radius:0 12px 12px 0;padding:14px 17px;margin:14px 0;line-height:1.65;font-size:14px}
+.teach-box h4{margin:0 0 8px;font-size:14px;color:var(--navy);letter-spacing:.02em}
+.teach-box p{margin:6px 0}
+.teach-box b{color:var(--navy)}
+.teach-box .trap{background:#fff3e6;border:1px solid #f0d6ad;border-radius:8px;padding:8px 11px;margin-top:8px;font-size:13px}
+.teach-box .trap b{color:#9a6a1a}
+.guide-box{background:#fff;border:2px solid var(--gold);border-radius:16px;padding:18px 20px;margin:16px auto;max-width:1280px;line-height:1.7;font-size:14px}
+.guide-box h3{margin:0 0 10px;color:#9a6a1a;font-size:16px}
+.guide-box ol{margin:0;padding-left:20px}
+.guide-box li{margin-bottom:6px}
 .bottom-nav{max-width:1280px;margin:0 auto 28px;display:flex;justify-content:center;align-items:center;gap:12px;padding:0 12px}
 .dots{display:flex;gap:8px;flex-wrap:wrap;justify-content:center}
 .dot{width:12px;height:12px;border:0;border-radius:50%;background:#bdccda;cursor:pointer;padding:0}
@@ -108,6 +118,18 @@ body{overflow-x:hidden}
     </div>
   </header>
 
+  <div class="guide-box">
+    <h3>🎓 50분 수업 진행 가이드 — 이 다섯 화면을 이렇게 이끌어 보세요</h3>
+    <ol>
+      <li><b>도입(5분)</b> — "방법론이 왜 필요한가"부터. "레시피 없이 요리하면?"처럼 일상 비유로 시작해 방법론=절차·방법·도구·산출물의 묶음임을 짚습니다(화면 1).</li>
+      <li><b>개념 설명(15분)</b> — 화면 1·2를 이어서. WBS·SoW·ERD·Gantt 넷을 각각 "문서냐 도구냐"로 분류해보게 하고, 세 모델(폭포수·프로토타입·나선형)은 반드시 그림(model3 카드)을 가리키며 비교해 설명합니다.</li>
+      <li><b>사례 토론(10분)</b> — 화면 3(프레이밍 효과). 학생들에게 "같은 사실을 다르게 표현한 광고 문구"를 직접 찾아보게 하면 추상적 개념이 바로 체감됩니다.</li>
+      <li><b>핵심 암기(10분)</b> — 화면 4·5. "기·준·분·구·평" 두문자를 칠판에 쓰고, 학생들이 손으로 직접 순서를 적어보게 한 뒤 기출문제로 바로 확인합니다.</li>
+      <li><b>정리(10분)</b> — 각 화면 하단 기출문제를 함께 풀며 "오답이 왜 오답인지"를 소리 내어 말하게 합니다 — 정답을 아는 것보다 오답을 설명할 수 있는지가 이해도를 더 잘 보여줍니다.</li>
+    </ol>
+    <p style="margin:10px 0 0;color:#687b8e">각 화면의 <b>🎓 강의 Tip</b> 상자에 비유·토론 질문·학생들이 자주 헷갈리는 함정을 넣어 두었습니다. 그대로 읽어도 되고, 본인 경험으로 바꿔 말해도 좋습니다.</p>
+  </div>
+
   <main class="stage">
     <button class="nav-btn" id="prevBtn" onclick="goPrev()" aria-label="이전 화면">‹</button>
     <div class="viewer">
@@ -131,6 +153,12 @@ body{overflow-x:hidden}
           <div class="term hit"><b>SoW (Statement of Work)</b>프로젝트의 목적, 범위, 일정 등을 문서화한 공식 문서 — 작업 기술서</div>
           <div class="term"><b>ERD (Entity Relationship Diagram)</b>데이터베이스 설계에 쓰이는 개체-관계 다이어그램</div>
           <div class="term"><b>Gantt Chart</b>프로젝트 일정을 막대 형태로 관리하는 도구</div>
+        </div>
+        <div class="teach-box">
+          <h4>🎓 강의 Tip</h4>
+          <p><b>비유로 시작하기</b> — "학교 축제를 기획한다"고 가정해 보세요. <b>SoW</b>는 "무엇을, 왜, 언제까지" 적은 기획서, <b>WBS</b>는 그 기획서를 홍보팀·무대팀·예산팀처럼 실제 할 일로 잘게 쪼갠 목록, <b>Gantt</b>는 그 할 일들을 날짜별 막대그래프로 그린 일정표입니다.</p>
+          <p><b>토론 질문</b> — "축제 기획서(SoW)에 꼭 들어가야 할 세 가지는 무엇일까요?"라고 물어보면 학생들이 목적·범위·일정을 자연스럽게 떠올립니다.</p>
+          <div class="trap"><b>흔한 함정</b> — ERD만 성격이 다릅니다. 나머지 셋은 "프로젝트 관리" 도구인데, ERD는 "데이터베이스 설계" 전용 도구입니다. 기출에서 이 차이를 묻는 선지가 자주 나옵니다.</div>
         </div>
       </div>
       <div class="connection"><div class="line"></div><div class="connection-pill">↓ &nbsp; 기출 4번 연결 &nbsp; ↓</div><div class="line"></div></div>
@@ -164,6 +192,12 @@ body{overflow-x:hidden}
           <div class="model-card"><b>가. 폭포수 모델 (Waterfall)</b>단계를 순차적으로 진행 — 이전 단계가 끝나야 다음 단계로 진행. 문제 발견 시 피드백 과정 수행 (기존 SW 개발 방식)</div>
           <div class="model-card hit"><b>나. 프로토타입 모델 (Prototype)</b>일부분을 우선 개발해 사용자에게 제공 → 시험 사용 후 요구를 분석·점검·평가 → 그 결과로 개선 작업을 반복</div>
           <div class="model-card"><b>다. 나선형 모델 (Spiral)</b>반복을 통해 점진적으로 개발. 처음 시도하는 프로젝트에 적용 용이하나, 관리 체계 미흡 시 복잡도 상승</div>
+        </div>
+        <div class="teach-box">
+          <h4>🎓 강의 Tip</h4>
+          <p><b>비유로 시작하기</b> — <b>폭포수</b>는 레시피를 처음부터 끝까지 순서대로 따라 요리하기(한 단계 끝나야 다음 단계), <b>프로토타입</b>은 시식 코너에서 한 입 먼저 맛보게 하고 반응을 보며 레시피를 고치기, <b>나선형</b>은 같은 요리를 여러 번 만들며 매번 위험 요소(화상·식중독 등)를 점검하고 조금씩 완성도를 높이기입니다.</p>
+          <p><b>토론 질문</b> — "우리 학과 축제 앱을 처음 만든다면 어떤 모델이 맞을까?"처럼 구체적 프로젝트를 주고 학생들이 직접 골라보게 하면 세 모델의 차이가 분명해집니다.</p>
+          <div class="trap"><b>흔한 함정</b> — "애자일(Agile)"은 보기에 자주 섞여 나오지만, 이 세 모델(폭포수·프로토타입·나선형)과는 다른 계열입니다. 애자일이 보이면 일단 정답 후보에서 제외하도록 짚어 주세요.</div>
         </div>
       </div>
       <div class="connection"><div class="line"></div><div class="connection-pill">↓ &nbsp; 기출 5번 연결 &nbsp; ↓</div><div class="line"></div></div>
@@ -201,6 +235,12 @@ body{overflow-x:hidden}
           <div class="barrier" style="background:#eef8f6;border-color:#c7e6df"><b style="color:var(--green)">프레이밍 효과</b>Framing Effect</div>
         </div>
         <div class="theory-box" style="margin:10px 0 0"><b>프레이밍 효과</b>란 문제의 표현 방식에 따라 동일한 사건·상황임에도 개인의 판단이나 선택이 달라질 수 있는 현상이다.</div>
+        <div class="teach-box">
+          <h4>🎓 강의 Tip</h4>
+          <p><b>비유로 시작하기</b> — "이 호텔 고객 만족도 90%"와 "이 호텔 고객 불만족 10%"는 <b>같은 숫자</b>인데 표현만 다릅니다. 그런데도 전자가 훨씬 좋아 보이죠 — 이게 프레이밍 효과입니다. 관광·마케팅 문구에서 실제로 많이 씁니다.</p>
+          <p><b>토론 질문</b> — "최근에 본 광고·뉴스 중에서 같은 사실을 다르게 표현한 문구를 찾아보세요"라고 과제를 주면 학생들이 직접 사례를 가져옵니다.</p>
+          <div class="trap"><b>흔한 함정</b> — <b>확증 편향</b>(기존 믿음에 맞는 정보만 받아들임)과 헷갈리기 쉽습니다. 프레이밍은 "표현 방식"이 바뀌는 것이고, 확증 편향은 "내가 보고 싶은 정보만" 보는 것 — 원인이 다릅니다. 보기 ②③④가 왜 아닌지 반드시 하나씩 짚어 주세요.</div>
+        </div>
       </div>
       <div class="connection"><div class="line"></div><div class="connection-pill">↓ &nbsp; 기출 6번 연결 &nbsp; ↓</div><div class="line"></div></div>
       <article class="question-card">
@@ -246,6 +286,12 @@ body{overflow-x:hidden}
           <li>데이터 준비 — 필요 데이터 정의 · 데이터 스토어 설계 · 데이터 수집 및 정합성 점검</li>
           <li>데이터 분석 — 분석용 데이터 준비 · 텍스트 분석 · 탐색적 분석 · 모델링 · 모델 평가/검증</li>
         </ul>
+        <div class="teach-box">
+          <h4>🎓 강의 Tip</h4>
+          <p><b>비유로 시작하기</b> — 여행을 떠나기 전 "어디로, 왜, 예산은 얼마로" 정하는 계획 단계가 <b>분석기획</b>입니다. 캐리어를 싸고 실제로 비행기를 타는 건 그다음 단계(데이터 준비·분석)의 일이죠 — 분석기획에서는 아직 데이터를 만지지 않습니다.</p>
+          <p><b>토론 질문</b> — "우리 학교 축제 만족도를 데이터로 분석한다면, 분석기획 단계에서 가장 먼저 정해야 할 것은?"이라고 물으면 "무엇을 알고 싶은가(비즈니스 이해)"로 자연스럽게 모아집니다.</p>
+          <div class="trap"><b>흔한 함정</b> — "프로젝트 위험 계획 수립"도 분석기획 단계에 포함된다는 점을 학생들이 자주 놓칩니다. "위험 관리는 나중에 하는 것 아닌가?"라고 생각하기 쉬운데, 처음부터 위험 요소를 미리 짚어두는 것도 기획의 일부입니다.</div>
+        </div>
       </div>
       <div class="connection"><div class="line"></div><div class="connection-pill">↓ &nbsp; 기출 7번 연결 &nbsp; ↓</div><div class="line"></div></div>
       <article class="question-card">
@@ -286,6 +332,12 @@ body{overflow-x:hidden}
           <div class="flow-step hit">⑤ 평가및전개</div>
         </div>
         <div class="theory-box" style="margin-bottom:0">평가 및 전개 단계는 <b>모델 발전 계획 수립</b>과 <b>프로젝트 성과 평가 및 보고(종료)</b>로 마무리되며, 전체 프로세스는 반복·순환될 수 있다.</div>
+        <div class="teach-box">
+          <h4>🎓 강의 Tip</h4>
+          <p><b>암기법 강조</b> — "기·준·분·구·평"(기획·준비·분석·구현·평가) 두문자를 칠판에 적고, 학생들이 직접 손으로 한 번 써 보게 하세요. 눈으로 읽기만 하는 것보다 훨씬 오래 남습니다.</p>
+          <p><b>토론 질문</b> — "평가 및 전개 단계가 끝나면 그걸로 끝일까요?"라고 물어, 평가 결과가 다시 다음 프로젝트의 분석기획으로 이어지는 <b>순환 구조</b>임을 짚어 주세요 — PDCA 사이클과 같은 맥락입니다.</p>
+          <div class="trap"><b>흔한 함정</b> — 기출은 보기 ③④처럼 순서를 살짝 바꾸거나("데이터 수집"처럼 교재에 없는 단어를 끼워 넣어) 헷갈리게 냅니다. 다섯 단계의 "이름"과 "순서"를 둘 다 정확히 외워야 한다는 점을 강조하세요.</div>
+        </div>
       </div>
       <div class="connection"><div class="line"></div><div class="connection-pill">↓ &nbsp; 기출 8번 연결 &nbsp; ↓</div><div class="line"></div></div>
       <article class="question-card">
