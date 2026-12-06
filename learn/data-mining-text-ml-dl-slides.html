@@ -927,20 +927,10 @@ File → Corpus → Preprocess Text → Bag of Words
     <button class="top-next" aria-label="다음 슬라이드">→</button>
   </div>
 </div>
-<div class="subtitle">선택지를 클릭하면 바로 정답을 확인할 수 있습니다. ★ 추천 문항 1 / 3</div>
-<div class="quiz-card">
-<h3>Q1. 호텔 리뷰에서 자주 등장하는 단어의 빈도를 계산하는 분석은?</h3>
-<div class="quiz-options">
-<button onclick="answer(this,false,'q1')">A. 강화학습</button>
-<button onclick="answer(this,true,'q1')">B. 텍스트 마이닝</button>
-<button onclick="answer(this,false,'q1')">C. 딥러닝만 가능</button>
-<button onclick="answer(this,false,'q1')">D. 회귀분석만 가능</button>
-</div>
-<div class="quiz-feedback" id="q1">단어 빈도·키워드 분석은 대표적인 텍스트 마이닝 작업입니다.</div>
-</div>
+<div class="subtitle">선택지를 클릭하면 바로 정답을 확인할 수 있습니다. ★ 추천 문항 1 / 5</div>
 <div class="quiz-card featured">
 <span class="featured-badge">★ 추천 문항 · 꼭 보기</span>
-<h3>Q2. 사람의 정답 라벨을 이용해 리뷰를 긍정/부정으로 학습시키는 것은?</h3>
+<h3>Q1. 사람의 정답 라벨을 이용해 리뷰를 긍정/부정으로 학습시키는 것은?</h3>
 <div class="quiz-options">
 <button onclick="answer(this,true,'q2')">A. 지도학습</button>
 <button onclick="answer(this,false,'q2')">B. 비지도학습</button>
@@ -950,7 +940,37 @@ File → Corpus → Preprocess Text → Bag of Words
 <div class="quiz-feedback" id="q2">정답(label)을 이용해 학습하는 방식은 지도학습입니다.</div>
 </div>
 <div class="quiz-card">
-<h3>Q3. BERT가 딥러닝으로 분류되는 가장 직접적인 이유는?</h3>
+<h3>Q2. 데이터마이닝의 핵심 목적으로 가장 적절한 것은?</h3>
+<div class="quiz-options">
+<button onclick="answer(this,false,'qc1')">A. 학습한 모델로 새로운 데이터·미래 결과를 예측·자동화한다</button>
+<button onclick="answer(this,true,'qc1')">B. 기존 데이터에서 새로운 인사이트·패턴을 발견한다</button>
+<button onclick="answer(this,false,'qc1')">C. 신경망을 여러 층 쌓아 복잡한 패턴을 학습한다</button>
+<button onclick="answer(this,false,'qc1')">D. 사람이 정한 규칙대로만 계산한다</button>
+</div>
+<div class="quiz-feedback" id="qc1">데이터마이닝은 보유한 과거 데이터에서 패턴·인사이트를 발견하는 데 목적을 둡니다. "예측·자동화"는 머신러닝 쪽 초점입니다.</div>
+</div>
+<div class="quiz-card">
+<h3>Q3. 다음 중 데이터마이닝의 대표 기법 세 갈래가 아닌 것은?</h3>
+<div class="quiz-options">
+<button onclick="answer(this,false,'qc2')">A. 연관분석</button>
+<button onclick="answer(this,false,'qc2')">B. 회귀분석</button>
+<button onclick="answer(this,false,'qc2')">C. 분류</button>
+<button onclick="answer(this,true,'qc2')">D. 강화학습</button>
+</div>
+<div class="quiz-feedback" id="qc2">데이터마이닝의 대표 기법은 연관분석·회귀분석·분류 세 갈래입니다. 강화학습은 머신러닝의 한 갈래(지도·비지도·강화학습)에 속합니다.</div>
+</div>
+<div class="quiz-card">
+<h3>Q4. 호텔 리뷰에서 자주 등장하는 단어의 빈도를 계산하는 분석은?</h3>
+<div class="quiz-options">
+<button onclick="answer(this,false,'q1')">A. 강화학습</button>
+<button onclick="answer(this,true,'q1')">B. 텍스트 마이닝</button>
+<button onclick="answer(this,false,'q1')">C. 딥러닝만 가능</button>
+<button onclick="answer(this,false,'q1')">D. 회귀분석만 가능</button>
+</div>
+<div class="quiz-feedback" id="q1">단어 빈도·키워드 분석은 대표적인 텍스트 마이닝 작업입니다.</div>
+</div>
+<div class="quiz-card">
+<h3>Q5. BERT가 딥러닝으로 분류되는 가장 직접적인 이유는?</h3>
 <div class="quiz-options">
 <button onclick="answer(this,false,'q3')">A. 표만 분석하기 때문에</button>
 <button onclick="answer(this,false,'q3')">B. SPSS에서만 사용하기 때문에</button>
@@ -959,7 +979,7 @@ File → Corpus → Preprocess Text → Bag of Words
 </div>
 <div class="quiz-feedback" id="q3">BERT는 Transformer 구조의 여러 신경망 층을 사용하는 딥러닝 모델입니다.</div>
 </div>
-<div>이제 개념을 제대로 구분했는지 확인해보겠습니다. 단순 암기보다는 왜 그 답이 맞는지를 생각하면서 선택해보세요. 특히 텍스트 마이닝과 머신러닝의 차이, 그리고 BERT가 왜 딥러닝인지에 집중하면 됩니다. 정답을 누르면 바로 해설이 나옵니다.</div></div>
+<div>이제 개념을 제대로 구분했는지 확인해보겠습니다. 단순 암기보다는 왜 그 답이 맞는지를 생각하면서 선택해보세요. 특히 데이터마이닝·머신러닝의 목적 차이, 텍스트 마이닝과의 구분, 그리고 BERT가 왜 딥러닝인지에 집중하면 됩니다. 정답을 누르면 바로 해설이 나옵니다.</div></div>
 
   <div class="script-note">이제 앞에서 본 내용을 바로 확인해 보겠습니다. 정답 자체보다 왜 다른 선택지는 아닌지 생각하면서 풀어보면 개념 차이를 더 확실하게 정리할 수 있습니다.</div>
 </section>
