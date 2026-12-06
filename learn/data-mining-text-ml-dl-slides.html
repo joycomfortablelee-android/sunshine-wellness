@@ -112,6 +112,8 @@ tr:last-child td{border-bottom:none}
 .quiz-feedback.ok{background:#ecfdf5;border:1px solid #bbf7d0;color:#166534}
 .quiz-feedback.no{background:#fff1f2;border:1px solid #fecdd3;color:#9f1239}
 .quiz-score{background:#111827;color:#fff;border-radius:15px;padding:15px 18px;text-align:center;font-weight:800;margin-top:14px}
+.quiz-card.featured{border:2px solid #e3b23c;background:linear-gradient(180deg,#fffbea,#fff)}
+.featured-badge{display:inline-block;margin:0 0 10px;font-size:11.5px;font-weight:900;color:#8a6500;background:#fff3cf;border:1px solid #ecd27a;border-radius:999px;padding:5px 11px}
 .small-note{font-size:13px;color:#64748b}
 
 @media(max-width:900px){
@@ -936,7 +938,8 @@ File → Corpus → Preprocess Text → Bag of Words
 </div>
 <div class="quiz-feedback" id="q1">단어 빈도·키워드 분석은 대표적인 텍스트 마이닝 작업입니다.</div>
 </div>
-<div class="quiz-card">
+<div class="quiz-card featured">
+<span class="featured-badge">★ 추천 문항 · 꼭 보기</span>
 <h3>Q2. 사람의 정답 라벨을 이용해 리뷰를 긍정/부정으로 학습시키는 것은?</h3>
 <div class="quiz-options">
 <button onclick="answer(this,true,'q2')">A. 지도학습</button>
