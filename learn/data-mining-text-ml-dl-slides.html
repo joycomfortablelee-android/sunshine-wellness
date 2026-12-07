@@ -27,6 +27,11 @@ body{overflow:hidden}
 .grid2{display:grid;grid-template-columns:1fr 1fr;gap:22px}
 .grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
 .center{text-align:center}
+.vid-link{display:block;background:#fff;border:1px solid #e4e8ef;border-radius:12px;padding:10px 12px;margin:7px 0;text-decoration:none;transition:border-color .15s,background .15s}
+.vid-link:hover{border-color:#8aa0c2;background:#f6f9fd}
+.vid-title{font-weight:800;font-size:14.5px;color:#20304a}
+.vid-meta{font-size:12.5px;color:#6b7280;margin-top:2px}
+.vid-link.site .vid-title{color:#1e6b4f}
 .root{
   display:inline-block;background:#111827;color:#fff;padding:16px 26px;border-radius:18px;
   font-size:22px;font-weight:800;box-shadow:0 10px 22px rgba(17,24,39,.15)
@@ -1082,6 +1087,56 @@ File → Corpus → Preprocess Text → Bag of Words
 <div>데이터마이닝과 머신러닝의 정의·공통점·차이점·종류를 비교표와 VS 카드 그대로 확인하는 문제입니다. 네 문항 모두 위 자료의 문장을 그대로 가져왔으니, 헷갈리면 본문을 다시 읽어보세요.</div></div>
 
   <div class="script-note">정의·공통점·차이점·종류, 네 가지 축으로 두 개념을 정리하면 헷갈리지 않습니다.</div>
+</section>
+<section class="slide">
+<div class="slide-header">
+  <h1>17. 분석기법 이해를 돕는 영상 · 시각화 자료</h1>
+  <div class="top-nav">
+    <button class="top-prev" aria-label="이전 슬라이드">←</button>
+    <span class="top-counter">1 / 1</span>
+    <button class="top-next" aria-label="다음 슬라이드">→</button>
+  </div>
+</div>
+<div class="subtitle">수식·코드 중심의 긴 강의보다, 짧고 직관적인 영상 한두 편이 원리를 이해하는 데 더 도움이 됩니다. 아래는 주제별로 고른 참고 영상과, 버튼을 눌러 직접 결과를 바꿔보는 인터랙티브 시각화 자료입니다.</div>
+<div class="grid2">
+<div class="card">
+<div class="branch-title blue">지도학습 알고리즘</div>
+<div class="box">
+<a class="vid-link" href="https://www.youtube.com/watch?v=JPmFVVWCdAc" target="_blank" rel="noopener"><div class="vid-title">KNN (K-최근접 이웃)</div><div class="vid-meta">Minsuk Heo 허민석 · how KNN algorithm works</div></a>
+<a class="vid-link" href="https://www.youtube.com/watch?v=n0p0120Gxqk" target="_blank" rel="noopener"><div class="vid-title">의사결정나무 (Decision Tree)</div><div class="vid-meta">Minsuk Heo 허민석 · 알고리즘 쉽게 이해하기</div></a>
+<a class="vid-link" href="https://www.youtube.com/watch?v=lIT5-piVtRw" target="_blank" rel="noopener"><div class="vid-title">랜덤포레스트 (Random Forest)</div><div class="vid-meta">김성범 교수(핵심 머신러닝) · 랜덤포레스트 모델</div></a>
+<a class="vid-link" href="https://www.youtube.com/watch?v=C_ZvbVGff3E" target="_blank" rel="noopener"><div class="vid-title">SVM (서포트 벡터 머신)</div><div class="vid-meta">아이리포 · 5분 통계 · 서포트벡터·마진·초평면</div></a>
+<a class="vid-link" href="https://www.youtube.com/watch?v=zASrGSHoqL4" target="_blank" rel="noopener"><div class="vid-title">로지스틱 회귀</div><div class="vid-meta">Minsuk Heo 허민석 · 로지스틱 레그레션</div></a>
+<a class="vid-link" href="https://www.youtube.com/watch?v=hO9SVW6nnhM" target="_blank" rel="noopener"><div class="vid-title">나이브 베이즈</div><div class="vid-meta">Minsuk Heo 허민석 · 확률 쉽게 이해하기(1/2)</div></a>
+</div>
+</div>
+<div class="card">
+<div class="branch-title green">앙상블 기법 · 모델 평가지표</div>
+<div class="box">
+<a class="vid-link" href="https://www.youtube.com/watch?v=VOBH72aWyBA" target="_blank" rel="noopener"><div class="vid-title">배깅 (Bagging)</div><div class="vid-meta">흐름 따라가기 · 앙상블 학습의 핵심기법</div></a>
+<a class="vid-link" href="https://www.youtube.com/watch?v=y4Wh0E1d4oE" target="_blank" rel="noopener"><div class="vid-title">보팅 — 하드보팅 · 소프트보팅</div><div class="vid-meta">Minsuk Heo 허민석 · 앙상블</div></a>
+<a class="vid-link" href="https://www.youtube.com/watch?v=zrGRh7Pn2co" target="_blank" rel="noopener"><div class="vid-title">배깅·부스팅 — ADsP 45회 기출 풀이</div><div class="vid-meta">공부공책 · 데이터분석준전문가 기출문제</div></a>
+<a class="vid-link" href="https://www.youtube.com/watch?v=maOUnCM1DwM" target="_blank" rel="noopener"><div class="vid-title">혼동행렬·정확도·정밀도·재현율·F1</div><div class="vid-meta">신박Ai · 내 모델은 얼마나 정확한가?</div></a>
+<a class="vid-link" href="https://www.youtube.com/watch?v=nMAtFhamoRY" target="_blank" rel="noopener"><div class="vid-title">ROC 커브 · AUC</div><div class="vid-meta">Terry TaeWoong Um · Precision·Recall 포함</div></a>
+<a class="vid-link" href="https://www.youtube.com/watch?v=Ok5oUzzdOlY" target="_blank" rel="noopener"><div class="vid-title">K-겹 교차검증 (K-fold Cross Validation)</div><div class="vid-meta">AI Plus School</div></a>
+</div>
+</div>
+</div>
+<div class="card" style="margin-top:20px">
+<div class="branch-title blue">인공신경망 · 정보이론</div>
+<div class="box">
+<a class="vid-link" href="https://www.youtube.com/watch?v=Df59qLiE4Jc" target="_blank" rel="noopener"><div class="vid-title">엔트로피 — 정보량·정보이론 쉬운 설명</div><div class="vid-meta">도움코드 · 머신러닝 13강</div></a>
+<a class="vid-link" href="https://www.youtube.com/watch?v=aircAruvnKk" target="_blank" rel="noopener"><div class="vid-title">신경망이란? (But what is a neural network?)</div><div class="vid-meta">3Blue1Brown · Deep learning chapter 1 · 영어 음성(한국어 자막 지원), 약 19분 · 손글씨 숫자 인식 과정을 시각적으로 설명</div></a>
+</div>
+</div>
+<div class="card" style="margin-top:20px">
+<div class="branch-title green">버튼을 눌러보는 인터랙티브 시각화</div>
+<div class="box">
+<a class="vid-link site" href="https://davpinto.github.io/ml-simulations/" target="_blank" rel="noopener"><div class="vid-title">ML Simulations</div><div class="vid-meta">XGBoost·KNN·EM·GMM·ELM·K-means·PCA 알고리즘이 반복될수록 어떻게 수렴하는지 보여주는 애니메이션 모음</div></a>
+<a class="vid-link site" href="https://r2d3.us/visual-intro-to-machine-learning-part-1/" target="_blank" rel="noopener"><div class="vid-title">R2D3 — A Visual Introduction to Machine Learning</div><div class="vid-meta">스크롤하면서 의사결정나무가 데이터를 가지치기하는 과정을 직접 보는 인터랙티브 자료(영어)</div></a>
+</div>
+</div>
+<div>영상은 2~20분 내외로 선정했지만, 실제 수업 전 전체를 재생해 내용·발음·자막을 직접 확인하시길 권장합니다. 채널·링크는 검색으로 확인한 실제 주소이며, 추천 순서는 짧고 쉬운 영상부터입니다.</div>
 </section>
 <div class="navbar">
 <button id="prev">← 이전</button>
