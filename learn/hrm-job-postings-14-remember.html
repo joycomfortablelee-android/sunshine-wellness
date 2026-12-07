@@ -98,6 +98,20 @@ body{font-size:15.4px;line-height:1.57;color:#1e2938}
 .job-body .actions{margin:9px 0}
 .board-stats span{max-width:100%;line-height:1.4}
 @media (max-width:720px){.cards3{grid-template-columns:1fr}.job-facts{grid-template-columns:repeat(2,minmax(0,1fr))}}
+/* 2026-12-07: 채용공고 12건 모아보기 — 1행 3건 그리드로 공간 절약 */
+.listing-wrap{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:9px 14px;align-items:stretch}
+.listing{border:1px solid #edf0f4;border-radius:10px;padding:12px 13px;flex-wrap:wrap}
+.listing:hover{border-color:#aac8e5}
+.listing-actions{min-width:0}
+@media(max-width:1050px){.listing-wrap{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:720px){.listing-wrap{grid-template-columns:1fr}}
+/* 관광·호텔 적용표 — 일상 운영(파랑) vs 신규 오픈·확장(주황) 컬러링 */
+table.hrm-map tr.row-core td:first-child{border-left:4px solid #2a6db5;background:#eef5fc}
+table.hrm-map tr.row-launch td:first-child{border-left:4px solid #d9822b;background:#fff4e8}
+.hrm-map-legend{font-size:12.5px;color:#5d6d7e;margin:6px 0 10px}
+.hrm-map-legend .lg{font-weight:900}
+.hrm-map-legend .lg-core{color:#2a6db5}
+.hrm-map-legend .lg-launch{color:#d9822b}
 </style></head>
 <body>
 <div class="top"><div class="wrap"><a class="brand" href="#top"><i>HRM</i> 강의·실습 통합노트</a><div class="top-right"><span class="hide-mobile">실제 공고 · 15주 강의 · HR 실습</span><button onclick="window.print()" type="button">인쇄 / PDF 저장</button></div></div></div>
@@ -191,7 +205,8 @@ body{font-size:15.4px;line-height:1.57;color:#1e2938}
 <div class="board-footer">※ 공고 12개는 중복 없이 구성했습니다. 아이아이컴바인드(341194), NHN(333460)은 기존 목록에 원문·상세분석 링크를 추가했습니다. 채용 조건은 변경될 수 있습니다.</div>
 </section>
 <section class="section" id="tourism"><div class="section-heading"><span class="num">★</span><div><h2>관광·호텔 분야에도 이렇게 적용</h2><p>일반 기업의 HRM 원리를 산업별 직무로 연결</p></div></div>
-<div class="table-scroll"><table class="data small-table"><thead><tr><th>일반 기업 HRM</th><th>관광·호텔 분야 적용</th></tr></thead><tbody><tr><td>채용관리</td><td>호텔 프런트·객실 직원 채용</td></tr><tr><td>근태관리</td><td>교대근무·주말근무 관리</td></tr><tr><td>교육훈련</td><td>서비스 교육·고객 응대 훈련</td></tr><tr><td>성과관리</td><td>고객만족·서비스 품질 KPI</td></tr><tr><td>보상관리</td><td>성과급·근무수당·복리후생</td></tr><tr><td>이직관리</td><td>호텔 종사자 이직·유지 전략</td></tr><tr><td>HR 데이터</td><td>성수기 인력수요·이직률 분석</td></tr><tr><td>운영조직 설계</td><td>시니어 레지던스 프런트·컨시어지·F&amp;B·헬스케어 인력구성</td></tr><tr><td>개관 준비</td><td>Pre-opening 채용·교육·시범운영·SOP</td></tr><tr><td>사업성과</td><td>입주율·서비스 품질·인건비·운영손익(P&amp;L) 관리</td></tr></tbody></table></div>
+<div class="table-scroll"><table class="data small-table hrm-map"><thead><tr><th>일반 기업 HRM</th><th>관광·호텔 분야 적용</th></tr></thead><tbody><tr class="row-core"><td>채용관리</td><td>호텔 프런트·객실 직원 채용</td></tr><tr class="row-core"><td>근태관리</td><td>교대근무·주말근무 관리</td></tr><tr class="row-core"><td>교육훈련</td><td>서비스 교육·고객 응대 훈련</td></tr><tr class="row-core"><td>성과관리</td><td>고객만족·서비스 품질 KPI</td></tr><tr class="row-core"><td>보상관리</td><td>성과급·근무수당·복리후생</td></tr><tr class="row-core"><td>이직관리</td><td>호텔 종사자 이직·유지 전략</td></tr><tr class="row-core"><td>HR 데이터</td><td>성수기 인력수요·이직률 분석</td></tr><tr class="row-launch"><td>운영조직 설계</td><td>시니어 레지던스 프런트·컨시어지·F&amp;B·헬스케어 인력구성</td></tr><tr class="row-launch"><td>개관 준비</td><td>Pre-opening 채용·교육·시범운영·SOP</td></tr><tr class="row-launch"><td>사업성과</td><td>입주율·서비스 품질·인건비·운영손익(P&amp;L) 관리</td></tr></tbody></table></div>
+<p class="hrm-map-legend"><span class="lg lg-core">●</span> 일상 운영 HR(채용~HR데이터) · <span class="lg lg-launch">●</span> 신규 오픈·확장 HR(운영조직 설계~사업성과)</p>
 <p>이와 같이 실제 사례를 바꾸면 일반기업 인사팀뿐 아니라 <strong>호텔·리조트·관광기업·스타트업</strong>의 인사관리 직무에도 연결됩니다.</p>
 <div class="note" id="haevichi-od">
 <p><strong>지금 열린 자리로 보면 — 해비치호텔앤드리조트(주) 「조직문화/조직개발(Organizational Culture &amp; Development)」 매니저~책임매니저</strong></p>
