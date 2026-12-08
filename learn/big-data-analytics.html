@@ -411,7 +411,9 @@
     .a1-search .a1-search-count { font-size: 12px; font-weight: 700; color: #56697c; white-space: nowrap; }
     .a1map .a1-ch.a1-hide, .a1map .a1-list.a1-hide, .a1map .a1-list > li.a1-hide { display: none; }
     /* 4장·5장 한눈에 보기 — 교재 목차 표를 그대로 압축해 둔다 */
-    .learn-article .a1map .a1-glance-wrap { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; align-items: start; }
+    .learn-article .a1map .a1-glance-wrap { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; align-items: start; position: relative; }
+    .learn-article .a1map .a1-glance-wrap::before { content: ""; position: absolute; top: 2px; bottom: 2px; left: 50%; border-left: 2px dashed #8d99a3; }
+    @media (max-width: 620px) { .learn-article .a1map .a1-glance-wrap::before { display: none; } }
     .learn-article .a1map .a1-glance { width: 100%; border-collapse: collapse; margin: 2px 0 16px; font-size: 12.5px; background: #fff; }
     .learn-article .a1map .a1-glance caption { text-align: left; font-size: 12.5px; font-weight: 800; color: #1f4a2e; margin-bottom: 6px; }
     .learn-article .a1map .a1-glance th { text-align: left; background: #eef6ef; color: #1f4a2e; padding: 6px 9px; border: 1px solid #d7e6da; font-size: 11.5px; }
