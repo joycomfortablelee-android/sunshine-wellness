@@ -2,9 +2,6 @@ User-agent: *
 Allow: /
 # 작업일지 — 학생 이름 · 출결이 있어 검색 로봇을 막는다
 Disallow: /docs/
-# 교육자료 허브 — 학생용 비공개 교육 콘텐츠라 검색 노출을 막는다(하위 공개 페이지는 막지 않음)
-Disallow: /learn/$
-Disallow: /learn/index.html
 # 교재 저작권 — 출판사 PPTX 요약이라 검색 노출을 막는다
 Disallow: /learn/org-theory-14chapter-workbook.html
 Disallow: /learn/org-behavior-13chapter-workbook.html
