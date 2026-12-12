@@ -124,7 +124,18 @@ body{overflow-x:hidden}
           <p class="wrong-why"><b>② 신뢰도</b> — "A를 샀을 때 B도 살 확률", 즉 P(B|A) = P(A∩B)/P(A)이다. 분모가 "전체 건수"가 아니라 "A가 발생한 건수"라는 점이 지지도와 다르다.</p>
           <p class="wrong-why"><b>③ 향상도</b> — 신뢰도를 B의 발생확률로 한 번 더 나눈 값, P(B|A)÷P(B)다. 1보다 크면 "A가 B 발생을 끌어올렸다"는 뜻이라 규칙의 유용성을 본다.</p>
           <p class="wrong-why"><b>④ 민감도</b> — 연관분석 지표가 아니라 분류모형 평가 지표다(실제 양성 중 모형이 양성으로 맞힌 비율, TP/(TP+FN)). 단원 자체가 다르다.</p>
-          <div class="memory">핵심 암기 · 지지도 = P(A∩B) / 신뢰도 = P(B|A) / 향상도 = P(B|A)÷P(B)</div>
+          <p style="margin:10px 0 6px;font-weight:700">숫자를 활용한 예시 — 편의점 전체 구매 거래 100건(커피 A 50건 · 빵 B 30건 · 동시구매 20건)</p>
+          <img alt="전체 구매 거래 100건 중 커피(A) 50건, 빵(B) 30건, 동시 구매(교집합) 20건, 커피만 30건, 빵만 10건, 둘 다 안 산 경우 40건을 보여주는 벤다이어그램" loading="lazy" src="../images/association-support-confidence-lift-venn.png" style="max-width:480px;width:100%;display:block;margin:6px auto 10px;border-radius:10px">
+          <table style="width:100%;border-collapse:collapse;font-size:13.5px;margin:0 0 10px">
+            <thead><tr><th style="text-align:left;border-bottom:1px solid #e3e3de;padding:5px 7px">구분</th><th style="text-align:left;border-bottom:1px solid #e3e3de;padding:5px 7px">계산 방법</th><th style="text-align:left;border-bottom:1px solid #e3e3de;padding:5px 7px">계산 결과</th></tr></thead>
+            <tbody>
+              <tr><td style="padding:5px 7px;border-bottom:1px solid #f0f0ea">지지도</td><td style="padding:5px 7px;border-bottom:1px solid #f0f0ea">동시발생 건수 ÷ 전체 건수 = 20/100</td><td style="padding:5px 7px;border-bottom:1px solid #f0f0ea">20%</td></tr>
+              <tr><td style="padding:5px 7px;border-bottom:1px solid #f0f0ea">신뢰도</td><td style="padding:5px 7px;border-bottom:1px solid #f0f0ea">동시발생 건수 ÷ A 발생 건수 = 20/50</td><td style="padding:5px 7px;border-bottom:1px solid #f0f0ea">40%</td></tr>
+              <tr><td style="padding:5px 7px;border-bottom:1px solid #f0f0ea">향상도</td><td style="padding:5px 7px;border-bottom:1px solid #f0f0ea">신뢰도 ÷ B의 지지도 = 0.4/0.3</td><td style="padding:5px 7px;border-bottom:1px solid #f0f0ea">약 1.33배</td></tr>
+              <tr><td style="padding:5px 7px">민감도 <small style="color:#999">(분류모형 지표)</small></td><td style="padding:5px 7px">정확히 예측한 양성 ÷ 실제 양성 = 40/50</td><td style="padding:5px 7px">80%</td></tr>
+            </tbody>
+          </table>
+          <div class="memory">핵심 암기 · 분모가 전체 건수면 지지도, A의 발생 건수면 신뢰도, 신뢰도를 B의 지지도로 나누면 향상도. 민감도는 TP/(TP+FN)인 분류모형 지표다.</div>
           <p class="pgref">📖 교재(윤종식 민트책) p.467~470 — 7절 연관분석, 지지도·신뢰도·향상도 정의 부분입니다.</p>
         </div>
       </article>
