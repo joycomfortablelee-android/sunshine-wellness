@@ -1588,7 +1588,7 @@
           </ul>
           <p class="rb-n"><b>1교시가 끝나면 2층으로 올라갑니다</b> — 1교시는 <strong>2106호(1층)</strong>, 2 · 3교시는 <strong>2210호(2층)</strong>입니다. 쉬는 시간 10분 안에 이동하고, <strong>세 교시 모두 PC실</strong>이므로 실습 파일은 개인 저장소나 이메일에 올려 두어야 이어서 작업할 수 있습니다.</p>
         </div>
-        <p class="toc-pills"><b class="toc-t">목차</b><a class="mapl mini toc" href="#p01">01 빅데이터란</a><a class="mapl mini toc" href="#p02">02 데이터는 어디서</a><a class="mapl mini toc" href="#p03">03 분석 다섯 걸음</a><a class="mapl mini toc" href="#p04">04 대표 분석 기법</a><a class="mapl mini toc" href="#cluster">05 군집분석</a><a class="mapl mini toc" href="#p05">06 도구·프로그램</a><a class="mapl mini toc" href="#orange-part">07 Orange 실습</a><a class="mapl mini toc" href="#p06">08 빅데이터 공모전</a><a class="mapl mini toc" href="#수상작서가">★ 수상작 서가</a><a class="mapl mini toc" href="#p07">09 자격증</a><a class="mapl mini toc" href="#p08m">10 학습 경로</a><a class="mapl mini toc" href="#p09">11 미디어 · 담론 분석</a><a class="mapl mini toc" href="#p10">12 키워드 · 트렌드</a><a class="mapl mini toc" href="#p11">13 현장 적용 · 호텔</a><a class="mapl mini toc" href="#anova">14 분산분석</a><a class="mapl mini toc" href="#regression-part">15 회귀분석</a><a class="mapl mini toc" href="#assoc-course-part">16 연관성 분석</a><a class="mapl mini toc" href="#knn-kmeans-part">17 KNN·K-means</a><a class="mapl mini toc" href="#hyptest-course-part">18 가설검정</a></p>
+        <p class="toc-pills"><b class="toc-t">목차</b><a class="mapl mini toc" href="#p01">01 빅데이터란</a><a class="mapl mini toc" href="#p02">02 데이터는 어디서</a><a class="mapl mini toc" href="#p03">03 분석 다섯 걸음</a><a class="mapl mini toc" href="#p04">04 대표 분석 기법</a><a class="mapl mini toc" href="#cluster">05 군집분석</a><a class="mapl mini toc" href="#p05">06 도구·프로그램</a><a class="mapl mini toc" href="#orange-part">07 Orange 실습</a><a class="mapl mini toc" href="#p06">08 빅데이터 공모전</a><a class="mapl mini toc" href="#수상작서가">★ 수상작 서가</a><a class="mapl mini toc" href="#p07">09 자격증</a><a class="mapl mini toc" href="#p08m">10 학습 경로</a><a class="mapl mini toc" href="#p09">11 미디어 · 담론 분석</a><a class="mapl mini toc" href="#p10">12 키워드 · 트렌드</a><a class="mapl mini toc" href="#p11">13 현장 적용 · 호텔</a><a class="mapl mini toc" href="#anova">14 분산분석</a><a class="mapl mini toc" href="#regression-part">15 회귀분석</a><a class="mapl mini toc" href="#assoc-course-part">16 연관성 분석</a><a class="mapl mini toc" href="#hyptest-course-part">17 가설검정</a></p>
         </div>
         <div class="syl-box cal">
           <p class="syl-t"><a href="academic-calendar-bigdata.html" target="_blank" rel="noopener">2학기 학사일정 달력 ↗</a></p>
@@ -2263,6 +2263,10 @@
               <tr><th>잘 맞는 자료</th><td>표본이 비교적 작을 때</td><td>표본이 클 때</td></tr>
             </tbody>
           </table>
+          <ul class="reslist tight">
+            <li class="fresh"><a class="pill-violet shine-it" href="adsp3/5-deep-48-knn-vs-kmeans-q18.html" target="_blank" rel="noopener">🧮 바로 풀어보기 — K-NN은 왜 군집화가 아닐까? ↗</a>
+              <span class="desc">위 표의 비계층적 군집(K-means)과 헷갈리기 쉬운 K-NN(분류)을 구분하는 문제. 그림 비교·관광 분야 예시·선택지별 해설 포함.</span></li>
+          </ul>
           <p class="cl-step"><b>노경섭(SPSS) 방식의 흔한 순서</b> — ① <b>계층적 군집</b>의 덴드로그램 · 응집계수로 군집이 몇 개가 적당한지 본다 → ② 그 수로 <b>K-means</b>를 돌린다. 두 단계 모두 비지도입니다.</p>
           <p class="cl-h">헷갈리기 쉬운 지점 둘</p>
           <ul>
@@ -2270,10 +2274,6 @@
             <li>군집으로 얻은 유형 이름을 정답으로 삼아 <b>분류 모델을 다시 학습</b>시키면(예: 새 여행자가 어느 유형인지 맞히는 모델), 그 두 번째 단계는 지도학습입니다. 실무에서 「군집 → 분류」로 이어 쓰는 경우가 많습니다.</li>
           </ul>
           <p class="cl-ad"><span>ADsP</span>「군집분석은 비지도학습」 · 「계층적(병합 · 분할 / 연결법 · 덴드로그램) vs 비계층적(K-means — k를 미리 지정)」 — 두 가지가 단골입니다.</p>
-          <ul class="reslist tight">
-            <li class="fresh"><a class="pill-violet shine-it" href="adsp3/5-deep-48-knn-vs-kmeans-q18.html" target="_blank" rel="noopener">🧮 바로 풀어보기 — K-NN은 왜 군집화가 아닐까? ↗</a>
-              <span class="desc">방금 본 「지도 vs 비지도」 구분을 K-NN(분류)과 K-means(군집) 두 알고리즘 이름으로 다시 확인하는 문제. 그림 비교·관광 분야 예시·선택지별 해설 포함.</span></li>
-          </ul>
         </div>
         <div class="cl-q"><p class="cl-qq">Q2. 그럼 군집분석 중에도 지도학습은 없나?</p>
           <p class="cl-a"><b>정확히 말하면 군집분석에는 지도학습이 없습니다.</b> 정의 자체가 「정답 없이 묶는 것」이라, <mark class="pm-hl">정답을 주고 나누면 그때부터는 분류라고 부릅니다.</mark> 다만 경계에 있는 것이 둘 있습니다.</p>
@@ -2327,7 +2327,7 @@
             <li><b>계층적 분할형(Divisive)</b>과 <b>비계층적 분할 기반(Partitioning)</b>은 이름이 비슷하지만 서로 다른 개념입니다 — ②와 ③을 혼동하지 않도록 주의합니다.</li>
             <li><b>HDBSCAN</b>(Hierarchical DBSCAN, 계층적 밀도 기반 군집)은 밀도 기반이면서 계층 구조도 함께 활용해 두 축에 걸칩니다. <b>SOM</b>은 차원 축소·시각화 목적으로도 쓰여 군집을 얻으려면 후속 처리가 필요할 수 있습니다.</li>
             <li>「이상치 처리」는 일반적 경향이며 알고리즘·설정에 따라 달라집니다.</li>
-            <li><b>K-means</b>와 <b>K-NN(K-Nearest Neighbor)</b>도 이름이 비슷해 자주 혼동됩니다 — <b>K-means</b>는 정답 없이 묶는 비지도학습 <b>군집화</b>, <b>K-NN</b>은 정답(label)을 아는 지도학습 <b>분류</b>입니다. <a href="#knn-kmeans-part">파트 17 KNN·K-means 구분 ↓</a></li>
+            <li><b>K-means</b>와 <b>K-NN(K-Nearest Neighbor)</b>도 이름이 비슷해 자주 혼동됩니다 — <b>K-means</b>는 정답 없이 묶는 비지도학습 <b>군집화</b>, <b>K-NN</b>은 정답(label)을 아는 지도학습 <b>분류</b>입니다. <a href="adsp3/5-deep-48-knn-vs-kmeans-q18.html" target="_blank" rel="noopener">K-NN·K-means 구분 문제 풀어보기 ↗</a></li>
           </ul>
           <p class="cl-h">함께 알아 둘 것</p>
           <ul>
@@ -3091,15 +3091,7 @@
         <li><a href="adsp3/5-deep-33-apriori.html" target="_blank" rel="noopener">④ Apriori 실습예제 슬라이드 ↗</a></li>
       </ul>
 
-      <h2 class="learn-part pt-part pp-3" id="knn-kmeans-part"><span class="pt"><i>파트</i><b>17</b></span><span class="pt-ti">분류 vs 군집 — KNN과 K-means 구분</span><span class="pt-sub">이름이 비슷해 가장 헷갈리는 두 알고리즘 — <strong>K-NN은 정답(label)을 아는 지도학습 분류</strong>, <strong>K-means는 정답 없이 묶는 비지도학습 군집화</strong>입니다. 파트 05에서 본 지도·비지도 구분을 알고리즘 이름으로 다시 확인합니다.</span></h2>
-      <p class="adsp-back"><a href="#classify-part">↑ ADsP 3과목 지도 · p401 KNN(분류분석)으로 올라가기</a></p>
-      <ul class="reslist tight">
-        <li class="fresh"><a href="adsp3/5-deep-48-knn-vs-kmeans-q18.html" target="_blank" rel="noopener">① K-NN은 왜 군집화가 아닐까? — 5지선다 + 그림 비교 + 관광 분야 예시 ↗</a>
-          <span class="desc">문제 → 그림으로 비교하기 → 정답 및 선택지별 해설 → 핵심 차이 비교표 → 관광 분야 예시 → 시험 해설 복사.</span></li>
-        <li><a href="#cluster">② 파트 05 군집분석 — 지도·비지도 구분 다시 보기 ↗</a></li>
-      </ul>
-
-      <h2 class="learn-part pt-part pp-4" id="hyptest-course-part"><span class="pt"><i>파트</i><b>18</b></span><span class="pt-ti">가설검정 핵심 — 귀무가설과 대립가설</span><span class="pt-sub">파트 14 분산분석의 F검정도 결국 <strong>귀무가설을 기각할 것인가</strong>의 문제입니다 — 그 판단의 논리적 흐름을 한 문제로 짚습니다.</span></h2>
+      <h2 class="learn-part pt-part pp-4" id="hyptest-course-part"><span class="pt"><i>파트</i><b>17</b></span><span class="pt-ti">가설검정 핵심 — 귀무가설과 대립가설</span><span class="pt-sub">파트 14 분산분석의 F검정도 결국 <strong>귀무가설을 기각할 것인가</strong>의 문제입니다 — 그 판단의 논리적 흐름을 한 문제로 짚습니다.</span></h2>
       <p class="adsp-back"><a href="#hyptest-part">↑ ADsP 3과목 지도 · p264 추정과 가설검정으로 올라가기</a></p>
       <ul class="reslist tight">
         <li class="fresh"><a class="hl-yl" href="adsp3/4-deep-41-hypothesis-testing-null-alt-q16.html" target="_blank" rel="noopener">① 귀무가설과 대립가설 — 시험문제·해설·논리적 흐름도 한 화면 ↗</a>
@@ -3107,7 +3099,7 @@
         <li><a href="#anova">② 파트 14 분산분석 — 귀무가설·대립가설 실전 적용(F검정) 다시 보기 ↗</a></li>
       </ul>
 
-      <h2 class="learn-part pt-part pp-6" id="p12"><span class="pt"><i>파트</i><b>19</b></span><span class="pt-ti">교재</span><span class="pt-sub">이 모듈이 손으로 직접 다루는 도구 — <a href="#orange-part"><strong>파트 07의 Orange</strong></a> — 를 처음부터 끝까지 따라가며 익히는 책입니다.</span></h2>
+      <h2 class="learn-part pt-part pp-6" id="p12"><span class="pt"><i>파트</i><b>18</b></span><span class="pt-ti">교재</span><span class="pt-sub">이 모듈이 손으로 직접 다루는 도구 — <a href="#orange-part"><strong>파트 07의 Orange</strong></a> — 를 처음부터 끝까지 따라가며 익히는 책입니다.</span></h2>
       <ul class="reslist tight books grid2 beige">
         <li class="fresh">
           <a href="https://www.yes24.com/product/goods/194188912" target="_blank" rel="noopener">「오렌지3로 쉽게 배우는 머신러닝과 데이터 분석」[개정판] — 장원두 외 지음 ↗</a>
