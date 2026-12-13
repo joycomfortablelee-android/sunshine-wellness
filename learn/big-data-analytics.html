@@ -2157,9 +2157,9 @@
           <div class="vscol">
             <div class="vsroot"><span class="ri">⛏️</span>Data Mining<small>과거 데이터의 추세에 의존한다</small></div>
             <div class="vs-chiprow">
-              <div class="vs-chip"><span class="ci">🛒</span><span class="ct"><b>연관 분석 Association</b><span>예) 장바구니 내 상품 간 상관관계 식별</span></span></div>
+              <div class="vs-chip"><span class="ci">🛒</span><span class="ct"><b>연관 분석 Association</b><span>if-then 규칙(예: 기저귀→맥주) — 목표(정답) 없이 함께 나타나는 상품 패턴을 찾는 비지도학습</span></span></div>
               <div class="vs-chip"><span class="ci">📈</span><span class="ct"><b>회귀 분석 Regression</b><span>예) 소득 수준·판매가격 → 예상 판매실적</span></span></div>
-              <div class="vs-chip"><span class="ci">🗂️</span><span class="ct"><b>분류 Classification</b><span>의사결정나무 · 수학공식 · if-then 규칙</span></span></div>
+              <div class="vs-chip"><span class="ci">🗂️</span><span class="ct"><b>분류 Classification</b><span>의사결정나무 · 수학공식 · if-then 규칙 — 정해진 목표(정답 레이블)를 맞히는 지도학습. 연관분석의 if-then과는 다름</span></span></div>
             </div>
           </div>
         </div>
@@ -2259,10 +2259,6 @@
               <tr><th>잘 맞는 자료</th><td>표본이 비교적 작을 때</td><td>표본이 클 때</td></tr>
             </tbody>
           </table>
-          <ul class="reslist tight">
-            <li class="fresh"><a class="pill-violet shine-it" href="adsp3/5-deep-48-knn-vs-kmeans-q18.html" target="_blank" rel="noopener">🧮 바로 풀어보기 — K-NN은 왜 군집화가 아닐까? ↗</a>
-              <span class="desc">위 표의 비계층적 군집(K-means)과 헷갈리기 쉬운 K-NN(분류)을 구분하는 문제. 그림 비교·관광 분야 예시·선택지별 해설 포함.</span></li>
-          </ul>
           <p class="cl-step"><b>노경섭(SPSS) 방식의 흔한 순서</b> — ① <b>계층적 군집</b>의 덴드로그램 · 응집계수로 군집이 몇 개가 적당한지 본다 → ② 그 수로 <b>K-means</b>를 돌린다. 두 단계 모두 비지도입니다.</p>
           <p class="cl-h">헷갈리기 쉬운 지점 둘</p>
           <ul>
@@ -2318,6 +2314,10 @@
               <tr><th>비계층적 활용*</th><th>⑦ 격자 기반</th><td>STING · CLIQUE</td><td>공간을 <b>칸(격자)</b>으로 나눠 칸끼리 묶음</td><td>격자 설정·데이터에 좌우</td><td>방법·설정에 따라 다름</td><td>대규모 위치 데이터를 빠르게 요약</td></tr>
             </tbody>
           </table></div>
+          <ul class="reslist tight">
+            <li class="fresh"><a class="pill-violet shine-it" style="padding:4px 12px;font-size:12.5px" href="adsp3/5-deep-48-knn-vs-kmeans-q18.html" target="_blank" rel="noopener">🧮 바로 풀어보기 — K-NN은 왜 군집화가 아닐까? ↗</a>
+              <span class="desc">위 표의 비계층적 군집(K-means)과 헷갈리기 쉬운 K-NN(분류)을 구분하는 문제. 그림 비교·관광 분야 예시·선택지별 해설 포함.</span></li>
+          </ul>
           <p class="cl-h">헷갈리기 쉬운 이름</p>
           <ul>
             <li><b>계층적 분할형(Divisive)</b>과 <b>비계층적 분할 기반(Partitioning)</b>은 이름이 비슷하지만 서로 다른 개념입니다 — ②와 ③을 혼동하지 않도록 주의합니다.</li>
