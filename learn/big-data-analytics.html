@@ -2160,6 +2160,30 @@
       <p class="dm-note"><b>헷갈리기 쉬운 점</b> — 지도 · 비지도로 나뉘는 것은 <b>머신러닝(학습 방식)</b>입니다. 데이터 마이닝은 데이터에서 쓸모 있는 패턴을 찾는 <b>일(과정) 전체</b>이고, 그 안에서 분류 · 예측은 지도학습, 군집 · 연관규칙은 비지도학습 <b>기법을 가져다 씁니다</b>.</p>
       <p class="dmx-h" id="dmx-3"><span>③</span>지도 vs 비지도 — 정답을 주느냐, 안 주느냐</p>
       <p>아래 네 기법 가운데 <strong>③ 군집 분석</strong>과 <strong>④ 예측 분석</strong>은 사실 <strong>머신러닝</strong>의 서로 다른 갈래에 놓입니다. 정답(레이블)을 미리 알려주고 학습시키는 것이 <strong>지도학습</strong> — <em>분류</em>와 <em>회귀</em>가 여기 속하고, <strong>④ 예측 분석</strong>이 그 예입니다. 정답 없이 데이터의 특징만 보고 비슷한 것끼리 스스로 묶게 하는 것이 <strong>비지도학습</strong> — <em>군집분석</em>과 <em>차원축소</em>가 여기 속하고, <strong>③ 군집 분석</strong>이 그 예입니다. 이 영상에서 두 방식의 차이를 그림으로 짚습니다.</p>
+      <p class="dm-note"><b>헷갈리기 쉬운 점</b> — 머신러닝과 지도학습은 서로 대립하는 개념이 아니라 <b>상위개념과 하위개념</b>의 관계입니다. <b>머신러닝</b>(데이터를 학습해 예측하거나 패턴을 발견하는 기술) 아래 <b>지도학습 · 비지도학습 · 강화학습</b> 세 갈래가 있고, 그 각각이 다시 분류 · 회귀 / 군집화 · 연관분석 / 행동 선택 · 보상 최대화로 나뉩니다.</p>
+      <ol class="vcards c3 steps">
+        <li class="t-gold"><span class="vt">정답 있음</span><span class="vh">지도학습 (Supervised Learning)</span><span class="vd"><em>분류</em>(Classification) · <em>회귀</em>(Regression)</span></li>
+        <li class="t-violet"><span class="vt">정답 없음</span><span class="vh">비지도학습 (Unsupervised Learning)</span><span class="vd"><em>군집화</em>(Clustering) · <em>연관분석</em>(Association)</span></li>
+        <li class="t-rose"><span class="vt">보상 기반 학습</span><span class="vh">강화학습 (Reinforcement Learning)</span><span class="vd">행동 선택 → 보상 최대화</span></li>
+      </ol>
+      <p class="dmx-h"><span>③-1</span>예측은 모두 회귀분석일까? — 분류(Classification) vs 회귀(Regression)</p>
+      <p>그렇지 않습니다. 예측하려는 대상에 따라 분류와 회귀로 구분합니다 — 대상이 <b>범주형 변수</b>면 분류, <b>연속형 수치</b>면 회귀입니다.</p>
+      <div class="scroll"><table><thead><tr><th>구분</th><th>분류(Classification)</th><th>회귀(Regression)</th></tr></thead><tbody>
+        <tr><td>예측 대상</td><td>범주형 변수</td><td>연속형 수치</td></tr>
+        <tr><td>장비 사례</td><td>정상 또는 고장</td><td>장비의 남은 수명</td></tr>
+        <tr><td>관광 사례</td><td>관광객의 재방문 여부</td><td>관광객의 예상 소비금액</td></tr>
+        <tr><td>호텔 사례</td><td>예약 취소 여부</td><td>다음 달 객실 매출액</td></tr>
+        <tr><td>외식 사례</td><td>고객의 재구매 여부</td><td>예상 주문금액</td></tr>
+        <tr><td>학습 유형</td><td>지도학습</td><td>지도학습</td></tr>
+      </tbody></table></div>
+      <p class="dmx-h"><span>③-2</span>장비 고장 예측 사례 — 숫자로 나와도 분류일 수 있다</p>
+      <div class="scroll"><table><thead><tr><th>온도</th><th>진동</th><th>실제 고장 여부(Label)</th></tr></thead><tbody>
+        <tr><td>40℃</td><td>낮음</td><td>정상</td></tr>
+        <tr><td>95℃</td><td>높음</td><td>고장</td></tr>
+        <tr><td>45℃</td><td>낮음</td><td>정상</td></tr>
+        <tr><td>98℃</td><td>높음</td><td>고장</td></tr>
+      </tbody></table></div>
+      <p>이 데이터로 머신러닝 모델이 온도 · 진동과 고장 여부의 관계를 학습합니다. 새로운 장비가 <b>온도 97℃ · 높은 진동</b>으로 들어오면, 모델은 <b>고장 가능성 90%</b>라는 숫자를 내놓습니다(가상의 예측 결과 — 이진분류 Binary Classification). <b>90%라는 숫자로 나오더라도, 궁극적인 예측 대상이 「정상 또는 고장」이라는 범주이므로 이는 분류 문제</b>에 해당합니다.</p>
       <ul class="reslist">
         <li>
           <a class="pill-violet" href="https://video.golpoai.com/share/6798d5d2-6634-42f6-ac77-958b7f87c85a?version=0" target="_blank" rel="noopener">머신러닝 빅데이터 분석 — 지도학습·비지도학습 ↗</a>
