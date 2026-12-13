@@ -678,7 +678,7 @@
     .learn-article .dm-quiz[open] summary { border-radius: 10px 10px 0 0; }
     .learn-article .dm-quiz-body { padding: 12px 14px; background: #fffbef; border: 1px solid #ecd27a; border-top: 0; border-radius: 0 0 10px 10px; font-size: 13.2px; line-height: 1.7; color: #4a3a0c; }
     .learn-article .dm-quiz-q { margin: 0 0 8px; font-weight: 800; color: #33475b; }
-    .learn-article .dm-quiz-opts { margin: 0 0 10px; padding-left: 22px; }
+    .learn-article .dm-quiz-opts { margin: 0 0 10px; padding-left: 0; list-style: none; }
     .learn-article .dm-quiz-opts li { margin: 3px 0; }
     .learn-article .dm-quiz-opts li.correct { font-weight: 800; color: #1f6a4d; }
     .learn-article .dm-quiz-a { margin: 0; padding-top: 8px; border-top: 1px dashed #ecd27a; }
@@ -2170,6 +2170,19 @@
         <div class="vsbadge">VS</div>
       </div>
       <p class="dm-con-check"><span>확인 질문</span>「호텔 예약 데이터에서 취소한 고객들의 공통된 패턴을 찾아내는 것」과 「그 패턴으로 새로 들어온 예약이 취소될지를 미리 예측하는 모델을 만드는 것」 — 각각 데이터마이닝과 머신러닝 중 어느 쪽인가? 그 이유는?</p>
+      <details class="dm-quiz">
+        <summary>사지선다 1문제 · 데이터마이닝 vs 머신러닝 ↓</summary>
+        <div class="dm-quiz-body">
+          <p class="dm-quiz-q">Q. 다음 중 데이터마이닝(Data Mining)과 머신러닝(Machine Learning)의 구분으로 가장 적절한 것은?</p>
+          <ol class="dm-quiz-opts">
+            <li>① 데이터마이닝은 미래 데이터를 예측하는 데 중점을 두고, 머신러닝은 과거 데이터에서 패턴을 발견하는 데 중점을 둔다.</li>
+            <li class="correct">② 데이터마이닝은 데이터 속의 패턴·규칙·무리를 찾아내는 데 목적을 두고, 머신러닝은 그 데이터로 규칙을 스스로 학습해 미래를 예측·자동화하는 데 중점을 둔다.</li>
+            <li>③ 데이터마이닝과 머신러닝은 완전히 동일한 개념으로, 부르는 사람에 따라 이름만 다를 뿐이다.</li>
+            <li>④ 빅데이터는 머신러닝의 하위 기법이고, 데이터마이닝은 AI의 상위 개념이다.</li>
+          </ol>
+          <p class="dm-quiz-a"><b>정답 ②</b> — 데이터마이닝은 "무엇을 발견하나"(목적), 머신러닝은 "어떻게 학습시키나"(방법)에 중점을 둡니다. ①은 둘의 중점을 서로 바꿔 쓴 함정, ③은 "전산학자는 머신러닝, 통계학자는 데이터마이닝"이라 불러온 것을 "동일 개념"으로 과장한 함정, ④는 포함관계를 임의로 지어낸 함정입니다.</p>
+        </div>
+      </details>
       <p class="dm-note">ADsP 3과목(데이터분석)으로 보면 — 지도학습의 <b>회귀·분류</b>는 4장 3절 회귀분석(p287)·5장 2절 분류분석(p393)에, 비지도학습의 <b>군집화</b>는 5장 6절 군집분석(p446)에, 데이터마이닝의 <b>연관분석</b>은 5장 7절 연관분석(p467)에 그대로 대응합니다. <a href="#ADsP3과목지도">↓ ADsP 3과목 지도에서 확인</a></p>
       <p class="note" style="font-size:12px;color:#8a938f;margin:4px 0 0">더 자세한 가지치기 그림은 <a href="data-mining-mindmap.html#ml-vs-dm" target="_blank" rel="noopener">데이터 마이닝 마인드맵 ↗</a>에도 있습니다.</p>
       <h3>데이터 마이닝과 머신러닝 — 머신러닝의 두 갈래: 지도학습 · 비지도학습</h3>
