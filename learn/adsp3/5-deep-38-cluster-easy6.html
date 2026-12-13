@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>군집분석 쉬운 문제 6선 · 6절 알약 모음에서 바로 풀리는 것만</title>
+<title>군집분석 개념 + 쉬운 문제 9선 · 6절 알약 모음 통합판</title>
 <style>
 :root {
   --navy:#14385f; --navy2:#1e527f; --blue:#2c6cab; --teal:#1c8f8b;
@@ -29,6 +29,22 @@ body{overflow-x:hidden}
 .eyebrow{font-size:11px;font-weight:900;letter-spacing:.12em;color:var(--blue)}
 .slide-head h2{margin:3px 0 0;font-size:21px;color:var(--navy)}
 .count{background:#f1f6fb;color:#5f7285;border:1px solid #dce6ef;border-radius:999px;padding:6px 10px;font-size:13px;font-weight:800;white-space:nowrap}
+.visual-card{background:#fff;border-left:1px solid var(--line);border-right:1px solid var(--line);padding:22px 22px 14px}
+.connection{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:12px;background:#fff;border-left:1px solid var(--line);border-right:1px solid var(--line);padding:12px 22px 16px}
+.connection .line{height:1px;background:#d8e3ec}
+.connection-pill{background:#eef6ff;border:1px solid #c9ddf1;color:var(--navy);font-size:14px;font-weight:900;border-radius:999px;padding:8px 14px;text-align:center}
+.d-cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px}
+.d-card{background:#f7fafd;border:1px solid var(--line);border-radius:12px;padding:14px}
+.d-card b{display:block;color:var(--navy);font-size:14px;margin-bottom:4px}
+.d-card span{font-size:12.5px;color:var(--muted);line-height:1.5}
+.d-note{margin-top:10px;font-size:12.5px;color:var(--muted);text-align:center}
+table.d-table{width:100%;border-collapse:collapse;font-size:12.5px;margin-top:6px}
+table.d-table th,table.d-table td{border:1px solid var(--line);padding:8px 9px;text-align:center}
+table.d-table th{background:#edf3f8;color:var(--navy)}
+.dendro-wrap{display:flex;justify-content:center;padding:8px 0}
+svg.dendro{width:100%;max-width:360px;height:150px}
+.elbow-wrap{display:flex;justify-content:center;padding:8px 0}
+svg.elbow{width:100%;max-width:320px;height:140px}
 .question-card{background:#fff;border:1px solid var(--line);border-radius:0 0 18px 18px;padding:24px 26px 27px;box-shadow:0 14px 34px rgba(20,56,95,.08);margin-bottom:16px}
 .question-head{display:flex;justify-content:space-between;gap:18px;align-items:flex-start;padding-bottom:15px;border-bottom:2px solid #edf3f8;margin-bottom:19px}
 .qnum{font-size:12px;font-weight:900;color:var(--blue);letter-spacing:.08em}
@@ -96,11 +112,11 @@ body{overflow-x:hidden}
   <header class="header">
     <div class="header-inner">
       <div>
-        <h1>5장 6절 군집분석 · 쉬운 문제 6선</h1>
-        <p>6절의 보라색 알약 12개를 전부 살펴 "바로 답이 보이는" 문제만 하나씩 추렸습니다. 전체 복습 전 가볍게 먼저 풀어보세요.</p>
+        <h1>5장 6절 군집분석 · 개념 + 쉬운 문제 9선</h1>
+        <p>앞 세 화면은 개념 그림을 먼저 보고 바로 아래 연결된 기출문제로 확인하고, 이어서 SOM·실루엣·거리측도 등 나머지 쉬운 문제까지 한 번에 풉니다. ("연결법·덴드로그램·K-means"와 "쉬운 문제 6선" 두 알약을 하나로 합친 통합판 · 중복 2문제 제거)</p>
       </div>
       <div style="display:flex;gap:8px;align-items:center;flex-wrap:wrap">
-        <div class="header-badge">★ 추천 문항 5 / 6</div>
+        <div class="header-badge">★ 추천 문항 7 / 9</div>
         <div class="header-badge">← → 방향키 지원</div>
       </div>
     </div>
@@ -112,50 +128,21 @@ body{overflow-x:hidden}
 
     <section class="slide active" data-index="0">
       <div class="slide-head">
-        <div><div class="eyebrow">EASY 01 / 연결법</div><h2>가장 먼 거리로 정의하는 연결법</h2></div>
-        <div class="count">1 / 6</div>
+        <div><div class="eyebrow">CONCEPT 01 / 개요</div><h2>군집분석이란</h2></div>
+        <div class="count">1 / 9</div>
       </div>
+      <div class="visual-card">
+        <div class="d-cards">
+          <div class="d-card"><b>정의</b><span>각 객체의 유사성을 측정해 유사성이 높은 대상끼리 집단으로 분류하는 비지도학습 분석방법</span></div>
+          <div class="d-card"><b>판별분석과 차이</b><span>판별분석은 "사전에" 집단을 알고 분류, 군집분석은 사전 정보 없이 학습을 통해 분류</span></div>
+        </div>
+      </div>
+      <div class="connection"><div class="line"></div><div class="connection-pill">↓ &nbsp; 기출 1번 연결 &nbsp; ↓</div><div class="line"></div></div>
       <article class="question-card featured">
         <span class="featured-badge">★ 추천 문항 · 꼭 보기</span>
-        <span class="fromtag">출처 · 계층적군집분석 이론정복 (p452–455)</span>
         <div class="question-head">
-          <div><div class="qnum">QUESTION 01</div><h3>군집 간 거리를 가장 먼 거리로 정의하는 연결법</h3></div>
-          <div class="source">38회 기출 · 44번</div>
-        </div>
-        <div class="label">문제</div>
-        <div class="question">두 군집에 속한 개체 간 거리 중 가장 먼 거리를 군집 간 거리로 정의하는 연결법은 무엇인가?</div>
-        <div class="options" data-correct="1">
-          <button type="button" class="option" data-i="0" onclick="selectOption(this)">① 최단연결법</button>
-          <button type="button" class="option" data-i="1" onclick="selectOption(this)">② 최장연결법</button>
-          <button type="button" class="option" data-i="2" onclick="selectOption(this)">③ 평균연결법</button>
-          <button type="button" class="option" data-i="3" onclick="selectOption(this)">④ 중심연결법</button>
-        </div>
-        <button class="answer-btn" onclick="toggleAnswer(this)">정답 · 해설 확인</button>
-        <div class="answer">
-          <div class="answer-title">정답 <strong>②</strong></div>
-          <p>최장연결법만 두 군집에서 가장 먼 개체 간의 거리를 기준으로 삼는다.</p>
-          <div class="choicecheck">
-            <div class="crow no"><b>① 오답</b>최단연결법은 <em>가장 가까운</em> 개체 간 거리를 기준으로 한다 — "가장 먼"과 반대다.</div>
-            <div class="crow ok"><b>② 정답</b>핵심 암기 · 최장 = 먼 둘.</div>
-            <div class="crow no"><b>③ 오답</b>평균연결법은 모든 개체 쌍의 <em>평균</em> 거리를 쓴다 — 극값 기준이 아니다.</div>
-            <div class="crow no"><b>④ 오답</b>중심연결법은 개체 간 거리가 아니라 군집의 <em>중심(centroid)</em> 간 거리를 쓴다.</div>
-          </div>
-          <div class="memory">핵심 암기 · 최단=가까운 둘 / 최장=먼 둘 / 평균=전체평균 / 중심=중심끼리</div>
-        </div>
-      </article>
-    </section>
-
-    <section class="slide" data-index="1">
-      <div class="slide-head">
-        <div><div class="eyebrow">EASY 02 / 개요</div><h2>군집분석에 맞는 분석 방법 고르기</h2></div>
-        <div class="count">2 / 6</div>
-      </div>
-      <article class="question-card featured">
-        <span class="featured-badge">★ 추천 문항 · 꼭 보기</span>
-        <span class="fromtag">출처 · 군집분석 개요 슬라이드 (p446–466)</span>
-        <div class="question-head">
-          <div><div class="qnum">QUESTION 02</div><h3>붓꽃 데이터로 군집을 나눌 때 적절한 기법</h3></div>
-          <div class="source">12회 기출 · 37번</div>
+          <div><div class="qnum">QUESTION 01</div><h3>붓꽃 데이터로 군집을 나눌 때 적절한 기법</h3></div>
+          <div class="source">12회 기출</div>
         </div>
         <div class="label">문제</div>
         <div class="question">150개의 식물 개체를 4개의 변수(꽃받침 길이, 꽃받침 폭, 꽃잎 길이, 꽃잎 폭)로 측정한 데이터를 사용하여 3개의 식물 군으로 구분하려 한다. 이때 사용 가능한 분석 방법으로 적절한 것은?</div>
@@ -168,29 +155,207 @@ body{overflow-x:hidden}
         <button class="answer-btn" onclick="toggleAnswer(this)">정답 · 해설 확인</button>
         <div class="answer">
           <div class="answer-title">정답 <strong>③</strong></div>
-          <p>레이블(품종) 없이 측정값의 유사성만으로 3개 군으로 나누는 것이 군집분석이다.</p>
+          <p>군집분석은 사전 레이블이 없는 데이터를 유사성을 기반으로 그룹화하는 비지도 학습 기법이다. 회귀분석은 연속형 종속변수를 예측할 때 사용되고, 시계열분석은 시간적 순서를 고려한 데이터를 분석하며, 연관분석은 항목 간의 관계를 탐색한다.</p>
           <div class="choicecheck">
-            <div class="crow no"><b>① 오답</b>회귀분석은 예측할 <em>종속변수</em>가 있을 때 쓴다 — 이 문제엔 종속변수가 없다.</div>
-            <div class="crow no"><b>② 오답</b>시계열분석은 <em>시간 순서</em>가 있는 데이터를 다룬다 — 측정값에는 시간 요소가 없다.</div>
-            <div class="crow ok"><b>③ 정답</b>사전 레이블 없이 유사성만으로 그룹화하는 비지도학습이 군집분석이다.</div>
-            <div class="crow no"><b>④ 오답</b>연관분석은 항목 간 동시발생 규칙을 찾는 기법이다 — "군으로 나누기"와 목적이 다르다.</div>
+            <div class="crow no"><b>① 오답</b>회귀분석은 <em>예측할 종속변수</em>가 있을 때 쓴다 — 이 문제엔 맞혀야 할 종속변수가 없다.</div>
+            <div class="crow no"><b>② 오답</b>시계열분석은 <em>시간 순서</em>가 있는 데이터를 다룬다 — 꽃받침·꽃잎 측정값에는 시간 요소가 없다.</div>
+            <div class="crow ok"><b>③ 정답</b>레이블(품종) 없이 측정값의 유사성만으로 3개 군으로 나누는 것이 바로 군집분석이다.</div>
+            <div class="crow no"><b>④ 오답</b>연관분석은 <em>동시 발생 규칙</em>(장바구니 분석 등)을 찾는 기법이다 — "군으로 나누기"와는 다른 목적이다.</div>
           </div>
-          <div class="memory">핵심 암기 · "몇 개의 군으로 나누자" → 군집분석</div>
-          <p class="pgref">📖 교재(윤종식 민트책) p.446~449 — 6절 군집분석 개요·개념 소개 부분을 보면 됩니다.</p>
+          <div class="memory">핵심 암기 · "몇 개의 군으로 나누자" → 군집분석(Cluster Analysis)</div>
+          <p class="pgref">📖 교재(윤종식 민트책) p.446~449 — 6절 군집분석 개요·개념 소개 부분입니다.</p>
+        </div>
+      </article>
+    </section>
+
+    <section class="slide" data-index="1">
+      <div class="slide-head">
+        <div><div class="eyebrow">CONCEPT 02 / 연결법</div><h2>군집 간 거리 — 연결법 4가지</h2></div>
+        <div class="count">2 / 9</div>
+      </div>
+      <div class="visual-card">
+        <table class="d-table">
+          <thead><tr><th>연결법</th><th>기준 거리</th></tr></thead>
+          <tbody>
+            <tr><td>최단연결법(Single)</td><td>두 군집에서 가장 가까운 개체 간의 거리</td></tr>
+            <tr><td>최장연결법(Complete)</td><td>두 군집에서 가장 먼 개체 간의 거리</td></tr>
+            <tr><td>평균연결법(Average)</td><td>모든 개체 간의 평균 거리</td></tr>
+            <tr><td>중심연결법(Centroid)</td><td>두 군집의 중심 간의 거리</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="connection"><div class="line"></div><div class="connection-pill">↓ &nbsp; 기출 2번 연결 &nbsp; ↓</div><div class="line"></div></div>
+      <article class="question-card featured">
+        <span class="featured-badge">★ 추천 문항 · 꼭 보기</span>
+        <div class="question-head">
+          <div><div class="qnum">QUESTION 02</div><h3>가장 먼 거리로 정의하는 연결법</h3></div>
+          <div class="source">38회 기출 · 44번</div>
+        </div>
+        <div class="label">문제</div>
+        <div class="question">다음 중 군집 간 거리를 군집에 속한 개체 간의 거리 중 가장 먼 거리로 정의하는 군집분석의 연결법은 무엇인가?</div>
+        <div class="options" data-correct="1">
+          <button type="button" class="option" data-i="0" onclick="selectOption(this)">① 최단연결법 (Single Linkage)</button>
+          <button type="button" class="option" data-i="1" onclick="selectOption(this)">② 최장연결법 (Complete Linkage)</button>
+          <button type="button" class="option" data-i="2" onclick="selectOption(this)">③ 평균연결법 (Average Linkage)</button>
+          <button type="button" class="option" data-i="3" onclick="selectOption(this)">④ 중심연결법 (Centroid Linkage)</button>
+        </div>
+        <button class="answer-btn" onclick="toggleAnswer(this)">정답 · 해설 확인</button>
+        <div class="answer">
+          <div class="answer-title">정답 <strong>②</strong></div>
+          <p>최장연결법은 두 군집 내의 가장 먼 개체 간의 거리를 기준으로 군집 간 거리를 정의한다. 최단연결법은 가장 가까운 개체 간의 거리를, 평균연결법은 모든 개체 간의 평균 거리를, 중심연결법은 군집의 중심 간의 거리를 기준으로 한다.</p>
+          <div class="choicecheck">
+            <div class="crow no"><b>① 오답</b>최단연결법은 <em>가장 가까운</em> 개체 간 거리를 기준으로 한다 — "가장 먼"과는 반대 기준이다.</div>
+            <div class="crow ok"><b>② 정답</b>최장연결법만 두 군집에서 가장 먼 개체 간의 거리를 기준으로 삼는다.</div>
+            <div class="crow no"><b>③ 오답</b>평균연결법은 모든 개체 쌍의 <em>평균</em> 거리를 쓴다 — 가장 먼 거리라는 극값 기준이 아니다.</div>
+            <div class="crow no"><b>④ 오답</b>중심연결법은 개체 간 거리가 아니라 두 군집의 <em>중심(centroid)</em> 간 거리를 기준으로 한다.</div>
+          </div>
+          <div class="memory">핵심 암기 · 최단=가까운 둘 / 최장=먼 둘 / 평균=전체평균 / 중심=중심끼리</div>
+          <p class="pgref">📖 교재(윤종식 민트책) p.452~455 — 계층적 군집분석(연결법) 범위입니다.</p>
         </div>
       </article>
     </section>
 
     <section class="slide" data-index="2">
       <div class="slide-head">
-        <div><div class="eyebrow">EASY 03 / SOM</div><h2>고차원→저차원 지도로 정렬하는 기법</h2></div>
-        <div class="count">3 / 6</div>
+        <div><div class="eyebrow">CONCEPT 03 / 덴드로그램</div><h2>계층적 군집분석과 덴드로그램</h2></div>
+        <div class="count">3 / 9</div>
+      </div>
+      <div class="visual-card">
+        <div class="dendro-wrap">
+          <svg class="dendro" viewBox="0 0 360 150">
+            <line x1="40" y1="130" x2="40" y2="90" stroke="#2c6cab" stroke-width="2"/>
+            <line x1="80" y1="130" x2="80" y2="90" stroke="#2c6cab" stroke-width="2"/>
+            <line x1="40" y1="90" x2="80" y2="90" stroke="#2c6cab" stroke-width="2"/>
+            <line x1="60" y1="90" x2="60" y2="50" stroke="#2c6cab" stroke-width="2"/>
+            <line x1="150" y1="130" x2="150" y2="60" stroke="#2c6cab" stroke-width="2"/>
+            <line x1="60" y1="50" x2="150" y2="50" stroke="#2c6cab" stroke-width="2"/>
+            <line x1="105" y1="50" x2="105" y2="25" stroke="#2c6cab" stroke-width="2"/>
+            <line x1="260" y1="130" x2="260" y2="70" stroke="#2c6cab" stroke-width="2"/>
+            <line x1="105" y1="25" x2="260" y2="25" stroke="#2c6cab" stroke-width="2" stroke-dasharray="4 3"/>
+            <line x1="182" y1="25" x2="182" y2="25" stroke="#c69a3b"/>
+            <line x1="10" y1="60" x2="340" y2="60" stroke="#c69a3b" stroke-width="1.5" stroke-dasharray="5 3"/>
+            <text x="345" y="64" font-size="10" fill="#c69a3b">height=60</text>
+          </svg>
+        </div>
+        <p class="d-note">덴드로그램(Dendrogram)은 계층적 군집분석 결과를 시각화한 트리 그림 — 특정 높이(height)에서 수평선을 그었을 때 만나는 수직선의 개수가 그 높이에서 생성되는 군집의 수다.</p>
+      </div>
+      <div class="connection"><div class="line"></div><div class="connection-pill">↓ &nbsp; 기출 3번 연결 &nbsp; ↓</div><div class="line"></div></div>
+      <article class="question-card featured">
+        <span class="featured-badge">★ 추천 문항 · 꼭 보기</span>
+        <div class="question-head">
+          <div><div class="qnum">QUESTION 03</div><h3>덴드로그램에서 군집 수 읽기</h3></div>
+          <div class="source">33회 기출</div>
+        </div>
+        <div class="label">문제</div>
+        <div class="question">계층적 군집분석 결과를 덴드로그램으로 시각화하였다고 할 때, Tree의 높이(height)가 60일 경우 나타나는 군집의 수는 몇 개인가?</div>
+        <div class="options" data-correct="1">
+          <button type="button" class="option" data-i="0" onclick="selectOption(this)">① 2</button>
+          <button type="button" class="option" data-i="1" onclick="selectOption(this)">② 3</button>
+          <button type="button" class="option" data-i="2" onclick="selectOption(this)">③ 4</button>
+          <button type="button" class="option" data-i="3" onclick="selectOption(this)">④ 5</button>
+        </div>
+        <button class="answer-btn" onclick="toggleAnswer(this)">정답 · 해설 확인</button>
+        <div class="answer">
+          <div class="answer-title">정답 <strong>②</strong></div>
+          <p>덴드로그램은 계층적 군집 분석 결과를 시각화한 그림으로, 각 데이터 포인트 간의 유사성을 나타내는 트리 구조이다. 덴드로그램에서 높이 60의 수평선을 그어보면, 이 선과 만나는 수직선의 개수가 그 높이에서 생성되는 군집의 수를 의미한다. 높이 60의 수평선을 그었을 때, 총 3개의 수직선과 만나게 된다.</p>
+          <div class="choicecheck">
+            <div class="crow no"><b>① 오답</b>2개는 height=60보다 <em>더 높은</em> 지점(군집이 더 많이 병합된 곳)에서 그은 수평선의 교차 수다.</div>
+            <div class="crow ok"><b>② 정답</b>height=60 수평선은 수직선 3개와 만난다 — 군집 3개.</div>
+            <div class="crow no"><b>③ 오답</b>4개는 height=60보다 <em>더 낮은</em> 지점(아직 덜 병합된, 더 세분화된 곳)의 교차 수다.</div>
+            <div class="crow no"><b>④ 오답</b>5개도 ③보다 한 단계 더 낮은, 더 세분화된 지점의 교차 수다 — height=60과는 다른 높이의 값이다.</div>
+          </div>
+          <div class="memory">핵심 암기 · 덴드로그램 + 수평선 = 그 높이에서 만나는 선 개수가 군집 수</div>
+          <p class="pgref">📖 교재(윤종식 민트책) p.452~455 — 계층적 군집분석(덴드로그램) 범위입니다.</p>
+        </div>
+      </article>
+    </section>
+
+    <section class="slide" data-index="3">
+      <div class="slide-head">
+        <div><div class="eyebrow">CONCEPT 03 / 용어</div><h2>이어서 — 트리 그림의 이름 쓰기</h2></div>
+        <div class="count">4 / 9</div>
+      </div>
+      <article class="question-card">
+        <span class="fromtag">출처 · 계층적군집분석 이론정복 (p452–455)</span>
+        <div class="question-head">
+          <div><div class="qnum">QUESTION 04</div><h3>덴드로그램 — 이름 자체를 쓰는 문제</h3></div>
+          <div class="source">신규 출제 · 주관식</div>
+        </div>
+        <div class="label">문제</div>
+        <div class="question">계층적 군집분석 결과를, 유사한 개체끼리 먼저 묶이고 그 묶음이 점점 더 큰 묶음으로 합쳐지는 과정을 나무 모양으로 그린 그림을 가리키는 용어를 한글로 쓰시오. (특정 높이에서 수평선을 그으면, 그 선과 만나는 수직선의 개수가 그 높이에서의 군집 수가 된다.)</div>
+        <div class="options">
+          <div class="option">답: ________________________________</div>
+        </div>
+        <button class="answer-btn" onclick="toggleAnswer(this)">정답 · 해설 확인</button>
+        <div class="answer">
+          <div class="answer-title">정답 <strong>덴드로그램</strong></div>
+          <p>덴드로그램(Dendrogram)은 계층적 군집분석의 병합 과정을 나무(tree) 구조로 시각화한 그림이다. 영문 표기는 Dendrogram이며, 앞의 Q03에서 "height=60일 때 군집 수"를 읽은 바로 그 그림의 이름이다.</p>
+          <div class="memory">핵심 암기 · 나무 모양 그림 = 덴드로그램(Dendrogram)</div>
+          <p class="pgref">📖 교재(윤종식 민트책) p.452~455 — 계층적 군집분석(덴드로그램) 범위입니다.</p>
+        </div>
+      </article>
+    </section>
+
+    <section class="slide" data-index="4">
+      <div class="slide-head">
+        <div><div class="eyebrow">CONCEPT 04 / K-means</div><h2>K-means 군집분석과 Elbow 방법</h2></div>
+        <div class="count">5 / 9</div>
+      </div>
+      <div class="visual-card">
+        <div class="elbow-wrap">
+          <svg class="elbow" viewBox="0 0 320 140">
+            <line x1="30" y1="120" x2="300" y2="120" stroke="#bfd6ec" stroke-width="2"/>
+            <line x1="30" y1="120" x2="30" y2="10" stroke="#bfd6ec" stroke-width="2"/>
+            <polyline points="50,20 90,55 130,95 170,108 210,113 250,116" fill="none" stroke="#2c6cab" stroke-width="2.5"/>
+            <circle cx="130" cy="95" r="5" fill="#c69a3b"/>
+            <text x="130" y="80" text-anchor="middle" font-size="10" fill="#c69a3b">Elbow (최적 k)</text>
+            <text x="165" y="135" text-anchor="middle" font-size="10" fill="#687b8e">군집 개수(k) →</text>
+          </svg>
+        </div>
+        <p class="d-note">K-means는 군집 개수(k)를 초기에 정하고 seed 중심으로 군집을 형성, 수렴 기준에 도달하거나 seed 중심 변화가 없을 때까지 반복한다 — "95% 이상 할당 시 조정 멈춤"이 아니다.</p>
+      </div>
+      <div class="connection"><div class="line"></div><div class="connection-pill">↓ &nbsp; 기출 5번 연결 &nbsp; ↓</div><div class="line"></div></div>
+      <article class="question-card featured">
+        <span class="featured-badge">★ 추천 문항 · 꼭 보기</span>
+        <div class="question-head">
+          <div><div class="qnum">QUESTION 05</div><h3>K-means 군집분석 설명으로 틀린 것</h3></div>
+          <div class="source">15회 기출</div>
+        </div>
+        <div class="label">문제</div>
+        <div class="question">K-means 군집분석에 대한 설명으로 틀린 것은?</div>
+        <div class="options" data-correct="3">
+          <button type="button" class="option" data-i="0" onclick="selectOption(this)">① K-means 군집분석은 원하는 군집의 개수를 초기에 정하고 seed 중심으로 군집을 형성한다.</button>
+          <button type="button" class="option" data-i="1" onclick="selectOption(this)">② K-means 군집분석은 각 개체를 가장 가까운 seed가 있는 군집으로 분류한다.</button>
+          <button type="button" class="option" data-i="2" onclick="selectOption(this)">③ 군집으로 분류된 개체들의 정보를 활용하여 새로운 seed를 계산하면서 개체의 적용에 따른 seed의 변화를 관찰한다.</button>
+          <button type="button" class="option" data-i="3" onclick="selectOption(this)">④ 95% 이상의 개체가 seed에 할당 되면 seed의 조정을 멈춘다.</button>
+        </div>
+        <button class="answer-btn" onclick="toggleAnswer(this)">정답 · 해설 확인</button>
+        <div class="answer">
+          <div class="answer-title">정답 <strong>④</strong></div>
+          <p>K-means 군집분석에서는 수렴 기준에 도달하거나 군집 중심의 변화가 없을 때까지 반복되며, 특정 비율 이상의 개체가 할당되었다고 조정을 멈추지 않는다. 나머지 선택지는 K-means 군집분석의 원리를 정확히 설명한다.</p>
+          <p style="margin:4px 0 0;font-size:13px;color:#647689;"><b>※ 이 문제는 "틀린 것"을 고르는 문제</b> — ①②③은 전부 맞는 설명이라 정답(오답 후보)이 아니고, 유일하게 틀린 설명인 ④가 정답으로 선택된다.</p>
+          <div class="choicecheck">
+            <div class="crow ok"><b>① 맞는 설명</b>군집 수 k를 미리 정하고 seed(초기 중심)를 기준으로 군집을 형성하는 것이 K-means의 출발점이다 — 틀린 설명이 아니므로 정답이 될 수 없다.</div>
+            <div class="crow ok"><b>② 맞는 설명</b>각 개체는 거리상 <em>가장 가까운 seed</em>가 속한 군집으로 분류된다 — 틀린 설명이 아니므로 정답이 될 수 없다.</div>
+            <div class="crow ok"><b>③ 맞는 설명</b>군집에 할당된 개체들의 평균으로 새 seed를 다시 계산하고, 그 변화를 관찰하며 반복한다 — 틀린 설명이 아니므로 정답이 될 수 없다.</div>
+            <div class="crow no"><b>④ 정답(틀린 설명)</b>K-means는 "95% 이상 할당"처럼 특정 비율을 멈춤 기준으로 쓰지 않는다 — 실제 멈춤 기준은 <em>seed 중심이 더 이상 움직이지 않을 때(수렴)</em>다.</div>
+          </div>
+          <div class="memory">핵심 암기 · K-means는 "중심이 더 안 움직일 때까지" 반복 — 비율 기준 아님</div>
+          <p class="pgref">📖 교재(윤종식 민트책) p.457~458 — K-means 범위입니다.</p>
+        </div>
+      </article>
+    </section>
+
+    <section class="slide" data-index="5">
+      <div class="slide-head">
+        <div><div class="eyebrow">EASY 06 / SOM</div><h2>고차원→저차원 지도로 정렬하는 기법</h2></div>
+        <div class="count">6 / 9</div>
       </div>
       <article class="question-card featured">
         <span class="featured-badge">★ 추천 문항 · 꼭 보기</span>
         <span class="fromtag">출처 · 자기조직화지도(SOM) (p462–463)</span>
         <div class="question-head">
-          <div><div class="qnum">QUESTION 03</div><h3>고차원 데이터를 저차원 뉴런 지도로 정렬</h3></div>
+          <div><div class="qnum">QUESTION 06</div><h3>고차원 데이터를 저차원 뉴런 지도로 정렬</h3></div>
           <div class="source">11회 기출 · 48번</div>
         </div>
         <div class="label">문제</div>
@@ -221,16 +386,16 @@ body{overflow-x:hidden}
       </article>
     </section>
 
-    <section class="slide" data-index="3">
+    <section class="slide" data-index="6">
       <div class="slide-head">
-        <div><div class="eyebrow">EASY 04 / 최신 기법</div><h2>군집분석 "기법"이 아닌 것 고르기</h2></div>
-        <div class="count">4 / 6</div>
+        <div><div class="eyebrow">EASY 07 / 최신 기법</div><h2>군집분석 "기법"이 아닌 것 고르기</h2></div>
+        <div class="count">7 / 9</div>
       </div>
       <article class="question-card featured">
         <span class="featured-badge">★ 추천 문항 · 꼭 보기</span>
         <span class="fromtag">출처 · 최신 군집분석 5기법 (p463–465)</span>
         <div class="question-head">
-          <div><div class="qnum">QUESTION 04</div><h3>군집분석 기법으로 가장 적절하지 않은 것</h3></div>
+          <div><div class="qnum">QUESTION 07</div><h3>군집분석 기법으로 가장 적절하지 않은 것</h3></div>
           <div class="source">36회 기출 · 50번</div>
         </div>
         <div class="label">문제</div>
@@ -261,16 +426,16 @@ body{overflow-x:hidden}
       </article>
     </section>
 
-    <section class="slide" data-index="4">
+    <section class="slide" data-index="7">
       <div class="slide-head">
-        <div><div class="eyebrow">EASY 05 / 지도·비지도</div><h2>비지도학습 군집화 알고리즘 고르기</h2></div>
-        <div class="count">5 / 6</div>
+        <div><div class="eyebrow">EASY 08 / 지도·비지도</div><h2>비지도학습 군집화 알고리즘 고르기</h2></div>
+        <div class="count">8 / 9</div>
       </div>
       <article class="question-card featured">
         <span class="featured-badge">★ 추천 문항 · 꼭 보기</span>
         <span class="fromtag">출처 · 덤문제 · 군집분석 3문제 풀이</span>
         <div class="question-head">
-          <div><div class="qnum">QUESTION 05</div><h3>비지도학습에 해당하는 군집화 알고리즘</h3></div>
+          <div><div class="qnum">QUESTION 08</div><h3>비지도학습에 해당하는 군집화 알고리즘</h3></div>
           <div class="source">학생용 복습</div>
         </div>
         <div class="label">문제</div>
@@ -303,15 +468,15 @@ body{overflow-x:hidden}
       </article>
     </section>
 
-    <section class="slide" data-index="5">
+    <section class="slide" data-index="8">
       <div class="slide-head">
-        <div><div class="eyebrow">EASY 06 / 거리·유사도</div><h2>상관성을 고려하는 거리 측도</h2></div>
-        <div class="count">6 / 6</div>
+        <div><div class="eyebrow">EASY 09 / 거리·유사도</div><h2>상관성을 고려하는 거리 측도</h2></div>
+        <div class="count">9 / 9</div>
       </div>
       <article class="question-card">
         <span class="fromtag">출처 · 거리·유사도 측도 (p449–451)</span>
         <div class="question-head">
-          <div><div class="qnum">QUESTION 06</div><h3>변수 간 상관성을 고려한 통계적 거리</h3></div>
+          <div><div class="qnum">QUESTION 09</div><h3>변수 간 상관성을 고려한 통계적 거리</h3></div>
           <div class="source">31회 기출 · 40번</div>
         </div>
         <div class="label">문제</div>
@@ -366,8 +531,8 @@ body{overflow-x:hidden}
               <h4>③ 마할라노비스 거리</h4>
               <svg viewBox="0 0 200 140" xmlns="http://www.w3.org/2000/svg">
                 <rect x="1" y="1" width="198" height="138" rx="10" fill="#f7fafc" stroke="#e1e8ef"/>
-                <circle cx="100" cy="78" r="38" fill="none" stroke="#d7e2ea" stroke-width="1.5" stroke-dasharray="4 3"/>
                 <ellipse cx="100" cy="78" rx="58" ry="24" fill="none" stroke="#1c8f8b" stroke-width="3" transform="rotate(-32 100 78)"/>
+                <circle cx="100" cy="78" r="38" fill="none" stroke="#d7e2ea" stroke-width="1.5" stroke-dasharray="4 3"/>
                 <circle cx="100" cy="78" r="4" fill="#14385f"/>
                 <line x1="100" y1="78" x2="148" y2="48" stroke="#c69a3b" stroke-width="2"/>
                 <circle cx="148" cy="48" r="5" fill="#c69a3b"/>
@@ -410,6 +575,9 @@ body{overflow-x:hidden}
     <button class="dot" onclick="showSlide(3)" aria-label="4번 화면"></button>
     <button class="dot" onclick="showSlide(4)" aria-label="5번 화면"></button>
     <button class="dot" onclick="showSlide(5)" aria-label="6번 화면"></button>
+    <button class="dot" onclick="showSlide(6)" aria-label="7번 화면"></button>
+    <button class="dot" onclick="showSlide(7)" aria-label="8번 화면"></button>
+    <button class="dot" onclick="showSlide(8)" aria-label="9번 화면"></button>
   </div></div>
   <div class="help">좌우 버튼 · 키보드 ← → · 하단 점을 눌러 화면을 이동할 수 있습니다.</div>
 </div>
