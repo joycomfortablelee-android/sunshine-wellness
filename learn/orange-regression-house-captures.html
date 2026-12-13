@@ -6,8 +6,8 @@
 <title>Orange 회귀분석 캡처 10장 | 빅데이터 분석 시범 수업</title>
 <style>
   :root{
-    --deep:#17365d; --accent:#0f766e; --accent-l:#e9f6ef; --line:#dbe4ee;
-    --ink:#1f2d2a; --muted:#5d6f7f; --bg:#f3f6f8;
+    --deep:#9a3412; --accent:#ea580c; --accent-l:#fff1e3; --line:#f3d9bc;
+    --ink:#2d2117; --muted:#8a6a55; --bg:#fff8f2;
   }
   *{box-sizing:border-box}
   html{scroll-behavior:smooth}
@@ -17,7 +17,7 @@
   .top{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:12px}
   .top a{font-size:13px;font-weight:700;text-decoration:none;border:1px solid var(--line);background:#fff;border-radius:999px;padding:6px 13px;color:var(--deep)}
   .top a:hover{background:var(--deep);color:#fff}
-  header{background:linear-gradient(135deg,#17365d,#0f766e);color:#fff;border-radius:16px;padding:20px 22px}
+  header{background:linear-gradient(135deg,#9a3412,#ea580c);color:#fff;border-radius:16px;padding:20px 22px}
   header .k{font-size:12px;letter-spacing:.12em;font-weight:800;opacity:.85}
   header h1{margin:5px 0 6px;font-size:22px;letter-spacing:-.4px}
   header p{margin:0;font-size:13.5px;opacity:.92}
@@ -35,9 +35,9 @@
   .cap .n{display:inline-block;font-size:12px;font-weight:800;color:#fff;background:var(--accent);border-radius:999px;padding:2px 10px;margin-bottom:8px}
   .cap .step{font-size:12px;font-weight:700;color:var(--muted);margin:0 0 3px}
   .cap h2{margin:0 0 7px;font-size:17.5px;color:var(--deep);letter-spacing:-.3px}
-  .cap p{margin:0;font-size:13.8px;color:#33443f}
+  .cap p{margin:0;font-size:13.8px;color:var(--ink)}
   .dots{display:flex;justify-content:center;gap:7px;padding:4px 0 14px}
-  .dots button{width:9px;height:9px;border-radius:50%;border:0;background:#cfd9e2;padding:0;cursor:pointer}
+  .dots button{width:9px;height:9px;border-radius:50%;border:0;background:#ecdac6;padding:0;cursor:pointer}
   .dots button.on{background:var(--accent);width:22px;border-radius:5px}
   .thumbs{display:flex;gap:7px;overflow-x:auto;padding:10px 14px 14px;border-top:1px solid var(--line)}
   .thumbs button{flex:0 0 auto;border:2px solid transparent;border-radius:8px;padding:0;background:none;cursor:pointer;line-height:0}
@@ -45,7 +45,7 @@
   .thumbs img{width:66px;height:44px;object-fit:cover;border-radius:6px;display:block;opacity:.75}
   .thumbs button.on img{opacity:1}
   .note{font-size:12.5px;color:var(--muted);margin:14px 2px 0}
-  .kbd{display:inline-block;border:1px solid #c9d6e2;border-radius:5px;padding:0 6px;font-size:11.5px;background:#fff;color:var(--deep)}
+  .kbd{display:inline-block;border:1px solid var(--line);border-radius:5px;padding:0 6px;font-size:11.5px;background:#fff;color:var(--deep)}
   @media (max-width:560px){ .arrow{width:36px;height:36px;font-size:15px} .cap h2{font-size:16px} }
 </style>
 </head>
@@ -53,7 +53,7 @@
 <div class="wrap">
   <div class="top">
     <a href="big-data-analytics.html#demo-1116">← 오늘(11/16) 시범 수업으로</a>
-    <a href="big-data-analytics.html#cluster">파트 05 군집분석</a>
+    <a href="big-data-analytics.html#orange-part">파트 07 Orange 실습</a>
   </div>
 
   <header>
