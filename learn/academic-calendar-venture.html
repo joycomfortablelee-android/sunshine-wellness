@@ -418,6 +418,7 @@ table.roster-tbl .rwk-off {color:#aab3c0; font-style:normal}
           <th>공결<small class="wk-no">총합</small></th>
           <th>출석</th>
           <th>출석<span class="wk-no">1주 제외</span></th>
+          <th>출석 점수<small class="wk-no">1주 제외 · 1회 2점</small></th>
         </tr>
       </thead>
       <tbody>
@@ -428,6 +429,7 @@ table.roster-tbl .rwk-off {color:#aab3c0; font-style:normal}
           <td class="rsum gong">0</td>
           <td class="rsum">9/13</td>
           <td class="rsum">9/12</td>
+          <td class="rsum">18</td>
         </tr>
         <tr>
           <td>김다애</td>
@@ -436,6 +438,7 @@ table.roster-tbl .rwk-off {color:#aab3c0; font-style:normal}
           <td class="rsum gong">1</td>
           <td class="rsum">10/13</td>
           <td class="rsum">9/12</td>
+          <td class="rsum">16</td>
         </tr>
         <tr>
           <td>김대호(취업계)</td>
@@ -444,6 +447,7 @@ table.roster-tbl .rwk-off {color:#aab3c0; font-style:normal}
           <td class="rsum gong-exempt">취업계공결</td>
           <td class="rsum">13/13</td>
           <td class="rsum">12/12</td>
+          <td class="rsum gong-exempt">취업계 · 별도 처리</td>
         </tr>
         <tr>
           <td>김재윤</td>
@@ -452,6 +456,7 @@ table.roster-tbl .rwk-off {color:#aab3c0; font-style:normal}
           <td class="rsum gong">1</td>
           <td class="rsum">3/13</td>
           <td class="rsum">3/12</td>
+          <td class="rsum">4</td>
         </tr>
         <tr>
           <td>김준호</td>
@@ -460,6 +465,7 @@ table.roster-tbl .rwk-off {color:#aab3c0; font-style:normal}
           <td class="rsum gong">0</td>
           <td class="rsum">4/13</td>
           <td class="rsum">4/12</td>
+          <td class="rsum">8</td>
         </tr>
         <tr>
           <td>김한철</td>
@@ -468,6 +474,7 @@ table.roster-tbl .rwk-off {color:#aab3c0; font-style:normal}
           <td class="rsum gong">0</td>
           <td class="rsum">11/13</td>
           <td class="rsum">10/12</td>
+          <td class="rsum">20</td>
         </tr>
         <tr>
           <td>김현민(취업계)</td>
@@ -476,6 +483,7 @@ table.roster-tbl .rwk-off {color:#aab3c0; font-style:normal}
           <td class="rsum gong-exempt">취업계공결</td>
           <td class="rsum">13/13</td>
           <td class="rsum">12/12</td>
+          <td class="rsum gong-exempt">취업계 · 별도 처리</td>
         </tr>
         <tr>
           <td>박상준</td>
@@ -484,6 +492,7 @@ table.roster-tbl .rwk-off {color:#aab3c0; font-style:normal}
           <td class="rsum gong">0</td>
           <td class="rsum">12/13</td>
           <td class="rsum">11/12</td>
+          <td class="rsum">22</td>
         </tr>
         <tr>
           <td>박준영</td>
@@ -492,6 +501,7 @@ table.roster-tbl .rwk-off {color:#aab3c0; font-style:normal}
           <td class="rsum gong">0</td>
           <td class="rsum">11/13</td>
           <td class="rsum">11/12</td>
+          <td class="rsum">22</td>
         </tr>
         <tr>
           <td>서용주</td>
@@ -500,6 +510,7 @@ table.roster-tbl .rwk-off {color:#aab3c0; font-style:normal}
           <td class="rsum gong">2</td>
           <td class="rsum">12/13</td>
           <td class="rsum">12/12</td>
+          <td class="rsum">20</td>
         </tr>
         <tr>
           <td>이영훈</td>
@@ -508,6 +519,7 @@ table.roster-tbl .rwk-off {color:#aab3c0; font-style:normal}
           <td class="rsum gong">1</td>
           <td class="rsum">12/13</td>
           <td class="rsum">12/12</td>
+          <td class="rsum">22</td>
         </tr>
         <tr>
           <td>임준혁</td>
@@ -516,6 +528,7 @@ table.roster-tbl .rwk-off {color:#aab3c0; font-style:normal}
           <td class="rsum gong">0</td>
           <td class="rsum">11/13</td>
           <td class="rsum">10/12</td>
+          <td class="rsum">20</td>
         </tr>
         <tr>
           <td>차진희</td>
@@ -524,6 +537,7 @@ table.roster-tbl .rwk-off {color:#aab3c0; font-style:normal}
           <td class="rsum gong">1</td>
           <td class="rsum">12/13</td>
           <td class="rsum">11/12</td>
+          <td class="rsum">20</td>
         </tr>
         <tr class="roster-total">
           <td>출석 · 결석</td>
@@ -532,11 +546,13 @@ table.roster-tbl .rwk-off {color:#aab3c0; font-style:normal}
           <td class="rsum gong">6</td>
           <td class="rsum">133</td>
           <td class="rsum">126</td>
+          <td class="rsum">192<small class="wk-no">김대호·김현민 제외</small></td>
         </tr>
       </tbody>
     </table><p class="wk15-foot">* 12/8(15주) — 보강주 · 수업 ✕ · 과제 ○ (결강이 없어 보강 수업 없음)</p>
   </div>
   <p class="foot"><b>수강 인원은 13명</b>입니다 — 회차마다 출석 + 결석이 13이 되는지로 검산합니다. <b>–</b>는 취업계(취업공결)로 그 기간 수업에 나오지 않는 학생이며, 학사시스템상 출석인정(승인) 상태라 <b>결석이 아닌 출석으로 셉니다</b>(김현민·김대호, 처음부터 끝까지 전 기간). 빈칸은 아직 진행되지 않은 주차입니다. <b>(지각)</b>은 출석으로 셉니다. <b>(1차시 결석)</b>은 1차시에는 없었으나 2차시에는 정상 참석한 경우로, 출석으로 셉니다(13·14주 차진희). <b>(1차시 지각)</b>은 1차시에 늦게 들어온 경우로, 출석으로 셉니다(14주 임준혁). 맨 끝 열은 1주(오리엔테이션) 제외 기준 출석입니다.</p>
+  <p class="foot"><b>🏆 출석 점수 순위</b> — 박상준(22점) = 박준영(22점) = 이영훈(22점 · 공결1) → 김한철(20점 · 지각2) = 서용주(20점 · 공결2) = 임준혁(20점 · 지각2) = 차진희(20점 · 지각1 · 공결1) → 고은서(18점 · 지각1) → 김다애(16점 · 지각1 · 공결1) → 김준호(8점) → 김재윤(4점 · 공결1) <span style="color:#8a5a00">— 김대호·김현민은 취업계 · 별도 처리로 순위 제외</span></p>
 </section>
 </div>
 <script>
