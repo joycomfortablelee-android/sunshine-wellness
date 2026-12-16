@@ -1,153 +1,125 @@
 <!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>자기계발과 대학생활 | 학습 허브</title>
+<link rel="stylesheet" href="learn.css?v=168" />
 <style>
-:root{--navy:#142b4a;--navy2:#1c554c;--gold:#b79535;--gold-soft:#f8f0d6;--ink:#1f2937;--muted:#5d7089;--line:#dce4ee;--soft:#f6f9fb;--bg:#eef2f8}
-*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:"Noto Sans KR","Malgun Gothic","Apple SD Gothic Neo",Arial,sans-serif;background:var(--bg);color:var(--ink);line-height:1.68}
-a{color:#1f5f9a}
-.hero{background:linear-gradient(135deg,#142b4a 0%,#1c554c 100%);color:#fff;padding:clamp(28px,5vw,54px) 6vw}
-.hero .eyebrow{color:#e6cf7a;font-weight:800;letter-spacing:.06em;font-size:13px}
-.hero h1{font-size:clamp(26px,4vw,40px);line-height:1.3;margin:8px 0 10px}
-.hero p{color:#dfe9e6;margin:0 0 20px;font-size:15px;max-width:760px}
-.hero .stats{display:flex;flex-wrap:wrap;gap:10px}
-.hero .stat{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.22);border-radius:12px;padding:10px 14px;min-width:110px}
-.hero .stat b{display:block;font-size:19px}
-.hero .stat span{font-size:11px;color:#d9e5e2}
-.toc-pills{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
-.toc-pills a{background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.3);color:#fff;border-radius:999px;padding:6px 13px;font-size:12.5px;text-decoration:none;font-weight:700}
-.toc-pills a:hover{background:rgba(255,255,255,.26)}
-.shell{max-width:1180px;margin:0 auto;padding:30px 24px 70px}
-.learn-part{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;border-bottom:3px solid var(--gold);padding-bottom:10px;margin:44px 0 16px;scroll-margin-top:16px}
-.learn-part:first-of-type{margin-top:0}
-.learn-part .pt{background:var(--navy);color:#fff;border-radius:8px;padding:4px 10px;font-size:12px;font-weight:800;letter-spacing:.04em}
-.learn-part .pt b{font-size:14px;margin-left:2px}
-.learn-part .pt-ti{font-size:22px;font-weight:800;color:var(--navy)}
-.pt-sub{display:block;flex-basis:100%;color:var(--muted);font-size:14px;margin-top:2px}
-.subpart{display:flex;align-items:center;gap:10px;margin:30px 0 12px;scroll-margin-top:16px}
-.subpart .sn{flex-shrink:0;width:30px;height:30px;border-radius:8px;background:var(--navy2);color:#fff;font-weight:900;font-size:13px;display:flex;align-items:center;justify-content:center}
-.subpart .st{font-size:17px;font-weight:800;color:var(--navy2)}
-.subpart .sw{font-size:12px;color:var(--muted);font-weight:700}
-.card{border:1px solid var(--line);border-radius:14px;background:#fff;padding:18px 20px;box-shadow:0 4px 14px rgba(20,45,38,.05)}
-.grid2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
-.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+/* ── 다른 모듈(빅데이터·관광벤처창업론)과 공유하는 부품 — 각 페이지가 로컬로 정의하는 관례를 그대로 따름 ── */
+.learn-article .reslist > li > a.pill-violet{display:inline-block;padding:7px 15px;border-radius:999px;background:#6b4fa0;border:1px solid #6b4fa0;color:#fff!important;font-size:14px;font-weight:800;letter-spacing:-.2px;text-decoration:none;border-bottom:0}
+.learn-article .reslist > li > a.pill-violet:hover{background:#533b80;border-color:#533b80;color:#fff;text-decoration:none}
+.learn-article .vcards{list-style:none;padding:0;margin:14px 0 24px;display:grid;gap:10px}
+.learn-article .vcards.c2{grid-template-columns:repeat(2,1fr)}
+.learn-article .vcards.c3{grid-template-columns:repeat(3,1fr)}
+.learn-article .vcards.c4{grid-template-columns:repeat(4,1fr)}
+.learn-article .vcards>li{margin:0;padding:13px 14px 14px;border-radius:11px;border:1px solid var(--v-ln,var(--line));border-top:3px solid var(--v-ac,var(--green));background:linear-gradient(158deg,var(--v-a,#f6f7f8) 0%,var(--v-b,#fbfbfb) 54%,#fff 88%);transition:box-shadow .18s,transform .18s}
+.learn-article .vcards>li:hover{transform:translateY(-2px);box-shadow:0 7px 18px var(--v-sh,rgba(16,42,67,.12))}
+.learn-article .vcards .vt{display:block;font-size:11px;font-weight:800;letter-spacing:.045em;color:var(--v-tc,var(--deep));margin-bottom:4px}
+.learn-article .vcards .vh{display:block;font-size:14.5px;font-weight:800;color:var(--deep);line-height:1.42;margin-bottom:5px}
+.learn-article .vcards .vd{display:block;font-size:12.5px;color:var(--muted);line-height:1.72}
+.learn-article .t-blue{--v-a:#dceefb;--v-b:#eff7fd;--v-ac:#2563a8;--v-ln:#c8ddf0;--v-sh:rgba(37,99,168,.16);--v-tc:#1c4e8a}
+.learn-article .t-gold{--v-a:#fceedb;--v-b:#fdf7ec;--v-ac:#e8a04a;--v-ln:#efdcbc;--v-sh:rgba(184,121,29,.16);--v-tc:#8a5a17}
+.learn-article .t-green{--v-a:#dff0ea;--v-b:#eff7f4;--v-ac:#3B6259;--v-ln:#c9e2da;--v-sh:rgba(59,98,89,.16);--v-tc:#2f5148}
+.learn-article .t-violet{--v-a:#e9e2fa;--v-b:#f4f0fd;--v-ac:#8272ad;--v-ln:#d9cef0;--v-sh:rgba(130,114,173,.16);--v-tc:#56487a}
+.learn-article a.shine-it{position:relative;overflow:hidden}
+.learn-article a.shine-it::after{content:"";position:absolute;top:0;bottom:0;left:-60%;width:40%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.85),transparent);transform:skewX(-20deg);animation:shine-sweep 2.8s ease-in-out infinite;pointer-events:none}
+@keyframes shine-sweep{0%{left:-60%}55%,100%{left:130%}}
+@media(prefers-reduced-motion:reduce){.learn-article a.shine-it::after{animation:none}}
+.learn-article a.hl-yl{background:#ffe14d!important;border-color:#e0b43a!important;color:#3d2a00!important;font-weight:800}
+.learn-hero .toc-pills{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:5px;margin:16px 0 0;padding-top:11px;border-top:1px dashed #cfdae6}
+.learn-hero .toc-pills .toc-t{flex:none;padding:3px 9px;border-radius:999px;background:#17365d;color:#eaf2fb;font-size:10.5px;font-weight:800;letter-spacing:.04em}
+.learn-hero .toc-pills a.mapl.mini.toc{background:#fff;border:1px solid #c7d6e6;color:#17365d;font-size:10.5px;font-weight:700;padding:3px 9px;border-radius:999px;text-decoration:none}
+.learn-hero .toc-pills a.mapl.mini.toc:hover{background:#17365d;border-color:#17365d;color:#fff}
+.learn-hero .toc-pills a.mapl.mini.toc.yel{background:#ffe800;border-color:#d8bb2a;border-style:solid;color:#14120a;font-weight:800}
+.learn-hero .toc-pills a.mapl.mini.toc.yel:hover{background:#14120a;border-color:#14120a;color:#ffe800}
+.learn-article .an-g{margin:14px 0 4px;display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 10px;border-top:1.5px dashed #c9d3df;padding-top:8px}
+.learn-article .an-g b{font-size:13.5px;font-weight:900;color:#17365d}
+.learn-article .an-g span{font-size:12px;color:#6b7c90}
+
+/* ── 이 페이지 전용 보조 위젯 — 피시본 구조 · 등비수열 비교 · 5가지 힘 ── */
 .fishbone{display:grid;grid-template-columns:repeat(5,1fr);gap:8px;margin:14px 0}
 .fishbone .fb{border-radius:12px;padding:12px 10px;text-align:center;font-size:13px;font-weight:700;color:#fff}
 .fishbone .fb small{display:block;font-weight:500;font-size:11px;margin-top:4px;opacity:.9}
 .fb1{background:#2459b5}.fb2{background:#087f79}.fb3{background:#b66317}.fb4{background:#7849a6}.fb5{background:#b7445a}
-.step-row{display:flex;gap:10px;flex-wrap:wrap;margin:12px 0}
-.step-row>div{flex:1;min-width:140px;border:1px solid var(--line);border-radius:10px;padding:10px 12px;background:var(--soft)}
-.step-row>div b{display:block;color:var(--navy);font-size:13px}
-.vs{display:grid;grid-template-columns:1fr auto 1fr;gap:10px;align-items:center;margin:12px 0}
-.vs .box{border-radius:12px;padding:14px;font-size:13.5px}
-.vs .bad{background:#fdecec;color:#8a2e2e;border:1px solid #f3c6c6}
-.vs .good{background:#eaf6f0;color:#13543a;border:1px solid #bfe3d0}
-.vs .x{text-align:center;font-weight:900;color:var(--muted)}
+.vs2{display:grid;grid-template-columns:1fr auto 1fr;gap:10px;align-items:center;margin:12px 0}
+.vs2 .box{border-radius:12px;padding:14px;font-size:13.5px}
+.vs2 .bad{background:#fdecec;color:#8a2e2e;border:1px solid #f3c6c6}
+.vs2 .good{background:#eaf6f0;color:#13543a;border:1px solid #bfe3d0}
+.vs2 .x{text-align:center;font-weight:900;color:#5d7089}
 .force-list{display:grid;gap:10px;margin:12px 0}
-.force{display:flex;gap:12px;align-items:flex-start;border:1px solid var(--line);border-radius:10px;padding:12px 14px;background:#fff}
-.force .n{flex-shrink:0;width:30px;height:30px;border-radius:50%;background:var(--gold);color:#4a3a0a;font-weight:900;display:flex;align-items:center;justify-content:center;font-size:13px}
-.pill-row{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}
-.pill-row a{display:inline-flex;align-items:center;gap:6px;text-decoration:none;border-radius:999px;padding:9px 16px;font-weight:800;font-size:13.5px}
-.pill-gold{background:var(--gold-soft);color:#7a641d;border:1px solid #ecd98f}
-.pill-navy{background:var(--navy);color:#fff}
-.pill-navy:hover{background:#1c3a63}
-.desc{font-size:13px;color:var(--muted);margin-top:4px}
+.force{display:flex;gap:12px;align-items:flex-start;border:1px solid #dce4ee;border-radius:10px;padding:12px 14px;background:#fff}
+.force .n{flex-shrink:0;width:30px;height:30px;border-radius:50%;background:#b79535;color:#4a3a0a;font-weight:900;display:flex;align-items:center;justify-content:center;font-size:13px}
+.src-note{font-size:11.5px;color:#9aa6b4;margin-top:14px;border-top:1px dashed #dce4ee;padding-top:10px}
 .example-card{display:flex;gap:16px;align-items:flex-start;flex-wrap:wrap}
-.example-card img{max-width:230px;width:100%;border-radius:10px;border:1px solid var(--line)}
-h2.sec{font-size:16px;color:var(--navy);margin:18px 0 8px}
-.note{font-size:12.5px;color:var(--muted);margin-top:10px}
-.tag-row{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0 0}
-.tag-row span{background:var(--soft);border:1px solid var(--line);color:var(--navy2);font-size:12px;font-weight:700;padding:4px 9px;border-radius:7px}
-.src-note{font-size:11.5px;color:#9aa6b4;margin-top:14px;border-top:1px dashed var(--line);padding-top:10px}
-footer{text-align:center;font-size:11px;color:#7a8681;padding:20px 10px 40px}
-@media(max-width:860px){.grid2,.grid3{grid-template-columns:1fr}.fishbone{grid-template-columns:repeat(2,1fr)}.vs{grid-template-columns:1fr}.vs .x{transform:rotate(90deg)}}
-</style></head>
-<body>
+.example-card img{max-width:230px;width:100%;border-radius:10px;border:1px solid #dce4ee}
+@media(max-width:760px){.fishbone{grid-template-columns:repeat(2,1fr)}.vs2{grid-template-columns:1fr}.vs2 .x{transform:rotate(90deg)}}
+</style>
+</head>
+<body class="mod-self-dev" data-no-rate-float>
 
-<header class="hero">
-  <div class="eyebrow">국립경국대학교 관광경영학 전공 · GKNU</div>
-  <h1>자기계발과 대학생활</h1>
-  <p>Self-Development and College Life · 대학생활 적응부터 자기탐색, 전공·진로 탐색, 라이프 로드맵 설계까지 — 1학년 신입생을 위한 대학생활 입문 학습 허브입니다.</p>
-  <div class="stats">
-    <div class="stat"><b>1학점</b><span>교양선택 · P/F</span></div>
-    <div class="stat"><b>16주</b><span>운영 기간</span></div>
-    <div class="stat"><b>3개</b><span>핵심 과제</span></div>
-    <div class="stat"><b>이유안</b><span>담당교수</span></div>
-  </div>
-  <div class="toc-pills">
-    <a href="#p01">01 강의 개요</a>
-    <a href="#p02">02 대학생활 적응</a>
-    <a href="#p03">03 자기이해·역량진단</a>
-    <a href="#p04">04 전공·직업세계 탐색</a>
-    <a href="#p05">05 진로설계·라이프 로드맵</a>
-    <a href="self-development-syllabus.html" target="_blank" rel="noopener">📘 공식 강의계획서 좌우넘김 ↗</a>
-  </div>
-</header>
-
-<main class="shell">
-
-  <h2 class="learn-part" id="p01"><span class="pt">파트<b>01</b></span><span class="pt-ti">강의 개요 — 무엇을, 왜 배우나</span><span class="pt-sub">대학생활에 적응하고 자기주도적으로 진로·취업을 설계하는 법을 익힙니다 — 적응 → 자기이해 → 전공·직업세계 탐색 → 라이프 로드맵 작성·발표.</span></h2>
-  <div class="grid2">
-    <div class="card"><h2 class="sec">교과목 목표</h2><ol style="margin:0;padding-left:20px;font-size:13.5px;line-height:1.8">
-      <li>대학생활에 필요한 자원·정보를 찾아 활용할 수 있다</li>
-      <li>자기를 탐색하여 삶의 비전을 수립할 수 있다</li>
-      <li>전공 이해를 바탕으로 진로·취업방향을 설정할 수 있다</li>
-      <li>자기관리역량을 진단하고 보완 계획을 세울 수 있다</li>
-      <li>목표와 실천계획이 담긴 <b>라이프 로드맵</b>을 완성한다</li>
-    </ol></div>
-    <div class="card"><h2 class="sec">평가 · 핵심 과제</h2>
-      <p class="desc" style="margin:0 0 10px">출석 60% · 과제 30% · 기타 10% · Pass/Fail</p>
-      <div class="step-row">
-        <div><b>① 진단검사</b>CAT·SLT·핵심역량검사</div>
-        <div><b>② 라이프 로드맵</b>작성 및 발표</div>
-        <div><b>③ GKLMS 교육</b>성·가정폭력 예방 각 1시간</div>
-      </div>
-      <p class="note">주차별 공식 수업 내용·출석 규정은 아래 강의계획서 전체를 확인하세요.</p>
-      <div class="pill-row"><a class="pill-navy" href="self-development-syllabus.html" target="_blank" rel="noopener">📘 공식 강의계획서 좌우넘김으로 보기 ↗</a></div>
+  <header class="learn-header">
+    <div class="lw">
+      <a class="learn-logo" href="../">
+        <span class="en">Sunshine Wellness</span>
+        <span class="kr">선샤인 웰니스</span>
+      </a>
+      <a class="learn-back" href="./">← 교육자료 목차</a>
     </div>
-  </div>
+  </header>
 
-  <h2 class="learn-part" id="p02"><span class="pt">파트<b>02</b></span><span class="pt-ti">대학생활 적응 · 자원 활용</span><span class="pt-sub">1~5주 — 대학이라는 새 환경에 적응하고, 이미 갖춰진 자원을 놓치지 않고 쓰는 법.</span></h2>
-  <div class="grid2">
-    <div class="card"><h2 class="sec">대학 이해 · 소속감</h2><p style="font-size:13.5px">대학의 역사·비전, 학생회·동아리, 해외연수·봉사활동 — 수업을 듣는 공간 이전에 <b>소속된 공동체</b>로서 대학을 이해합니다.</p><div class="tag-row"><span>학생회</span><span>동아리</span><span>해외연수</span><span>봉사활동</span></div></div>
-    <div class="card"><h2 class="sec">대학시설 · 학생지원 프로그램</h2><p style="font-size:13.5px">도서관, 대학일자리센터, 상담센터, 어학원, 창업지원시설 — 모르면 못 쓰는 자원들입니다. 학기 초에 한 번씩 직접 들러 보는 것만으로도 활용도가 달라집니다.</p><div class="tag-row"><span>일자리센터</span><span>상담센터</span><span>어학원</span><span>창업지원시설</span></div></div>
-    <div class="card"><h2 class="sec">입학부터 졸업까지</h2><p style="font-size:13.5px">수강신청, 졸업학점, 교육과정, 장학제도, 다중전공 — 4년 전체를 관통하는 학사 제도를 미리 알아야 뒤늦게 손해 보지 않습니다.</p><div class="tag-row"><span>수강신청</span><span>장학제도</span><span>다중전공</span></div></div>
-    <div class="card"><h2 class="sec">대학생활 자원 활용</h2><p style="font-size:13.5px">비교과 프로그램, CANU 활용, 공모전, 대외활동, 학생지원사업 — 성적표에는 안 보이지만 포트폴리오에는 남는 활동들입니다.</p><div class="tag-row"><span>비교과</span><span>공모전</span><span>대외활동</span></div></div>
-  </div>
+  <section class="learn-hero">
+    <div class="lw">
+      <p class="label">Module 07 · Self-Development and College Life</p>
+      <p class="who">국립경국대학교 <b>관광경영학 전공</b> 1학년 교양선택 · <b>이유안</b> 교수</p>
+      <h1>자기계발과 대학생활 — 적응에서 라이프 로드맵까지</h1>
+      <p class="sub">대학생활에 적응하고 자기주도적으로 진로·취업을 설계하는 법을 익힙니다 — 적응 → 자기이해 → 전공·직업세계 탐색 → 라이프 로드맵 작성·발표.</p>
+      <p class="toc-pills"><b class="toc-t">목차</b><a class="mapl mini toc" href="#p01">01 강의 개요</a><a class="mapl mini toc" href="#p02">02 대학생활 적응</a><a class="mapl mini toc" href="#p03">03 자기이해·역량진단</a><a class="mapl mini toc" href="#p04">04 전공·직업세계 탐색</a><a class="mapl mini toc" href="#p05">05 진로설계·라이프 로드맵</a><a class="mapl mini toc yel" href="self-development-syllabus.html" target="_blank" rel="noopener">📘 공식 강의계획서 좌우넘김 ↗</a></p>
+    </div>
+  </section>
 
-  <h2 class="learn-part" id="p03"><span class="pt">파트<b>03</b></span><span class="pt-ti">자기이해 · 역량진단</span><span class="pt-sub">6~8주 — 진로를 설계하기 전에, 먼저 나 자신부터 제대로 진단합니다.</span></h2>
-  <div class="grid2">
-    <div class="card"><h2 class="sec">신입생 진단검사 3종</h2><ul style="margin:0;padding-left:18px;font-size:13.5px;line-height:1.8">
-      <li><b>CAT</b> — 대학생활적응력검사</li>
-      <li><b>SLT</b> — 자기조절학습력검사</li>
-      <li><b>대학 핵심역량검사</b> — 학교가 요구하는 핵심역량 대비 나의 수준</li>
-    </ul><p class="desc">검사는 한 번으로 끝나지 않습니다 — 결과를 보고 "무엇을 보완할지" 계획을 세우는 것까지가 과제입니다.</p></div>
-    <div class="card"><h2 class="sec">나의 강점과 가치관 탐색</h2><p style="font-size:13.5px">흥미·적성·강점·직업가치관을 <b>교수 개별상담 또는 팀상담</b>으로 들여다봅니다. 진단검사가 "숫자로 본 나"라면, 이 활동은 "대화로 풀어보는 나"에 가깝습니다.</p><div class="tag-row"><span>흥미</span><span>적성</span><span>직업가치관</span><span>교수 상담</span></div></div>
-  </div>
+  <main class="learn-article">
 
-  <h2 class="learn-part" id="p04"><span class="pt">파트<b>04</b></span><span class="pt-ti">전공 · 직업세계 탐색</span><span class="pt-sub">9~12주 — 전공이 실제로 어떤 산업·직업과 연결되는지 구체적으로 확인합니다.</span></h2>
-  <div class="grid2">
-    <div class="card"><h2 class="sec">전공과 산업의 이해</h2><p style="font-size:13.5px">전공별 교육과정, 관련 산업, 주요 직업군 및 진출 분야를 정리합니다. "관광경영학을 배우면 어디서 일할 수 있는가"에 대한 구체적인 그림입니다.</p></div>
-    <div class="card"><h2 class="sec">기업과 직무의 이해</h2><p style="font-size:13.5px">희망 기업을 탐색하고, 실제 채용공고를 분석해 직무별 요구역량을 확인합니다 — 아래 여행사 가이드가 바로 이 활동에 쓰는 자료입니다.</p></div>
-    <div class="card"><h2 class="sec">자격증과 취업역량 개발</h2><p style="font-size:13.5px">전공 관련 자격증, 외국어, 디지털 역량, 생성형 AI 활용까지 — "무엇을 준비해야 하는가"를 구체적인 항목으로 정리합니다.</p><div class="tag-row"><span>자격증</span><span>외국어</span><span>디지털 역량</span><span>생성형 AI</span></div></div>
-    <div class="card"><h2 class="sec">선배에게 배우는 대학생활</h2><p style="font-size:13.5px">졸업생 및 재학생의 취업 사례, 현장실습·인턴십·진로 경험을 특강·사례학습으로 듣습니다. 가장 가까운 거리에서 보는 "현실적인 로드맵"입니다.</p><div class="tag-row"><span>졸업생 특강</span><span>현장실습</span><span>인턴십</span></div></div>
-  </div>
-  <div class="card" style="margin-top:14px">
-    <h2 class="sec">여행사 취업 가이드 — 관광경영학 전공 특화</h2>
-    <p class="desc" style="margin:0 0 10px">목표 기업 10곳 · 직무별 하는 일 · 실제 채용공고 사례 · 자격증 및 어학 · GDS 예약·발권 구조 · 대학 4년 로드맵 · 취업 포트폴리오 6종 · 학과 취업 특화 프로그램 · 채용정보 확인 · 나에게 맞는 취업 전략까지 총 10장.</p>
-    <div class="pill-row"><a class="pill-gold" href="travel-agency-job-prep-guide.html" target="_blank" rel="noopener">📎 여행사 취업 가이드 10장 ↗</a></div>
-  </div>
+    <h2 class="learn-part pt-part pp-1" id="p01"><span class="pt"><i>파트</i><b>01</b></span><span class="pt-ti">강의 개요 — 무엇을, 왜 배우나</span><span class="pt-sub">출석 60% · 과제 30% · 기타 10% · Pass/Fail. 적응 → 자기이해 → 전공·직업세계 탐색 → 라이프 로드맵 작성·발표 순으로 진행합니다.</span></h2>
+    <ol class="vcards c3">
+      <li class="t-blue"><span class="vt">① 진단검사</span><span class="vh">CAT · SLT · 핵심역량검사</span><span class="vd">대학생활적응력 · 자기조절학습력 · 핵심역량을 먼저 진단합니다.</span></li>
+      <li class="t-green"><span class="vt">② 핵심 과제</span><span class="vh">라이프 로드맵 작성·발표</span><span class="vd">학년별 목표와 결과물을 담은 로드맵을 완성해 발표합니다.</span></li>
+      <li class="t-gold"><span class="vt">③ 필수 교육</span><span class="vh">GKLMS 온라인교육</span><span class="vd">성폭력·가정폭력 예방교육 각 1시간을 이수합니다.</span></li>
+    </ol>
+    <ul class="reslist tight">
+      <li class="fresh"><a class="hl-yl" href="self-development-syllabus.html" target="_blank" rel="noopener">📘 공식 강의계획서 좌우넘김으로 보기 ↗</a>
+        <span class="desc">주차 바로가기 · 키보드 이동 · 전체 인쇄 지원. 주차별 수업내용·출석 규정 전체를 확인합니다.</span></li>
+    </ul>
 
-  <h2 class="learn-part" id="p05"><span class="pt">파트<b>05</b></span><span class="pt-ti">진로설계 · 라이프 로드맵</span><span class="pt-sub">13~16주 — 지금까지 탐색한 나·전공·직업세계를 하나의 로드맵으로 엮어, 발표까지 완성합니다.</span></h2>
+    <h2 class="learn-part pt-part pp-2" id="p02"><span class="pt"><i>파트</i><b>02</b></span><span class="pt-ti">대학생활 적응 · 자원 활용</span><span class="pt-sub">1~5주 — 대학이라는 새 환경에 적응하고, 이미 갖춰진 자원을 놓치지 않고 쓰는 법.</span></h2>
+    <ol class="vcards c4">
+      <li class="t-blue"><span class="vt">대학 이해</span><span class="vh">소속감 형성</span><span class="vd">대학의 역사·비전, 학생회·동아리, 해외연수·봉사활동.</span></li>
+      <li class="t-green"><span class="vt">대학시설</span><span class="vh">학생지원 프로그램</span><span class="vd">도서관, 일자리센터, 상담센터, 어학원, 창업지원시설.</span></li>
+      <li class="t-gold"><span class="vt">학사 제도</span><span class="vh">입학부터 졸업까지</span><span class="vd">수강신청, 졸업학점, 교육과정, 장학제도, 다중전공.</span></li>
+      <li class="t-violet"><span class="vt">자원 활용</span><span class="vh">비교과 · CANU</span><span class="vd">비교과 프로그램, CANU, 공모전, 대외활동, 학생지원사업.</span></li>
+    </ol>
 
-  <div class="subpart" id="p05-1"><div class="sn">1</div><div><div class="st">꿈을 찾아야 하는 이유</div><div class="sw">왜 굳이 계획까지 세워야 할까?</div></div></div>
-  <div class="card">
-    <p style="font-size:13.5px">여행을 3주 다녀오려 해도 한 달 가까이 계획을 세우는데, 100년에 가까운 내 삶에는 얼마나 준비했는지 되물어볼 필요가 있습니다. <b>미래기억(Prospective Memory)</b> — 미래의 특정 시점에 해야 할 일을 지금 미리 기억해 두는 능력 — 을 의식적으로 써야, 꿈이 "언젠가 되면 좋겠다"는 바람에서 "지금 준비하는 일"로 바뀝니다.</p>
-    <p class="desc">이 단계에서 중요한 건 재능이 아니라 <b>창조적 자신감(Creative Confidence)</b> — "나는 계획을 세울 줄 안다"는 믿음입니다. 계획이 없으면 자신감도 생기지 않습니다.</p>
-    <p class="desc">GKNU <b>학생성장 교육모델</b>(도전 · 존중 · 실력人)도 같은 맥락입니다 — 실패를 두려워 않고 도전하고(도전), 나와 타인을 존중하며(존중), 실제 역량을 갖춘 사람(실력人)으로 성장하는 것이 대학생활 로드맵이 향하는 방향입니다.</p>
-  </div>
+    <h2 class="learn-part pt-part pp-3" id="p03"><span class="pt"><i>파트</i><b>03</b></span><span class="pt-ti">자기이해 · 역량진단</span><span class="pt-sub">6~8주 — 진로를 설계하기 전에, 먼저 나 자신부터 제대로 진단합니다.</span></h2>
+    <ol class="vcards c2">
+      <li class="t-blue"><span class="vt">신입생 진단검사 3종</span><span class="vh">CAT · SLT · 핵심역량검사</span><span class="vd">대학생활적응력검사(CAT), 자기조절학습력검사(SLT), 대학 핵심역량검사. 결과를 보고 "무엇을 보완할지" 계획까지 세우는 것이 과제입니다.</span></li>
+      <li class="t-green"><span class="vt">나의 강점과 가치관</span><span class="vh">교수 상담 · 자기탐색</span><span class="vd">흥미·적성·강점·직업가치관을 교수 개별·팀상담으로 들여다봅니다. 진단검사가 "숫자로 본 나"라면, 이 활동은 "대화로 풀어보는 나"입니다.</span></li>
+    </ol>
 
-  <div class="subpart" id="p05-2"><div class="sn">2</div><div><div class="st">나에게 딱 맞는 로드맵 만들기</div><div class="sw">피시본 구조로 설계하는 법</div></div></div>
-  <div class="card">
-    <h2 class="sec">피시본(fishbone) 구조로 보기</h2>
-    <p style="font-size:13.5px">생선 가시 그림을 떠올리면 쉽습니다. <b>머리</b>는 최종 꿈, <b>꼬리</b>는 현재의 나, 그 사이를 잇는 <b>척추</b>는 시간의 흐름입니다. 등 쪽 가시에는 최종 꿈에 닿기 위해 거쳐야 할 <b>주요 목표 6~7개</b>를 나이 순서대로 매달고, 배 쪽 가시에는 그 과정을 즐겁게 버티도록 돕는 <b>버킷리스트</b>를 매답니다.</p>
+    <h2 class="learn-part pt-part pp-4" id="p04"><span class="pt"><i>파트</i><b>04</b></span><span class="pt-ti">전공 · 직업세계 탐색</span><span class="pt-sub">9~12주 — 전공이 실제로 어떤 산업·직업과 연결되는지 구체적으로 확인합니다.</span></h2>
+    <ol class="vcards c4">
+      <li class="t-blue"><span class="vt">전공과 산업</span><span class="vh">전공별 진출 분야</span><span class="vd">전공별 교육과정, 관련 산업, 주요 직업군 및 진출 분야.</span></li>
+      <li class="t-green"><span class="vt">기업과 직무</span><span class="vh">채용공고 분석</span><span class="vd">희망 기업 탐색, 실제 채용공고 분석, 직무별 요구역량.</span></li>
+      <li class="t-gold"><span class="vt">역량 개발</span><span class="vh">자격증 · 외국어 · AI</span><span class="vd">전공 관련 자격증, 외국어, 디지털 역량, 생성형 AI 활용.</span></li>
+      <li class="t-violet"><span class="vt">선배 사례</span><span class="vh">졸업생 특강</span><span class="vd">졸업생·재학생 취업 사례, 현장실습·인턴십·진로 경험 특강.</span></li>
+    </ol>
+    <ul class="reslist tight">
+      <li class="fresh"><a class="pill-violet shine-it" href="travel-agency-job-prep-guide.html" target="_blank" rel="noopener">📎 여행사 취업 가이드 10장 ↗</a>
+        <span class="desc">목표 기업 10곳 · 직무별 하는 일 · 실제 채용공고 사례 · 자격증 및 어학 · GDS 예약·발권 구조 · 대학 4년 로드맵 · 취업 포트폴리오 6종 · 학과 취업 특화 프로그램 · 채용정보 확인 · 나에게 맞는 취업 전략까지 총 10장. 관광경영학 전공 특화.</span></li>
+    </ul>
+
+    <h2 class="learn-part pt-part pp-5" id="p05"><span class="pt"><i>파트</i><b>05</b></span><span class="pt-ti">진로설계 · 라이프 로드맵</span><span class="pt-sub">13~16주 — 지금까지 탐색한 나·전공·직업세계를 하나의 로드맵으로 엮어, 발표까지 완성합니다.</span></h2>
+
+    <p class="an-g"><b>1 · 꿈을 찾아야 하는 이유</b><span>왜 굳이 계획까지 세워야 할까</span></p>
+    <p>여행을 3주 다녀오려 해도 한 달 가까이 계획을 세우는데, 100년에 가까운 내 삶에는 얼마나 준비했는지 되물어볼 필요가 있습니다. <b>미래기억(Prospective Memory)</b> — 미래의 특정 시점에 해야 할 일을 지금 미리 기억해 두는 능력 — 을 의식적으로 써야, 꿈이 "언젠가 되면 좋겠다"는 바람에서 "지금 준비하는 일"로 바뀝니다. 이 단계에서 중요한 건 재능이 아니라 <b>창조적 자신감(Creative Confidence)</b> — "나는 계획을 세울 줄 안다"는 믿음입니다.</p>
+    <p>GKNU <b>학생성장 교육모델</b>(도전 · 존중 · 실력人)도 같은 맥락입니다 — 실패를 두려워 않고 도전하고, 나와 타인을 존중하며, 실제 역량을 갖춘 사람으로 성장하는 것이 라이프 로드맵이 향하는 방향입니다.</p>
+
+    <p class="an-g"><b>2 · 나에게 딱 맞는 로드맵 만들기</b><span>피시본 구조로 설계하는 법</span></p>
+    <p>생선 가시 그림을 떠올리면 쉽습니다. <b>머리</b>는 최종 꿈, <b>꼬리</b>는 현재의 나, 그 사이를 잇는 <b>척추</b>는 시간의 흐름입니다. 등 쪽 가시에는 최종 꿈에 닿기 위해 거쳐야 할 <b>주요 목표 6~7개</b>를 나이 순서대로 매달고, 배 쪽 가시에는 그 과정을 즐겁게 버티도록 돕는 <b>버킷리스트</b>를 매답니다.</p>
     <div class="fishbone">
       <div class="fb fb1">꼬리<small>현재의 나</small></div>
       <div class="fb fb2">등가시<small>주요 목표 6~7개</small></div>
@@ -155,33 +127,19 @@ footer{text-align:center;font-size:11px;color:#7a8681;padding:20px 10px 40px}
       <div class="fb fb4">척추<small>시간(나이) 흐름</small></div>
       <div class="fb fb5">머리<small>최종 꿈</small></div>
     </div>
-  </div>
-  <div class="card" style="margin-top:14px">
-    <h2 class="sec">목표 간격은 등비수열로</h2>
-    <p style="font-size:13.5px">목표와 목표 사이 간격을 3~4년씩 똑같이 나누는 <b>등차수열</b> 방식은 피하고, 가까운 목표일수록 간격을 <b>절반씩 줄여가는 등비수열</b> 방식을 씁니다. 가까운 미래는 세밀하게, 먼 미래는 큰 그림으로 — 이렇게 해야 "지금 당장 뭘 해야 하는지"가 선명해집니다.</p>
-    <div class="vs">
+    <p>목표와 목표 사이 간격을 3~4년씩 똑같이 나누는 <b>등차수열</b> 방식은 피하고, 가까운 목표일수록 간격을 <b>절반씩 줄여가는 등비수열</b> 방식을 씁니다. 가까운 미래는 세밀하게, 먼 미래는 큰 그림으로 그려야 "지금 당장 뭘 해야 하는지"가 선명해집니다.</p>
+    <div class="vs2">
       <div class="box bad"><b>등차수열(비추천)</b><br>목표 간격을 3~4년씩 동일하게 분할 → 가까운 미래도 멀게 느껴짐</div>
       <div class="x">≠</div>
       <div class="box good"><b>등비수열(추천)</b><br>간격을 1/2씩 줄여가며 분할 → 가까운 목표일수록 촘촘하고 구체적</div>
     </div>
-    <p class="desc"><b>목표가속화효과</b> — 목표에 가까워질수록 의욕이 커지는 심리를 이용해, 가까운 목표를 더 잘게 쪼개면 꾸준히 달성감을 느끼며 다음 디딤돌로 나아갈 수 있습니다. 의사결정도 <b>"10~20년 뒤" 먼 미래를 먼저 그리고 현재로 돌아오는 시간조감(Time Perspective)</b>으로 접근합니다.</p>
-  </div>
+    <p><b>목표가속화효과</b> — 목표에 가까워질수록 의욕이 커지는 심리를 이용해, 가까운 목표를 더 잘게 쪼개면 꾸준히 달성감을 느끼며 다음 디딤돌로 나아갈 수 있습니다. 의사결정도 <b>"10~20년 뒤" 먼 미래를 먼저 그리고 현재로 돌아오는 시간조감(Time Perspective)</b>으로 접근합니다.</p>
 
-  <div class="subpart" id="p05-3"><div class="sn">3</div><div><div class="st">꿈을 생활 속에 접목하기</div><div class="sw">완성에서 끝내지 않고, 매일 쓰는 법</div></div></div>
-  <div class="grid2">
-    <div class="card">
-      <h2 class="sec">버킷리스트의 진짜 역할</h2>
-      <p style="font-size:13.5px">버킷리스트는 "죽기 전에 꼭 해볼 일 목록"이 아니라, 주요 목표를 향해 가는 과정에서 <b>스스로에게 주는 보상</b> 또는 <b>타인에게 주는 선물</b>로 생각하는 것이 바람직합니다. 목표 달성의 고된 과정 사이사이에 배치해, 지치지 않고 다음 디딤돌로 건너가게 돕는 조연 역할입니다.</p>
-      <p class="desc">예 — "3학년 현장실습을 마치면, 그동안 모은 활동비로 부모님께 여행을 선물한다."</p>
-    </div>
-    <div class="card">
-      <h2 class="sec">꿈 관리 매트릭스 — 오늘의 중요함 구분하기</h2>
-      <p style="font-size:13.5px">하루 24시간을 채울 때, 급한 일(모래·잔자갈)만 먼저 채우면 정작 중요한 몽돌(목표와 직결된 활동)이 들어갈 자리가 없어집니다. <b>중요한 일부터 먼저 배치</b>하고 남는 시간에 잔일을 채워야, 큰 돌도 작은 돌도 모두 담을 수 있습니다.</p>
-      <p class="desc">관광경영학 전공 예 — 공모전 준비(몽돌)보다 SNS 확인(모래)을 먼저 채우면, 정작 중요한 활동엔 시간이 남지 않습니다.</p>
-    </div>
-  </div>
-  <div class="card" style="margin-top:14px">
-    <h2 class="sec">라이프 로드맵에 숨은 5가지 힘</h2>
+    <p class="an-g"><b>3 · 꿈을 생활 속에 접목하기</b><span>완성에서 끝내지 않고, 매일 쓰는 법</span></p>
+    <ol class="vcards c2">
+      <li class="t-blue"><span class="vt">버킷리스트</span><span class="vh">보상이지 "할 일 목록"이 아니다</span><span class="vd">주요 목표를 향해 가는 과정에서 스스로에게 주는 보상 또는 타인에게 주는 선물. 예 — "3학년 현장실습을 마치면, 그동안 모은 활동비로 부모님께 여행을 선물한다."</span></li>
+      <li class="t-green"><span class="vt">꿈 관리 매트릭스</span><span class="vh">오늘의 중요함 구분하기</span><span class="vd">급한 일(모래·잔자갈)만 먼저 채우면 중요한 몽돌(목표와 직결된 활동)이 들어갈 자리가 없어집니다. 예 — 공모전 준비보다 SNS 확인을 먼저 채우면 정작 중요한 활동엔 시간이 안 남습니다.</span></li>
+    </ol>
     <div class="force-list">
       <div class="force"><div class="n">1</div><div><b>삶의 주인공이 된다</b> — 남이 짜준 일정이 아니라 내가 설계한 순서대로 살아간다.</div></div>
       <div class="force"><div class="n">2</div><div><b>미래를 현실과 마주하게 한다</b> — 막연한 꿈이 "언제, 무엇을"이라는 구체적 일정으로 바뀐다.</div></div>
@@ -190,17 +148,18 @@ footer{text-align:center;font-size:11px;color:#7a8681;padding:20px 10px 40px}
       <div class="force"><div class="n">5</div><div><b>현재와 미래를 연결하는 공명을 만든다</b> — 오늘의 작은 선택이 먼 꿈과 이어져 있음을 느낀다.</div></div>
     </div>
     <p class="src-note">1~3의 개념 틀은 류시천, 「1페이지 꿈 지도」(청림출판, 2021) 및 동명 강좌 「꿈 성취의 비밀, 라이프 로드맵」을 참고해 관광경영학 전공 맥락으로 재구성했습니다.</p>
-  </div>
 
-  <div class="subpart" id="p05-4"><div class="sn">4</div><div><div class="st">학생 작성 예시</div><div class="sw">My College Life Roadmap</div></div></div>
-  <div class="card example-card">
-    <img src="images/my-college-life-roadmap-example.png" width="313" height="346" loading="lazy" alt="My College Life Roadmap 작성 예시 — MY VISION 나의 진로목표: 여행상품 기획 전문가. 1학년 탐색, 2학년 역량개발, 3학년 실무경험, 4학년 취업실행 순으로 학년마다 할 일과 결과물을 정리한 로드맵." />
-    <div style="flex:1;min-width:220px">
-      <p style="margin:0 0 10px;font-size:13.5px">관광경영학 전공, 여행사 취업을 희망하는 학생이 실제로 채운 4개년 로드맵입니다. <b>MY VISION</b>(진로목표)을 먼저 정하고, 1학년 탐색 → 2학년 역량개발 → 3학년 실무경험 → 4학년 취업실행 순으로 학년마다 할 일과 결과물을 채웁니다 — 위 피시본 구조를 4개년 분량으로 압축한 버전이라고 생각하면 됩니다.</p>
-      <div class="pill-row"><a class="pill-navy" href="assets/my-college-life-roadmap-example.docx" download="My_College_Life_Roadmap_예시.docx">⤓ 로드맵 양식 · Word</a></div>
+    <p class="an-g"><b>4 · 학생 작성 예시</b><span>My College Life Roadmap</span></p>
+    <div class="example-card">
+      <img src="images/my-college-life-roadmap-example.png" width="313" height="346" loading="lazy" alt="My College Life Roadmap 작성 예시 — MY VISION 나의 진로목표: 여행상품 기획 전문가. 1학년 탐색, 2학년 역량개발, 3학년 실무경험, 4학년 취업실행 순으로 학년마다 할 일과 결과물을 정리한 로드맵." />
+      <div style="flex:1;min-width:220px">
+        <p>관광경영학 전공, 여행사 취업을 희망하는 학생이 실제로 채운 4개년 로드맵입니다. <b>MY VISION</b>(진로목표)을 먼저 정하고, 1학년 탐색 → 2학년 역량개발 → 3학년 실무경험 → 4학년 취업실행 순으로 학년마다 할 일과 결과물을 채웁니다 — 위 피시본 구조를 4개년 분량으로 압축한 버전입니다.</p>
+        <ul class="reslist tight">
+          <li><a href="assets/my-college-life-roadmap-example.docx" download="My_College_Life_Roadmap_예시.docx">⤓ 로드맵 양식 · Word</a></li>
+        </ul>
+      </div>
     </div>
-  </div>
 
-  <footer>자기계발과 대학생활 · 국립경국대학교 관광경영학 전공 · 학습 허브</footer>
-</main>
+    <p class="mod-home"><a href="./">← 교육자료 목차로 돌아가기</a></p>
+  </main>
 </body></html>
