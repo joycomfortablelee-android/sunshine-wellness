@@ -31,6 +31,29 @@
 .learn-article .an-g{margin:14px 0 4px;display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 10px;border-top:1.5px dashed #c9d3df;padding-top:8px}
 .learn-article .an-g b{font-size:13.5px;font-weight:900;color:#17365d}
 .learn-article .an-g span{font-size:12px;color:#6b7c90}
+.learn-article .learn-part.pt-part{display:grid;grid-template-columns:56px minmax(0,1fr);align-items:stretch;gap:0;margin:46px 0 18px;padding:0;overflow:hidden;border:1px solid var(--pp-ln,var(--pp-ac));border-radius:10px;background:var(--pp-bg);color:var(--pp-dk);font-size:19px;font-weight:800;letter-spacing:-.3px;box-shadow:0 1px 0 rgba(16,32,48,.04)}
+.learn-article p.learn-part.pt-part:first-of-type{margin-top:14px}
+.learn-article .learn-part.pt-part .pt{grid-column:1;grid-row:1/span 2;display:flex;flex-direction:column;align-items:center;justify-content:center;background:var(--pp-ac);color:#fff;line-height:1;margin-right:0;padding:4px 10px;border-radius:0;vertical-align:baseline}
+.learn-article .learn-part.pt-part .pt i{font-style:normal;font-size:9px;font-weight:700;letter-spacing:.12em;opacity:.78;margin-bottom:3px}
+.learn-article .learn-part.pt-part .pt b{font-size:26px;font-weight:800;letter-spacing:-.02em}
+.learn-article .learn-part.pt-part.pp-1{--pp-ac:#2563a8;--pp-bg:#eff5fa;--pp-dk:#1c4e8a;--pp-ln:#c3daee}
+.learn-article .learn-part.pt-part.pp-2{--pp-ac:#1f6a73;--pp-bg:#eaf5f4;--pp-dk:#175057;--pp-ln:#b9dcd9}
+.learn-article .learn-part.pt-part.pp-3{--pp-ac:#3B6259;--pp-bg:#eef4f1;--pp-dk:#234b41;--pp-ln:#c6d8d1}
+.learn-article .learn-part.pt-part.pp-4{--pp-ac:#c0392b;--pp-bg:#fbeeec;--pp-dk:#8c3b30;--pp-ln:#eec9c3}
+.learn-article .learn-part.pt-part.pp-5{--pp-ac:#5b3f7a;--pp-bg:#f4eff8;--pp-dk:#4a3363;--pp-ln:#d8cbe6}
+.learn-article .learn-part.pt-part .pt-ti{grid-column:2;grid-row:1;display:block;padding:11px 16px 0;line-height:1.35}
+.learn-article .learn-part.pt-part .pt-sub{grid-column:2;grid-row:2;display:block;padding:5px 16px 11px;min-width:0;font-size:11.5px;font-weight:500;line-height:1.6;letter-spacing:-.2px;color:var(--pp-dk);opacity:.82}
+.learn-article .learn-part.pt-part .pt-sub strong,.learn-article .learn-part.pt-part .pt-sub b{font-weight:800;opacity:1}
+.learn-article .learn-part.pt-part .pt-sub em{font-style:normal;font-weight:700;opacity:1}
+.learn-article .learn-part.pt-part .pt-sub a{color:inherit;border-bottom:1px solid currentColor;text-decoration:none}
+@media(max-width:620px){
+.learn-article .learn-part.pt-part{grid-template-columns:1fr;font-size:16px}
+.learn-article .learn-part.pt-part .pt{grid-column:1;grid-row:1;flex-direction:row;justify-content:flex-start;gap:7px;padding:5px 14px}
+.learn-article .learn-part.pt-part .pt i{margin-bottom:0}
+.learn-article .learn-part.pt-part .pt b{font-size:15px}
+.learn-article .learn-part.pt-part .pt-ti{grid-column:1;grid-row:2;padding:10px 14px 0}
+.learn-article .learn-part.pt-part .pt-sub{grid-column:1;grid-row:3;padding:5px 14px 10px}
+}
 
 /* ── 이 페이지 전용 보조 위젯 — 피시본 구조 · 등비수열 비교 · 5가지 힘 ── */
 .fishbone{display:grid;grid-template-columns:repeat(5,1fr);gap:8px;margin:14px 0}
