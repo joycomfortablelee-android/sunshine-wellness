@@ -95,6 +95,10 @@
 .part-nav { display:flex; flex-wrap:wrap; gap:10px 8px; margin:14px 0 28px; }
 .part-nav a { font-size:12px; font-weight:700; color:#2f5148; background:#eef4f1; border:1px solid #d8e5df; border-radius:999px; padding:5px 11px; text-decoration:none; white-space:nowrap; }
 .part-nav a:hover { background:#2f5148; color:#fff; border-color:#2f5148; }
+.learn-article a.shine-it{position:relative;overflow:hidden}
+.learn-article a.shine-it::after{content:"";position:absolute;top:0;bottom:0;left:-60%;width:40%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.85),transparent);transform:skewX(-20deg);animation:shine-sweep 2.8s ease-in-out infinite;pointer-events:none}
+@keyframes shine-sweep{0%{left:-60%}55%,100%{left:130%}}
+@media(prefers-reduced-motion:reduce){.learn-article a.shine-it::after{animation:none}}
 </style>
 </head>
 <body class="mod-hotel">
@@ -200,6 +204,25 @@
           <span class="mx-bk-by">김철원 · 법문사 · 2018 — 일반 마케팅 이론(STP · 마케팅 믹스 · 브랜드 · 서비스품질)을 MICE 맥락에 적용하는 교재. <a href="https://www.yes24.com/product/goods/59604729" target="_blank" rel="noopener">교재 구매(YES24) ↗</a></span>
         </div>
       </div>
+      <p class="learn-part">참고 교재 — 「전시컨벤션산업론」 목차</p>
+      <p>정숙화 저, 창조와지식(2024) — MICE 산업을 산업생태계로 설명하는 기초 교재입니다. 아래 7개 장 + 부록이 00부 목차 지도의 장 단위 매핑과 동일하게, 이 모듈의 부와 대응합니다 — 누르면 그 부로 이동합니다.</p>
+      <div class="tbl-wrap">
+        <table class="ref">
+          <thead><tr><th>장</th><th>절</th><th>해당 부</th></tr></thead>
+          <tbody>
+            <tr><td>제1장 지식플랫폼으로서 컨벤션과 전시 트렌드 변화</td><td>컨벤션산업 국내외 동향 · 전시산업 국내외 동향 · 코로나19 이후 변화(미팅테크놀로지 · ESG)</td><td><a href="#p11">11부</a></td></tr>
+            <tr><td>제2장 컨벤션산업 개요</td><td>컨벤션 개념정의 및 분류 · 역사적 배경 및 특성 · 전시컨벤션 개최 효과</td><td><a href="#p01">01부</a> · <a href="#p12">12부</a></td></tr>
+            <tr><td>제3장 컨벤션산업의 구성요소</td><td>산업구조(수요·공급, 주관부처) · 수요자(기업·협회·정부·SMERF) · 공급자(CVB·시설·숙박·기획사 등)</td><td><a href="#p03">03부</a> · <a href="#p13">13부</a></td></tr>
+            <tr><td>제4장 전시산업의 이해</td><td>개념 정의 및 분류 · 역사적 배경과 특성(세계엑스포 역사 · 우리나라 전시역사)</td><td><a href="#p14">14부</a></td></tr>
+            <tr><td>제5장 컨벤션과 미팅테크놀로지</td><td>미팅테크놀로지(개념·특징·유형) · 행사단계별 유형 · 발전방향</td><td><a href="#p15">15부</a></td></tr>
+            <tr><td>제6장 국제행사 유치마케팅</td><td>유치지원제도 · 유치절차(조건검토 · 방침결정 · 업무실행)</td><td><a href="#p16">16부</a></td></tr>
+            <tr><td>제7장 컨벤션기획 및 운영</td><td>기획 및 홍보 · 등록·숙박 · 공식행사와 사교행사 · 관광·수송 · 회의·전시 · 의전</td><td><a href="#p05">05부</a> · <a href="#p06">06부</a> · <a href="#p10">10부</a> · <a href="#p17">17부</a></td></tr>
+            <tr><td>부록① 국내·해외 컨벤션 유관기관</td><td>국내 컨벤션 유관기관 · 해외 컨벤션 유관기관</td><td><a href="#p07">07부</a> · <a href="#p08">08부</a></td></tr>
+            <tr><td>부록② 컨벤션·전시 관련 법률</td><td>컨벤션 관련 법률 · 전시 관련 법률</td><td><a href="#p18">18부</a></td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="mini-note"><a href="https://www.yes24.com/product/goods/125318515" target="_blank" rel="noopener">YES24 · 전시컨벤션산업론 책 소개 ↗</a></p>
       <p class="learn-part">참고 교재 — 「MICE 마케팅 관리론」 목차</p>
       <p>김철원 저, 법문사(2018) — 일반 마케팅 이론을 MICE(회의·포상관광·컨벤션·전시) 맥락에 그대로 적용해 보는 교재입니다. 09부 뒤 09-A~09-G 세부파트가 아래 10개 장과 1:1로 대응합니다 — 누르면 그 부로 이동합니다.</p>
       <div class="tbl-wrap">
@@ -262,6 +285,7 @@
         <li><strong>Convention(Congress)</strong> — 국제기구·학회가 정기적으로 개최하는 대규모 국제회의.</li>
         <li><strong>Exhibition</strong> — 산업별 전시회·박람회로, 바이어와 참가기업이 한자리에서 거래가 이뤄집니다.</li>
       </ul>
+      <p class="mini-note"><strong>컨벤션의 분류</strong> — 같은 Convention(Congress)도 기준에 따라 나뉩니다. 주최 주체로는 기업(Corporate)·협회 및 학회(Association)·정부(Government)로(13부에서 자세히), 규모로는 국제회의·국내회의로, 개최 방식으로는 대면·온라인·하이브리드로 구분합니다.</p>
 
       <p class="learn-part pt-part pp-2" id="p02"><span class="pt"><i>파트</i><b>02</b></span><span class="pt-ti">호텔이 MICE를 품는 이유</span><span class="pt-sub">객실·식음료·공간임대가 한 묶음으로 팔리는 구조 · <b>[공간]</b></span></p>
       <p>MICE 참가자는 일반 관광객보다 체류 기간이 길고 지출 단가가 높은 편입니다. 호텔이 연회장·컨벤션 기능을 갖추면 다음이 '한 묶음'으로 팔립니다.</p>
@@ -285,6 +309,7 @@
       <p class="mini-note">참고 — <a href="marriott-hotel-brand-strategy.html" target="_blank" rel="noopener">메리어트의 진짜 사업(경영형태·브랜드 전략) ↗</a> · <a href="marriott-hotel-business-model.html" target="_blank" rel="noopener">메리어트 비즈니스 모델 강의노트 ↗</a> · <a href="hotel-5star-lecture-complete.html" target="_blank" rel="noopener">왜 5성급 호텔에 집착할까? ↗</a> · <a href="hotel-divestment-chaebol-2026.html" target="_blank" rel="noopener">대기업은 왜 특급호텔을 파는가 ↗</a></p>
 
       <p class="learn-part pt-part pp-3" id="p03"><span class="pt"><i>파트</i><b>03</b></span><span class="pt-ti">MICE 산업의 플레이어들</span><span class="pt-sub">PCO·DMC·컨벤션센터·호텔·CVB 다섯 주체 · <b>[생태계]</b></span></p>
+      <p>MICE 산업도 다른 산업처럼 수요자(행사를 열려는 쪽)와 공급자(행사를 받쳐주는 쪽)로 나뉩니다. 국내에서는 <strong>문화체육관광부</strong>가 국제회의산업육성법에 근거해 정책을 주관하고, 실무 지원은 <strong>한국관광공사</strong>가 담당합니다 — 아래 다섯 주체 중 CVB가 이 공공 지원 체계와 현장을 잇는 역할을 합니다.</p>
       <ul>
         <li><strong>PCO (Professional Congress Organizer)</strong> — 학회·국제회의의 기획·운영을 대행하는 전문 조직.</li>
         <li><strong>DMC (Destination Management Company)</strong> — 현지 투어·셔틀·이벤트 등 목적지 운영을 전문으로 대행.</li>
@@ -493,13 +518,31 @@
 
       <p class="learn-part lp-case" id="p14b"><span class="num">14-B</span>국내 전시 주최기업과 취업·진로 탐색<span style="font-weight:400;font-size:12px;opacity:.75;margin-left:8px;">[생태계]</span></p>
       <p>학생들은 코엑스·킨텍스·벡스코 같은 <strong>전시장</strong>은 알아도, 실제로 전시회를 기획·운영하는 <strong>전시 주최기업(PEO)</strong>은 잘 모르는 경우가 많습니다. 공공데이터포털의 2024년 전시회 실적 자료를 보면, 메쎄이상(코리아빌드위크)·엑스포럼(대한민국 교육박람회)·한국이앤엑스(KIMES)·경연전람(국제포장기자재전)·동아전람(부산 건축박람회)·서울메쎄(국제인공지능대전) 같은 기업들이 각기 다른 산업 분야의 전시회를 여러 개씩 기획·운영하고 있습니다.</p>
+      <div class="tbl-wrap">
+        <table class="hrm-sch">
+          <thead><tr><th>순위</th><th>전시회명</th><th>개최 장소</th><th>주최기관</th><th>주요 산업 분야</th><th>참관객 수(회차별 최고/최근)</th></tr></thead>
+          <tbody>
+            <tr><td>1</td><td>서울모빌리티쇼</td><td>킨텍스</td><td>한국자동차기자협회</td><td>자동차·모빌리티·로보틱스</td><td>약 51만~60만 명(격년)</td></tr>
+            <tr><td>2</td><td>국제아웃도어캠핑&amp;레포츠페스티벌(고카프)</td><td>킨텍스·수원메쎄 등</td><td>엑스포코리아</td><td>캠핑·레저·아웃도어</td><td>연간 누적 약 15만~20만 명</td></tr>
+            <tr><td>3</td><td>코리아빌드위크</td><td>킨텍스·코엑스 등</td><td><strong>메쎄이상</strong></td><td>건축·건설·인테리어</td><td>회차당 약 8만~10만 명</td></tr>
+            <tr><td>4</td><td>인터배터리</td><td>코엑스</td><td><strong>코엑스</strong></td><td>이차전지·배터리</td><td>약 8만~8만 5천 명</td></tr>
+            <tr><td>5</td><td>스마트공장·자동화산업전(AW)</td><td>코엑스</td><td><strong>코엑스</strong></td><td>스마트팩토리·머신비전·로봇</td><td>약 7만~8만 명</td></tr>
+            <tr><td>6</td><td>세미콘 코리아</td><td>코엑스</td><td>SEMI(국제반도체장비재료협회)</td><td>반도체 제조·장비·소재</td><td>약 7만~7만 5천 명</td></tr>
+            <tr><td>7</td><td>심토스(SIMTOS)</td><td>킨텍스</td><td>한국공작기계산업협회</td><td>생산제조기술·공작기계</td><td>약 7만~10만 명(격년)</td></tr>
+            <tr><td>8</td><td>코리아팩·코리아매트 통합전</td><td>킨텍스</td><td><strong>경연전람</strong></td><td>패키징·물류·제약·바이오</td><td>약 6만 3천 명(동시개최 합산)</td></tr>
+            <tr><td>9</td><td>한국전자전(KES)</td><td>코엑스</td><td>한국전자정보통신산업진흥회</td><td>전자·IT·AI·디지털전환</td><td>약 6만 명</td></tr>
+            <tr><td>10</td><td>KIMES(국제의료기기·병원설비전시회)</td><td>코엑스</td><td><strong>한국이앤엑스</strong></td><td>의료기기·헬스케어</td><td>약 6만~7만 명</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="mini-note">굵게 표시한 주최기관(메쎄이상·코엑스·경연전람·한국이앤엑스)은 공공데이터포털 2024년 전시회 실적 자료로 확인된 것이고, 나머지(한국자동차기자협회·엑스포코리아·SEMI·한국공작기계산업협회·한국전자정보통신산업진흥회)는 일반적으로 알려진 주관기관으로 이 자료로 교차검증하지는 않았습니다. 참관객 집계도 연간 누적과 회차별 실적이 섞여 있어 단순 순위 비교보다는 "어떤 산업이 어떤 기업·협회에 의해 움직이는가"를 보는 용도로 활용해 주세요.</p>
       <ul>
         <li><strong>전시 주최기업(PEO)</strong> — 메쎄이상·엑스포럼·한국이앤엑스·경연전람·동아전람·서울메쎄 등. 산업별 전시회 기획·참가기업 유치·해외 바이어 유치가 핵심 업무입니다.</li>
         <li><strong>전시장 운영기관</strong> — 코엑스·킨텍스·벡스코·엑스코 등. 공간 임대에 그치지 않고 인터배터리(코엑스)·국제소방안전박람회(엑스코)처럼 <strong>자체 전시회를 직접 주최</strong>하기도 합니다 — 시설 운영 직무와 전시사업 기획 직무가 공존한다는 뜻입니다.</li>
         <li><strong>산업협회·공공기관</strong> — 인천관광공사·한국전기산업진흥회 등도 자기 산업 분야의 전시회를 주최합니다.</li>
       </ul>
       <p class="mini-note">관광경영학 전공자가 진출할 수 있는 직무는 전시사업 기획·참가기업 영업·해외 바이어 유치·전시 마케팅·국제행사 운영 등으로, 20부(졸업 후 진로)의 PCO·PEO·VENUE 세 갈래 중 <strong>PEO</strong>가 바로 여기 해당합니다.</p>
-      <p class="lead" style="background:#eef6ff;border-left:4px solid #2459b5;padding:12px 16px;border-radius:8px;font-size:15px;">🏢 <a href="mice-exhibition-career-guide.html" target="_blank" rel="noopener"><strong>국내 산업 전시회와 MICE 기업 취업·진로 탐색</strong> — 전시회 규모 통계·B2B/B2C 분류·주최기업별 대표 전시회·기업·전시회 통합 데이터베이스·기업분석 체크리스트·예상 면접질문 ↗</a><br /><span style="font-size:13px;color:#5b6b7b;">2024년 전시회 실적 50건을 바탕으로 한 취업 탐색 실습 자료입니다. 집계 기준이 혼용돼 있어 수치는 참고용이며, 정확한 통계는 AKEI·공공데이터포털에서 연도별로 확인해야 합니다.</span></p>
+      <p class="lead" style="background:#eef6ff;border-left:4px solid #2459b5;padding:12px 16px;border-radius:8px;font-size:15px;">🏢 <a class="shine-it" href="mice-exhibition-career-guide.html" target="_blank" rel="noopener"><strong>국내 산업 전시회와 MICE 기업 취업·진로 탐색</strong> — 전시회 규모 통계·B2B/B2C 분류·주최기업별 대표 전시회·기업·전시회 통합 데이터베이스·기업분석 체크리스트·예상 면접질문 ↗</a><br /><span style="font-size:13px;color:#5b6b7b;">2024년 전시회 실적 50건을 바탕으로 한 취업 탐색 실습 자료입니다. 집계 기준이 혼용돼 있어 수치는 참고용이며, 정확한 통계는 <a href="https://akei.or.kr/bbs/content.php?co_id=certification" target="_blank" rel="noopener">한국전시산업진흥회(AKEI) 인증전시회 기준 ↗</a> · <a href="https://www.data.go.kr/data/3074097/fileData.do" target="_blank" rel="noopener">공공데이터포털(산업통상부_전시사업) ↗</a>에서 연도별로 확인해야 합니다.</span></p>
 
       <p class="learn-part pt-part pp-6" id="p15"><span class="pt"><i>파트</i><b>15</b></span><span class="pt-ti">컨벤션과 미팅테크놀로지 — 제5장</span><span class="pt-sub">행사 전·중·후를 바꾸는 디지털 도구 · <b>[산업]</b></span></p>
       <p>05부에서 본 '기획에서 정산까지' 5단계 전반에, 디지털 기술이 깊이 들어와 있습니다.</p>
