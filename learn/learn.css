@@ -727,8 +727,25 @@ body.mod-smart .learn-article .lw > p.mini-note { max-width: 820px; }
   font-size: 12px; font-weight: 800; line-height: 1.55; letter-spacing: .01em;
 }
 .learn-article p { font-size: 15px; color: var(--text); line-height: 1.95; margin-bottom: 14px; }
-.learn-article ul { margin: 0 0 16px 20px; }
+.learn-article ul, .learn-article ol { margin: 0 0 16px 20px; }
 .learn-article li { font-size: 15px; line-height: 1.9; margin-bottom: 6px; }
+
+/* 번호 선택지 목록을 카드형 그리드로 — 과제·PT·서면발표 선택 주제 등 */
+.learn-article ul.topic-grid {
+  display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 8px;
+  margin: 10px 0 16px; padding: 0; list-style: none;
+}
+.learn-article ul.topic-grid li {
+  display: flex; align-items: flex-start; gap: 9px; margin: 0;
+  background: #f7f9fb; border: 1px solid #dde3e8; border-radius: 10px;
+  padding: 10px 12px; font-size: 13.5px; line-height: 1.55; color: #334155;
+}
+.learn-article ul.topic-grid li b {
+  flex: none; width: 21px; height: 21px; margin-top: 1px; border-radius: 50%;
+  background: #2459b5; color: #fff; font-size: 11px; font-weight: 800;
+  display: flex; align-items: center; justify-content: center;
+}
+@media (max-width: 560px) { .learn-article ul.topic-grid { grid-template-columns: 1fr; } }
 .learn-article .lead { font-family: 'Merriweather', Georgia, serif; font-size: 17px; color: var(--muted); line-height: 1.95; margin-bottom: 28px; }
 .learn-article .lead.sm { font-size: 14.5px; line-height: 1.85; margin-bottom: 22px; }  /* 히어로 소제목과 크기를 맞춘 리드 */
 .learn-article .lead[style] { font-family: 'Noto Sans KR', sans-serif; }  /* 배경 상자형 링크 카드(인라인 style 사용)는 본문체로, 순수 리드문단만 세리프 유지 */
