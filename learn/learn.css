@@ -745,6 +745,18 @@ body.mod-smart .learn-article .lw > p.mini-note { max-width: 820px; }
   background: #2459b5; color: #fff; font-size: 11px; font-weight: 800;
   display: flex; align-items: center; justify-content: center;
 }
+
+/* 컬러 변형 — 항목마다 포인트 색을 순환시켜 알록달록하게 */
+.learn-article ul.topic-grid.hue li { border-left: 4px solid var(--tc-ac, #2459b5); background: var(--tc-bg, #f7f9fb); }
+.learn-article ul.topic-grid.hue li b { background: var(--tc-ac, #2459b5); }
+.learn-article ul.topic-grid.hue li:nth-child(8n+1) { --tc-ac: #c0392b; --tc-bg: #fbeeec; }
+.learn-article ul.topic-grid.hue li:nth-child(8n+2) { --tc-ac: #2563a8; --tc-bg: #eef5fa; }
+.learn-article ul.topic-grid.hue li:nth-child(8n+3) { --tc-ac: #3B6259; --tc-bg: #eef4f1; }
+.learn-article ul.topic-grid.hue li:nth-child(8n+4) { --tc-ac: #8a5a17; --tc-bg: #fdf6ea; }
+.learn-article ul.topic-grid.hue li:nth-child(8n+5) { --tc-ac: #5b3f7a; --tc-bg: #f4eff8; }
+.learn-article ul.topic-grid.hue li:nth-child(8n+6) { --tc-ac: #0f766e; --tc-bg: #eaf5f3; }
+.learn-article ul.topic-grid.hue li:nth-child(8n+7) { --tc-ac: #a8431f; --tc-bg: #fbeee6; }
+.learn-article ul.topic-grid.hue li:nth-child(8n+0) { --tc-ac: #7a6417; --tc-bg: #fdf8e8; }
 @media (max-width: 560px) { .learn-article ul.topic-grid { grid-template-columns: 1fr; } }
 .learn-article .lead { font-family: 'Merriweather', Georgia, serif; font-size: 17px; color: var(--muted); line-height: 1.95; margin-bottom: 28px; }
 .learn-article .lead.sm { font-size: 14.5px; line-height: 1.85; margin-bottom: 22px; }  /* 히어로 소제목과 크기를 맞춘 리드 */
