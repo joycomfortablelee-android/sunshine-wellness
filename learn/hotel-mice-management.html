@@ -72,6 +72,20 @@
 .pmap-grid .pm-t{font-size:14px;font-weight:800;color:#14243a;line-height:1.35}
 .pmap-grid .pm-x{font-size:11.8px;line-height:1.55;color:#5d6d7e;margin-top:2px}
 .cb-todo{margin:0 0 20px;padding:8px 12px;border:1px dashed #c3d2e2;border-radius:8px;font-size:12.5px;color:#6b7a88;background:#f8fafc}
+/* ===== 파트 머리글 색 배지 — hotel-tourism-hrm.html과 같은 양식 ===== */
+.learn-article .learn-part.pt-part { display:grid; grid-template-columns:56px minmax(0,1fr); align-items:stretch; gap:0; margin:36px 0 16px; padding:0; overflow:hidden; border:1px solid var(--pp-ln,var(--pp-ac)); border-radius:10px; background:var(--pp-bg); color:var(--pp-dk); font-size:17px; font-weight:800; letter-spacing:-.3px; box-shadow:0 1px 0 rgba(16,32,48,.04); }
+.learn-article .learn-part.pt-part:first-of-type { margin-top:10px; }
+.learn-article .learn-part.pt-part .pt { grid-column:1; grid-row:1/span 2; display:flex; flex-direction:column; align-items:center; justify-content:center; background:var(--pp-ac); color:#fff; line-height:1; }
+.learn-article .learn-part.pt-part .pt i { font-style:normal; font-size:9px; font-weight:700; letter-spacing:.12em; opacity:.78; margin-bottom:3px; }
+.learn-article .learn-part.pt-part .pt b { font-size:24px; font-weight:800; letter-spacing:-.02em; }
+.learn-article .learn-part.pt-part.pp-x { --pp-ac:#66788a; --pp-bg:#f2f5f8; --pp-dk:#3f4d5a; --pp-ln:#d3dce4; }
+.learn-article .learn-part.pt-part .pt-ti { grid-column:2; grid-row:1; display:block; padding:10px 15px 0; line-height:1.35; }
+.learn-article .learn-part.pt-part .pt-sub { grid-column:2; grid-row:2; display:block; padding:4px 15px 10px; min-width:0; font-size:11.5px; font-weight:500; line-height:1.6; letter-spacing:-.2px; color:var(--pp-dk); opacity:.82; }
+@media (max-width:620px) { .learn-article .learn-part.pt-part { grid-template-columns:1fr; font-size:15px; } .learn-article .learn-part.pt-part .pt { grid-column:1; grid-row:1; flex-direction:row; justify-content:flex-start; gap:7px; padding:5px 14px; } .learn-article .learn-part.pt-part .pt i { margin-bottom:0; } .learn-article .learn-part.pt-part .pt-ti { grid-column:1; grid-row:2; } .learn-article .learn-part.pt-part .pt-sub { grid-column:1; grid-row:3; } }
+/* 파트 지도 — 상단 목차 네비게이션 */
+.part-nav { display:flex; flex-wrap:wrap; gap:6px; margin:14px 0 28px; }
+.part-nav a { font-size:12px; font-weight:700; color:#2f5148; background:#eef4f1; border:1px solid #d8e5df; border-radius:999px; padding:5px 11px; text-decoration:none; white-space:nowrap; }
+.part-nav a:hover { background:#2f5148; color:#fff; border-color:#2f5148; }
 </style>
 </head>
 <body class="mod-hotel">
@@ -99,13 +113,40 @@
 
       <p class="lead">MICE는 <strong>Meeting(회의)·Incentive Travel(포상관광)·Convention(국제회의)·Exhibition(전시·박람회)</strong>의 앞글자를 딴 말입니다. 일반 여행객 한 명이 쓰는 돈보다, 한 번의 국제회의가 지역에 남기는 숙박·식음료·관광 소비가 훨씬 큽니다. 이 모듈은 호텔이 이 산업에서 어떤 역할을 하는지 살펴봅니다.</p>
 
+      <nav class="part-nav" aria-label="파트 지도">
+        <a href="#books">책</a>
+        <a href="#p00">00 목차 지도</a>
+        <a href="#p01">01 MICE란 무엇인가</a>
+        <a href="#p02">02 호텔이 MICE를 품는 이유</a>
+        <a href="#p03">03 MICE 산업의 플레이어들</a>
+        <a href="#p04">04 공간의 수익관리</a>
+        <a href="#p05">05 기획에서 정산까지</a>
+        <a href="#p06">06 부산 사례</a>
+        <a href="#p07">07 국내 MICE 지도</a>
+        <a href="#p08">08 세계 MICE 지도</a>
+        <a href="#p09">09 MICE 기업 생태계</a>
+        <a href="#p10">10 MICE 홍보</a>
+        <a href="#p11">11 산업 트렌드</a>
+        <a href="#p12">12 컨벤션의 역사</a>
+        <a href="#p13">13 Buyer · SMERF</a>
+        <a href="#p14">14 전시산업</a>
+        <a href="#p15">15 미팅테크놀로지</a>
+        <a href="#p16">16 유치마케팅</a>
+        <a href="#p17">17 컨벤션 기획 단계</a>
+        <a href="#p18">18 관련 법률</a>
+        <a href="#p19">19 자격증 로드맵</a>
+        <a href="#p20">20 졸업 후 진로</a>
+        <a href="#p21">21 메리어트·호텔 매각</a>
+        <a href="#p22">22 성적평가 기준</a>
+      </nav>
+
       <p class="lead" style="background:#fff7e6;border-left:4px solid #d98a00;padding:12px 16px;border-radius:8px;font-size:15px;">📋 <a href="gknu-attendance-grading-guide.html" target="_blank" rel="noopener"><strong>출석 · 지각 · 결석과 성적평가 안내</strong> — 학칙 제64~66조 원문 · 결석시수 1/4 계산기 · 3차시 연속수업 지각 사례 · 출석인정(공결) 절차 · 헤이영 전자출결 ↗</a><br /><span style="font-size:13px;color:#5b6b7b;">첫 시간에 함께 읽습니다. 15주 · 주 3시수 수업은 <b>12시수(4주) 결석부터 성적 불인정</b>입니다.</span></p>
       <p class="lead" style="background:#eef6ff;border-left:4px solid #2459b5;padding:12px 16px;border-radius:8px;font-size:15px;">📚 <a href="hotel-industry-1-intro.html" target="_blank" rel="noopener"><strong>제1강 · 호스피탈리티와 호텔산업의 이해</strong> — 전체 강의자료(영상 · 슬라이드 · 퀴즈) 보기 ↗</a></p>
 
       <p class="lead" style="background:#eef6ff;border-left:4px solid #2459b5;padding:12px 16px;border-radius:8px;font-size:15px;">🏨 <a href="hotel-industry-structure-lecture.html" target="_blank" rel="noopener"><strong>호텔 산업의 구조 변화와 운영 방식</strong> — 소유·위탁운영·프랜차이즈 통합 강의노트 ↗</a></p>
       <p class="lead" style="background:#eef6ff;border-left:4px solid #2459b5;padding:12px 16px;border-radius:8px;font-size:15px;">🏢 <a href="mice-company-directory-lesson-grid.html" target="_blank" rel="noopener"><strong>MICE경영 · 산업구조와 기업분석</strong> — 한국MICE협회 회원사 316개 검색·3개 기업 비교·90분 수업 그리드(퀴즈 포함) ↗</a></p>
       <p class="lead" style="background:#eef6ff;border-left:4px solid #2459b5;padding:12px 16px;border-radius:8px;font-size:15px;">📘 <a href="mice-textbook-comparison.html" target="_blank" rel="noopener"><strong>MICE 교재 비교 종합 분석</strong> — 『MICE 실무』 · 『MICE 실전 창업』 · 『전시컨벤션산업론』 · 『MICE 마케팅 관리론』 4권 비교 · 벤다이어그램 등 그림 5 · 비교표 7 · 강의 목적별 추천 교재 ↗</a> · <a href="assets/mice-textbook-comparison.docx" download="MICE_교재비교_종합분석.docx">Word ⤓</a></p>
-      <p class="learn-part">📌 참고교재</p>
+      <p class="learn-part pt-part pp-x" id="books"><span class="pt"><i>참고</i><b>책</b></span><span class="pt-ti">참고교재</span><span class="pt-sub">「전시컨벤션산업론」·「MICE 마케팅 관리론」·「MICE 실무」 3권 비교</span></p>
       <div class="mx-bk-grid">
         <div class="mx-bk-card">
           <a class="mx-bk-cover" href="https://www.yes24.com/product/goods/125318515" target="_blank" rel="noopener"><img src="https://image.yes24.com/goods/125318515/XL" alt="전시컨벤션산업론 표지" loading="lazy" /></a>
@@ -156,7 +197,7 @@
 <div class="mx-pick" data-i="3"><dl><dt>추천 주교재</dt><dd><strong>『MICE 실무』 — 단일 교재 기반의 프로젝트형 수업</strong></dd><dt>중점 학습내용</dt><dd>산업 이해 → 기획 → 마케팅 → 예산 → 실행 → 성과 발표</dd><dt>보완하면 좋은 부분</dt><dd>『전시컨벤션산업론』과 『MICE 마케팅 관리론』에서 필요한 이론 발췌</dd></dl></div>
 <p class="mx-h">종합 평가</p><p>세 교재는 경쟁 관계라기보다 <strong>서로 보완적인 관계</strong>입니다.</p><ul><li><strong>『전시컨벤션산업론』</strong>은 MICE 산업이 <strong>어떻게 구성되고 작동하는가</strong>를 설명합니다.</li><li><strong>『MICE 마케팅 관리론』</strong>은 <strong>누가 MICE에 참여하며, 어떻게 고객과 개최지를 관리하는가</strong>를 설명합니다.</li><li><strong>『MICE 실무』</strong>는 실제 MICE 행사를 <strong>어떻게 기획하고 실행하는가</strong>를 학습하게 합니다.</li></ul></div>
 
-      <p class="learn-part">00 · 「전시컨벤션산업론」 목차 지도</p>
+      <p class="learn-part" id="p00">00 · 「전시컨벤션산업론」 목차 지도</p>
       <p>위 책 표지의 『전시컨벤션산업론』(정숙화, 창조와지식, 2024)은 제1장~제7장과 부록으로 구성됩니다. 이 모듈의 01~18부가 그 7개 장과 어떻게 대응하는지 먼저 지도로 둡니다 — 책의 장 순서와 이 모듈의 본문 순서가 꼭 같지는 않습니다. 누르면 그 부로 이동합니다.</p>
       <figure class="pmap">
         <figcaption class="pmap-t"><b>제1장~제7장 + 부록 지도</b><span>모듈 본문에서 이미 다루는 부(部)는 책 속 자리를 함께 적었습니다.</span></figcaption>
@@ -181,7 +222,7 @@
         <li><strong>Exhibition</strong> — 산업별 전시회·박람회로, 바이어와 참가기업이 한자리에서 거래가 이뤄집니다.</li>
       </ul>
 
-      <p class="learn-part">02 · 호텔이 MICE를 품는 이유</p>
+      <p class="learn-part" id="p02">02 · 호텔이 MICE를 품는 이유</p>
       <p>MICE 참가자는 일반 관광객보다 체류 기간이 길고 지출 단가가 높은 편입니다. 호텔이 연회장·컨벤션 기능을 갖추면 다음이 '한 묶음'으로 팔립니다.</p>
       <ul>
         <li><strong>객실 매출</strong> — 행사 기간 동안의 단체 숙박, 비수기 객실 점유율을 끌어올리는 효과.</li>
@@ -198,7 +239,7 @@
         <li><strong>컨벤션뷰로(CVB)</strong> — 지역 차원에서 MICE 유치·마케팅을 담당하는 공공·반공공 조직.</li>
       </ul>
 
-      <p class="learn-part">04 · 공간의 수익관리</p>
+      <p class="learn-part" id="p04">04 · 공간의 수익관리</p>
       <p>호텔 객실에 적용되던 <strong>수익관리(Yield/Revenue Management)</strong> 개념이 연회장에도 그대로 적용됩니다.</p>
       <ul>
         <li><strong>평당·시간당 매출</strong> — 같은 연회장도 대여 시간, 식음료 동반 여부에 따라 수익성이 크게 달라집니다.</li>
@@ -363,7 +404,7 @@
       </ul>
       <p class="mini-note">국내·해외 컨벤션 유관기관 목록은 07부·08부의 지도에서 이미 다룹니다.</p>
 
-      <p class="learn-part">19 · 자격증 로드맵 — 입문 · 전공 · 심화</p>
+      <p class="learn-part" id="p19">19 · 자격증 로드맵 — 입문 · 전공 · 심화</p>
       <p>MICE 분야로 나아가려 할 때, 어떤 자격증을 어느 순서로 준비하면 좋을지 세 단계로 나눠 봅니다.</p>
       <ul>
         <li><strong>입문(공통)</strong> — 서비스경영능력자격(SMAT) · CS리더스관리사 · 컴퓨터활용능력. 호텔·관광 전반에서 통용되는 기초 서비스·사무 역량입니다.</li>
@@ -372,7 +413,7 @@
       </ul>
       <p class="cb-todo">✍️ 확인 필요 — 자격증별 응시자격·시행처 최신 정보는 산업인력공단·해당 협회 공고로 교수님 확인 후 보강해 주세요.</p>
 
-      <p class="learn-part">20 · 졸업 후 진로와 주요 취업처</p>
+      <p class="learn-part" id="p20">20 · 졸업 후 진로와 주요 취업처</p>
       <p>03부(플레이어들)·09부(기업생태계)에서 본 산업 구조가 실제로는 다음과 같은 직무·취업처로 이어집니다.</p>
       <figure class="learn-fig" style="max-width:644px;margin:14px auto">
         <img src="images/mice-career-fields-pco-peo-venue.png" width="644" height="494" loading="lazy" alt="MICE 산업 진출 분야 시각화 — 회의·포상관광·컨벤션·전시 아래 세 갈래: PCO(국제회의 기획, 세계의 전문가를 연결하는 일 — 국제회의·학술대회·국제포럼), PEO(전시회 기획, 기업과 시장을 연결하는 일 — 산업전시회·박람회·비즈니스 매칭), VENUE(컨벤션센터, 행사가 열리는 공간을 운영하는 일 — 행사 유치·시설 운영·대관 사업)" />
@@ -389,14 +430,14 @@
         <li><strong>미팅플래너</strong> — 기업·협회의 행사 전반을 설계·운영(05부·15부).</li>
       </ul>
 
-      <p class="learn-part">21 · 메리어트와 국내 호텔 매각 사례 — 호텔을 소유하지 않는 사업</p>
+      <p class="learn-part" id="p21">21 · 메리어트와 국내 호텔 매각 사례 — 호텔을 소유하지 않는 사업</p>
       <p>책(『전시컨벤션산업론』) 목차에는 없지만, 02부(호텔이 MICE를 품는 이유)와 바로 이어지는 심화 자료입니다. 메리어트가 보여주는 "호텔을 소유하지 않고 브랜드·운영권만 갖는 사업 구조"가 최근 국내 대기업들의 특급호텔 매각 흐름에서 그대로 재현되고 있습니다.</p>
       <p class="lead" style="background:#eef6ff;border-left:4px solid #2459b5;padding:12px 16px;border-radius:8px;font-size:15px;">🏨 <a href="marriott-hotel-brand-strategy.html" target="_blank" rel="noopener"><strong>메리어트의 진짜 사업</strong> — 호텔 경영형태 · 브랜드 전략 수업 ↗</a></p>
       <p class="lead" style="background:#eef6ff;border-left:4px solid #2459b5;padding:12px 16px;border-radius:8px;font-size:15px;">🏨 <a href="marriott-hotel-business-model.html" target="_blank" rel="noopener"><strong>메리어트 비즈니스 모델 강의노트</strong> — 자산 경량화 · 위탁경영 · 프랜차이즈 · 본보이 · OTA · 스타우드 인수(10구간 · 퀴즈 5문항) ↗</a></p>
       <p class="lead" style="background:#eef6ff;border-left:4px solid #2459b5;padding:12px 16px;border-radius:8px;font-size:15px;">🏛️ <a href="hotel-5star-lecture-complete.html" target="_blank" rel="noopener"><strong>왜 5성급 호텔에 집착할까?</strong> — 영상 핵심 내용 완전 정리 ↗</a></p>
       <p class="lead" style="background:#eef6ff;border-left:4px solid #2459b5;padding:12px 16px;border-radius:8px;font-size:15px;">🏢 <a href="hotel-divestment-chaebol-2026.html" target="_blank" rel="noopener"><strong>대기업은 왜 특급호텔을 파는가</strong> — 산업 · 경영 전략 심층 교안 2026 ↗</a><br /><span style="font-size:13px;color:#5b6b7b;">「왜 잘되는 호텔을 팔까?」 — 외국인 관광객 회복으로 오른 호텔 자산가치를 현금화하는 흐름(자산유동화 · Asset Light)을 <b>KT · DL · 롯데</b> 거래와 국내 대기업 10곳의 소유 · 운영 구조, 호텔 리츠 · 재임차, 경영 · 재무 원리와 토론 활동으로 읽는 교안 — 위 메리어트 강의의 「호텔을 소유하지 않는 사업」이 국내에서 어떻게 나타나는지 봅니다.</span></p>
 
-      <p class="learn-part">22 · 성적평가 기준(제1차 MICE 산업론)</p>
+      <p class="learn-part" id="p22">22 · 성적평가 기준(제1차 MICE 산업론)</p>
       <p class="lead" style="background:#eef6ff;border-left:4px solid #2459b5;padding:12px 16px;border-radius:8px;font-size:15px;">📋 <a href="mice-exam-grading-manual.html" target="_blank" rel="noopener"><strong>교수자용 — MICE 산업론 시험 출제 및 채점 매뉴얼</strong> ↗</a> — 중간·기말 20문항씩 문제은행에서 5문항 랜덤 출제, 시험지 생성, 학생별 채점까지 지원</p>
       <p class="lead" style="background:#fff7e6;border-left:4px solid #e0a106;padding:12px 16px;border-radius:8px;font-size:15px;">✍️ <strong>검수 요청</strong> — 이 평가체계는 인적자원관리 · 지속가능관광 및 ESG와 동일한 틀(출석24 · 수업태도16 · 평가항목 6개×10점)로 설계한 제안이며, 아직 실제 강의계획서에 확정된 내용이 아닙니다. 시험 문항 수, 퀴즈 횟수, 과제 분량, 세부 채점기준은 담당 교수님 확인 후 조정해 주세요.</p>
 
