@@ -20,6 +20,9 @@
     .learn-article table.hrm-sch td:first-child { color: #4a5a68; font-size: 12px; }
     .learn-article table.hrm-sch td:last-child { color: #5c4a10; background: #fffbea; }
     @media (max-width: 640px) { .learn-article table.hrm-sch { font-size: 12px; } .learn-article table.hrm-sch th, .learn-article table.hrm-sch td { padding: 6px 5px; } }
+    /* 리드 문단 바로 다음의 첫 learn-part는 :first-of-type 규칙(margin-top:8px)이 적용되어
+       다른 파트 사이 간격(52px)보다 훨씬 좁아 보였음 — 이 페이지에서만 보정 */
+    .learn-article .lead + .learn-part:first-of-type { margin-top: 44px; }
   </style>
 </head>
 <body>
