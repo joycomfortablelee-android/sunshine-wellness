@@ -749,6 +749,13 @@ body.mod-smart .learn-article .lw > p.mini-note { max-width: 820px; }
 .learn-article ul.topic-grid.hue li:nth-child(8n+7) { --tc-ac: #a8431f; --tc-bg: #fbeee6; }
 .learn-article ul.topic-grid.hue li:nth-child(8n+0) { --tc-ac: #7a6417; --tc-bg: #fdf8e8; }
 @media (max-width: 560px) { .learn-article ul.topic-grid { grid-template-columns: 1fr; } }
+
+/* 숫자 배지 대신 이모지를 넣는 변형 — 용어집 100선처럼 항목마다 아이콘을 다는 경우 */
+.learn-article ul.topic-grid.ico li { gap: 11px; }
+.learn-article ul.topic-grid.ico li b { width: 26px; height: 26px; font-size: 14px; background: none; }
+/* 챕터의 결론·실천 질문 카드를 한 칸 전체로 펼쳐 강조 */
+.learn-article ul.topic-grid.ico li.tg-final { grid-column: 1 / -1; border-left-width: 6px; font-weight: 700; }
+.learn-article ul.topic-grid.ico li.tg-final b { width: 30px; height: 30px; font-size: 18px; }
 .learn-article .lead { font-family: 'Merriweather', Georgia, serif; font-size: 17px; color: var(--muted); line-height: 1.95; margin-bottom: 28px; }
 .learn-article .lead.sm { font-size: 14.5px; line-height: 1.85; margin-bottom: 22px; }  /* 히어로 소제목과 크기를 맞춘 리드 */
 .learn-article .lead[style] { font-family: 'Noto Sans KR', sans-serif; }  /* 배경 상자형 링크 카드(인라인 style 사용)는 본문체로, 순수 리드문단만 세리프 유지 */
