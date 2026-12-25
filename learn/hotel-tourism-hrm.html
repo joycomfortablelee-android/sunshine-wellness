@@ -77,6 +77,10 @@
       .learn-article .learn-part.pt-part .pt-ti { grid-column: 1; grid-row: 2; }
       .learn-article .learn-part.pt-part .pt-sub { grid-column: 1; grid-row: 3; }
     }
+    .learn-article a.shine-it{position:relative;overflow:hidden}
+    .learn-article a.shine-it::after{content:"";position:absolute;top:0;bottom:0;left:-60%;width:40%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.85),transparent);transform:skewX(-20deg);animation:shine-sweep 2.8s ease-in-out infinite;pointer-events:none}
+    @keyframes shine-sweep{0%{left:-60%}55%,100%{left:130%}}
+    @media(prefers-reduced-motion:reduce){.learn-article a.shine-it::after{animation:none}}
   </style>
 </head>
 <body class="mod-hotel">
@@ -397,8 +401,113 @@
       <p class="lead" style="background:#eef6ff;border-left:4px solid #2459b5;padding:12px 16px;border-radius:8px;font-size:15px;">🏨 <a href="hotel-industry-structure-lecture.html" target="_blank" rel="noopener"><strong>호텔 산업의 구조 변화와 운영 방식</strong> — 소유·위탁운영·프랜차이즈 통합 강의노트 ↗</a></p>
       <p class="lead" style="background:#eef6ff;border-left:4px solid #2459b5;padding:12px 16px;border-radius:8px;font-size:15px;">🏨 <a href="hotel-divestment-chaebol-2026.html" target="_blank" rel="noopener"><strong>대기업의 특급호텔 매각 — 왜 잘되는 호텔을 팔까? ↗</strong></a> · KT · DL · 롯데 거래 사례와 국내 대기업 10곳의 호텔 <b>소유 · 운영 구조</b>, 자산유동화 · Asset Light · 호텔 리츠 · 기업지배구조(노조)까지 14개 절로 묶은 심층 교안입니다. 토론 · 퀴즈 · 메모 · 인쇄 지원.</p>
 
+      <p style="margin:40px 0 4px;padding-top:14px;border-top:2px solid #d8e1e9;font-size:12px;font-weight:800;letter-spacing:.14em;color:#8c95a3;text-transform:uppercase;">이론 파트 · 인적자원관리·조직행동 대표 이론 14선</p>
+      <ol style="margin:4px 0 18px 20px; font-size:13.5px; line-height:1.9;">
+        <li><a href="#t01">직무특성이론(Job Characteristics Model)</a></li>
+        <li><a href="#t02">매슬로 욕구단계이론</a></li>
+        <li><a href="#t03">허즈버그 2요인이론</a></li>
+        <li><a href="#t04">직무설계 이론</a></li>
+        <li><a href="#t05">인사평가 오류</a></li>
+        <li><a href="#t06">조직몰입 이론(Meyer &amp; Allen)</a></li>
+        <li><a href="#t07">감정노동 이론(Grandey 등)</a></li>
+        <li><a href="#t08">직무소진 이론(Maslach)</a></li>
+        <li><a href="#t09">사회적 태만(Social Loafing)</a></li>
+        <li><a href="#t10">조직갈등 이론</a></li>
+        <li><a href="#t11">심리적 안전감(Edmondson)</a></li>
+        <li><a href="#t12">조직공정성 이론</a></li>
+        <li><a href="#t13">자기결정이론(Deci &amp; Ryan)</a></li>
+        <li><a href="#t14">전략적 HRM(Wright · Ulrich · Cappelli)</a></li>
+      </ol>
+
+      <p class="learn-part lp-core" id="t01"><span class="num">08-A</span>직무특성이론(Job Characteristics Model)</p>
+      <p>Hackman &amp; Oldham이 제시한 이론으로, 직무 자체의 설계가 동기부여를 좌우한다고 봅니다.</p>
+      <ul>
+        <li><strong>5가지 핵심 직무특성</strong> — 기술다양성·과업정체성·과업중요성·자율성·피드백.</li>
+        <li><strong>3가지 핵심 심리상태</strong> — 일의 의미충만·책임감·결과에 대한 인식. 앞의 다섯 특성이 이 세 심리상태를 거쳐 내재적 동기와 성과로 이어집니다.</li>
+        <li><strong>호텔 적용</strong> — 프런트 직원에게 체크인부터 특별요청 처리까지 완결된 범위(과업정체성)와 재량권(자율성)을 주면 동기부여가 높아집니다.</li>
+      </ul>
+
+      <p class="learn-part lp-case" id="t02"><span class="num">08-B</span>매슬로 욕구단계이론</p>
+      <p>생리적 → 안전 → 사회적 → 존중 → 자아실현 욕구가 위계적으로 존재하며, 하위 욕구가 충족돼야 상위 욕구로 동기가 옮겨간다고 봅니다.</p>
+      <p class="mini-note">호텔 사례 — 기본급·안전한 근무환경(하위 욕구)이 먼저 보장돼야, 인정·승진·자아실현 같은 상위 동기부여 장치가 실제로 작동합니다.</p>
+
+      <p class="learn-part lp-call" id="t03"><span class="num">08-C</span>허즈버그 2요인이론</p>
+      <p>임금·근무환경 같은 <strong>위생요인</strong>과 성취·인정·성장 같은 <strong>동기요인</strong>을 구분합니다. 위생요인은 불만을 없앨 뿐 만족을 높이지 못하고, 동기요인만이 실제 만족과 동기부여를 이끈다고 봅니다.</p>
+      <p class="mini-note">매슬로와의 공통점 — 둘 다 "하위 결핍 요인 해소"와 "상위 성장 요인 제공"을 구분합니다.</p>
+
+      <p class="learn-part lp-side" id="t04"><span class="num">08-D</span>직무설계 이론</p>
+      <ul>
+        <li><strong>직무순환(Job Rotation)</strong> — 여러 직무를 번갈아 수행해 지루함을 줄이고 다기능 인력을 키웁니다.</li>
+        <li><strong>직무확대(Job Enlargement)</strong> — 수평적으로 과업 수를 늘려 다양성을 더합니다.</li>
+        <li><strong>직무충실화(Job Enrichment)</strong> — 수직적으로 책임·자율성을 더해 직무특성이론의 자율성·피드백을 실제로 끌어올립니다.</li>
+      </ul>
+
+      <p class="learn-part lp-link" id="t05"><span class="num">08-E</span>인사평가 오류</p>
+      <p>평가자의 판단이 특정 방향으로 치우치는 대표적인 오류들입니다.</p>
+      <ul>
+        <li><strong>후광효과(Halo Effect)</strong> — 한 가지 긍정적 인상이 전체 평가를 좌우.</li>
+        <li><strong>중심화 경향</strong> — 평가를 중간 수준으로 몰아주는 경향.</li>
+        <li><strong>근접오류</strong> — 평가 시점에 가까운 최근 사건에 치우치는 경향.</li>
+      </ul>
+      <p class="mini-note">개선방안 — 행동지표 구체화, 다면평가(상사·동료·부하·고객), 평가자 교육.</p>
+
+      <p class="learn-part lp-core" id="t06"><span class="num">08-F</span>조직몰입 이론(Meyer &amp; Allen)</p>
+      <ul>
+        <li><strong>정서적 몰입</strong> — 조직에 대한 애착과 소속감. 자발적 노력으로 이어집니다.</li>
+        <li><strong>지속적 몰입</strong> — 이직 시 발생하는 비용 때문에 남아있는 몰입. 더 나은 대안이 생기면 쉽게 흔들립니다.</li>
+        <li><strong>규범적 몰입</strong> — 남아있어야 한다는 의무감에 기반한 몰입.</li>
+      </ul>
+      <p class="mini-note">이직관리의 핵심은 지속적·규범적 몰입에만 기대지 않고 정서적 몰입을 높이는 조직문화를 설계하는 것입니다.</p>
+
+      <p class="learn-part lp-case" id="t07"><span class="num">08-G</span>감정노동 이론(Grandey 등)</p>
+      <p>실제 느끼는 감정과 무관하게 조직이 요구하는 표정·태도를 유지해야 하는 노동입니다.</p>
+      <ul>
+        <li><strong>표면행위(Surface Acting)</strong> — 실제 감정과 다른 표정을 억지로 짓는 것. 반복될수록 소진 위험이 큽니다.</li>
+        <li><strong>내면행위(Deep Acting)</strong> — 실제로 그런 감정을 느끼려 스스로를 조절하는 것. 표면행위보다 소진이 덜합니다.</li>
+      </ul>
+
+      <p class="learn-part lp-call" id="t08"><span class="num">08-H</span>직무소진 이론(Maslach)</p>
+      <p>장기간의 스트레스·감정노동이 누적되면 나타나는 세 가지 증상입니다.</p>
+      <ul>
+        <li><strong>정서적 소진</strong> — 정서적 자원이 고갈된 상태.</li>
+        <li><strong>냉소(비인격화)</strong> — 고객·동료를 감정 없는 대상처럼 대하게 되는 것.</li>
+        <li><strong>직업효능감 저하</strong> — 자신의 업무 역량에 대한 자신감 하락.</li>
+      </ul>
+
+      <p class="learn-part lp-side" id="t09"><span class="num">08-I</span>사회적 태만(Social Loafing)</p>
+      <p>집단으로 과업을 수행할 때 개인의 노력 정도가 명확히 드러나지 않아 개인별 노력 수준이 낮아지는 현상입니다. 책임감 분산, 평가 불가능성 인식이 주요 원인입니다.</p>
+      <p class="mini-note">해결방안 — 개인별 과업·책임 명확화, 개인 기여도 측정 체계, 팀 규모 적정화.</p>
+
+      <p class="learn-part lp-link" id="t10"><span class="num">08-J</span>조직갈등 이론</p>
+      <ul>
+        <li><strong>과업갈등(Task Conflict)</strong> — 업무 방식·의견 차이에서 오는 갈등. 적정 수준은 오히려 토론을 촉진할 수 있습니다.</li>
+        <li><strong>관계갈등(Relationship Conflict)</strong> — 감정적 대립·인간관계 마찰. 성과에 대체로 부정적입니다.</li>
+      </ul>
+
+      <p class="learn-part lp-core" id="t11"><span class="num">08-K</span>심리적 안전감(Edmondson)</p>
+      <p>구성원이 실수나 다른 의견을 말해도 처벌받거나 무시당하지 않을 것이라는 믿음을 갖는 조직 분위기입니다. 리더가 방어적으로 반응하지 않고 경청하며, 실수를 학습 기회로 다룰 때 높아집니다.</p>
+
+      <p class="learn-part lp-case" id="t12"><span class="num">08-L</span>조직공정성 이론</p>
+      <ul>
+        <li><strong>분배공정성</strong> — 결과(보상·승진) 자체의 공정함.</li>
+        <li><strong>절차공정성</strong> — 결과를 결정하는 과정·기준의 공정함.</li>
+        <li><strong>대인공정성</strong> — 평가 과정에서 받는 대우의 공정함.</li>
+        <li><strong>정보공정성</strong> — 결정 근거를 충분히 설명받는지 여부.</li>
+      </ul>
+
+      <p class="learn-part lp-call" id="t13"><span class="num">08-M</span>자기결정이론(Deci &amp; Ryan)</p>
+      <p>인간은 <strong>자율성·유능감·관계성</strong>이라는 세 가지 기본 심리욕구가 충족될 때 스스로 동기를 갖고 행동하는 내재적 동기가 높아집니다. 외적 보상(금전)만으로는 내재적 동기를 끌어올리는 데 한계가 있습니다.</p>
+
+      <p class="learn-part lp-side" id="t14"><span class="num">08-N</span>전략적 HRM(Wright · Ulrich · Cappelli)</p>
+      <ul>
+        <li><strong>Patrick Wright</strong> — 인적자본과 경쟁우위의 관계, 전략적 HRM 이론의 발전.</li>
+        <li><strong>Dave Ulrich</strong> — HR 비즈니스 파트너(HRBP), 인사부서의 전략적 역할모형.</li>
+        <li><strong>Peter Cappelli</strong> — 채용·인재 확보를 비용이 아닌 투자로 보는 관점.</li>
+      </ul>
+      <p class="mini-note">07부(미국 대표 HRM 학자)에서 더 자세히 다룹니다.</p>
+
       <p class="learn-part pt-part pp-9" id="evaluation"><span class="pt"><i>파트</i><b>09</b></span><span class="pt-ti">성적평가 체계(제안)</span><span class="pt-sub">출석24 · 수업태도16 · 시험·퀴즈·과제·발표 60점 — 신설 과목 평가방안 초안</span></p>
-      <p class="lead" style="background:#eef6ff;border-left:4px solid #2459b5;padding:12px 16px;border-radius:8px;font-size:15px;">📋 <a href="hrm-exam-grading-manual.html" target="_blank" rel="noopener"><strong>교수자용 — 호텔·관광 HRM 시험 출제 및 채점 매뉴얼</strong> ↗</a> — 중간·기말 20문항씩 문제은행에서 5문항 랜덤 출제, 시험지 생성, 학생별 채점까지 지원</p>
+      <p class="lead" style="background:#eef6ff;border-left:4px solid #2459b5;padding:12px 16px;border-radius:8px;font-size:15px;">📋 <a class="shine-it" href="hrm-exam-grading-manual.html" target="_blank" rel="noopener"><strong>교수자용 — 호텔·관광 HRM 시험 출제 및 채점 매뉴얼</strong> ↗</a> — 중간·기말 20문항씩 문제은행에서 5문항 랜덤 출제, 시험지 생성, 학생별 채점까지 지원</p>
       <p class="lead" style="background:#fff7e6;border-left:4px solid #e0a106;padding:12px 16px;border-radius:8px;font-size:15px;">✍️ <strong>검수 요청</strong> — 이 평가체계는 MICE 산업론 · 지속가능관광 및 ESG와 동일한 틀(출석24 · 수업태도16 · 평가항목 6개×10점)로 설계한 제안이며, 아직 실제 강의계획서에 확정된 내용이 아닙니다. 시험 문항 수, 퀴즈 횟수, 과제 분량, 세부 채점기준은 담당 교수님 확인 후 조정해 주세요.</p>
 
       <p class="learn-part">성적평가 기준</p>
