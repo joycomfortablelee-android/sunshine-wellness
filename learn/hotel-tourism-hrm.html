@@ -81,6 +81,15 @@
     .learn-article a.shine-it::after{content:"";position:absolute;top:0;bottom:0;left:-60%;width:40%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.85),transparent);transform:skewX(-20deg);animation:shine-sweep 2.8s ease-in-out infinite;pointer-events:none}
     @keyframes shine-sweep{0%{left:-60%}55%,100%{left:130%}}
     @media(prefers-reduced-motion:reduce){.learn-article a.shine-it::after{animation:none}}
+    .learn-article .theory-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:10px;margin:8px 0 10px}
+    .learn-article .theory-card{display:flex;gap:12px;border:1px solid #e1e7ee;border-radius:10px;padding:12px 14px;background:#fff}
+    .learn-article .theory-card .tc-n{flex:none;width:28px;height:28px;border-radius:50%;background:#eef3f9;color:#17365d;font-weight:800;font-size:13px;display:flex;align-items:center;justify-content:center}
+    .learn-article .theory-card .tc-tt{font-weight:800;font-size:14px;color:#17365d;margin:0 0 3px}
+    .learn-article .theory-card .tc-en{font-weight:600;font-size:12px;color:#5b6b7b;margin-left:4px}
+    .learn-article .theory-card .tc-cite{font-size:11.5px;color:#8a5a17;margin-left:6px;font-weight:700}
+    .learn-article .theory-card p{margin:2px 0;font-size:12.8px;line-height:1.55;color:#334155}
+    .learn-article .theory-card p b{color:#1f2d3b}
+    .learn-article .theory-group{margin:28px 0 10px;padding-top:10px;border-top:1px dashed #d8e1e9;font-size:13px;font-weight:800;color:#17365d;}
   </style>
 </head>
 <body class="mod-hotel">
@@ -401,111 +410,54 @@
       <p class="lead" style="background:#eef6ff;border-left:4px solid #2459b5;padding:12px 16px;border-radius:8px;font-size:15px;">🏨 <a href="hotel-industry-structure-lecture.html" target="_blank" rel="noopener"><strong>호텔 산업의 구조 변화와 운영 방식</strong> — 소유·위탁운영·프랜차이즈 통합 강의노트 ↗</a></p>
       <p class="lead" style="background:#eef6ff;border-left:4px solid #2459b5;padding:12px 16px;border-radius:8px;font-size:15px;">🏨 <a href="hotel-divestment-chaebol-2026.html" target="_blank" rel="noopener"><strong>대기업의 특급호텔 매각 — 왜 잘되는 호텔을 팔까? ↗</strong></a> · KT · DL · 롯데 거래 사례와 국내 대기업 10곳의 호텔 <b>소유 · 운영 구조</b>, 자산유동화 · Asset Light · 호텔 리츠 · 기업지배구조(노조)까지 14개 절로 묶은 심층 교안입니다. 토론 · 퀴즈 · 메모 · 인쇄 지원.</p>
 
-      <p style="margin:40px 0 4px;padding-top:14px;border-top:2px solid #d8e1e9;font-size:12px;font-weight:800;letter-spacing:.14em;color:#8c95a3;text-transform:uppercase;">이론 파트 · 인적자원관리·조직행동 대표 이론 14선</p>
-      <ol style="margin:4px 0 18px 20px; font-size:13.5px; line-height:1.9;">
-        <li><a href="#t01">직무특성이론(Job Characteristics Model)</a></li>
-        <li><a href="#t02">매슬로 욕구단계이론</a></li>
-        <li><a href="#t03">허즈버그 2요인이론</a></li>
-        <li><a href="#t04">직무설계 이론</a></li>
-        <li><a href="#t05">인사평가 오류</a></li>
-        <li><a href="#t06">조직몰입 이론(Meyer &amp; Allen)</a></li>
-        <li><a href="#t07">감정노동 이론(Grandey 등)</a></li>
-        <li><a href="#t08">직무소진 이론(Maslach)</a></li>
-        <li><a href="#t09">사회적 태만(Social Loafing)</a></li>
-        <li><a href="#t10">조직갈등 이론</a></li>
-        <li><a href="#t11">심리적 안전감(Edmondson)</a></li>
-        <li><a href="#t12">조직공정성 이론</a></li>
-        <li><a href="#t13">자기결정이론(Deci &amp; Ryan)</a></li>
-        <li><a href="#t14">전략적 HRM(Wright · Ulrich · Cappelli)</a></li>
-      </ol>
-
-      <p class="learn-part lp-core" id="t01"><span class="num">08-A</span>직무특성이론(Job Characteristics Model)</p>
-      <p>Hackman &amp; Oldham이 제시한 이론으로, 직무 자체의 설계가 동기부여를 좌우한다고 봅니다.</p>
-      <ul>
-        <li><strong>5가지 핵심 직무특성</strong> — 기술다양성·과업정체성·과업중요성·자율성·피드백.</li>
-        <li><strong>3가지 핵심 심리상태</strong> — 일의 의미충만·책임감·결과에 대한 인식. 앞의 다섯 특성이 이 세 심리상태를 거쳐 내재적 동기와 성과로 이어집니다.</li>
-        <li><strong>호텔 적용</strong> — 프런트 직원에게 체크인부터 특별요청 처리까지 완결된 범위(과업정체성)와 재량권(자율성)을 주면 동기부여가 높아집니다.</li>
-      </ul>
-
-      <p class="learn-part lp-case" id="t02"><span class="num">08-B</span>매슬로 욕구단계이론</p>
-      <p>생리적 → 안전 → 사회적 → 존중 → 자아실현 욕구가 위계적으로 존재하며, 하위 욕구가 충족돼야 상위 욕구로 동기가 옮겨간다고 봅니다.</p>
-      <p class="mini-note">호텔 사례 — 기본급·안전한 근무환경(하위 욕구)이 먼저 보장돼야, 인정·승진·자아실현 같은 상위 동기부여 장치가 실제로 작동합니다.</p>
-
-      <p class="learn-part lp-call" id="t03"><span class="num">08-C</span>허즈버그 2요인이론</p>
-      <p>임금·근무환경 같은 <strong>위생요인</strong>과 성취·인정·성장 같은 <strong>동기요인</strong>을 구분합니다. 위생요인은 불만을 없앨 뿐 만족을 높이지 못하고, 동기요인만이 실제 만족과 동기부여를 이끈다고 봅니다.</p>
-      <p class="mini-note">매슬로와의 공통점 — 둘 다 "하위 결핍 요인 해소"와 "상위 성장 요인 제공"을 구분합니다.</p>
-
-      <p class="learn-part lp-side" id="t04"><span class="num">08-D</span>직무설계 이론</p>
-      <ul>
-        <li><strong>직무순환(Job Rotation)</strong> — 여러 직무를 번갈아 수행해 지루함을 줄이고 다기능 인력을 키웁니다.</li>
-        <li><strong>직무확대(Job Enlargement)</strong> — 수평적으로 과업 수를 늘려 다양성을 더합니다.</li>
-        <li><strong>직무충실화(Job Enrichment)</strong> — 수직적으로 책임·자율성을 더해 직무특성이론의 자율성·피드백을 실제로 끌어올립니다.</li>
-      </ul>
-
-      <p class="learn-part lp-link" id="t05"><span class="num">08-E</span>인사평가 오류</p>
-      <p>평가자의 판단이 특정 방향으로 치우치는 대표적인 오류들입니다.</p>
-      <ul>
-        <li><strong>후광효과(Halo Effect)</strong> — 한 가지 긍정적 인상이 전체 평가를 좌우.</li>
-        <li><strong>중심화 경향</strong> — 평가를 중간 수준으로 몰아주는 경향.</li>
-        <li><strong>근접오류</strong> — 평가 시점에 가까운 최근 사건에 치우치는 경향.</li>
-      </ul>
-      <p class="mini-note">개선방안 — 행동지표 구체화, 다면평가(상사·동료·부하·고객), 평가자 교육.</p>
-
-      <p class="learn-part lp-core" id="t06"><span class="num">08-F</span>조직몰입 이론(Meyer &amp; Allen)</p>
-      <ul>
-        <li><strong>정서적 몰입</strong> — 조직에 대한 애착과 소속감. 자발적 노력으로 이어집니다.</li>
-        <li><strong>지속적 몰입</strong> — 이직 시 발생하는 비용 때문에 남아있는 몰입. 더 나은 대안이 생기면 쉽게 흔들립니다.</li>
-        <li><strong>규범적 몰입</strong> — 남아있어야 한다는 의무감에 기반한 몰입.</li>
-      </ul>
-      <p class="mini-note">이직관리의 핵심은 지속적·규범적 몰입에만 기대지 않고 정서적 몰입을 높이는 조직문화를 설계하는 것입니다.</p>
-
-      <p class="learn-part lp-case" id="t07"><span class="num">08-G</span>감정노동 이론(Grandey 등)</p>
-      <p>실제 느끼는 감정과 무관하게 조직이 요구하는 표정·태도를 유지해야 하는 노동입니다.</p>
-      <ul>
-        <li><strong>표면행위(Surface Acting)</strong> — 실제 감정과 다른 표정을 억지로 짓는 것. 반복될수록 소진 위험이 큽니다.</li>
-        <li><strong>내면행위(Deep Acting)</strong> — 실제로 그런 감정을 느끼려 스스로를 조절하는 것. 표면행위보다 소진이 덜합니다.</li>
-      </ul>
-
-      <p class="learn-part lp-call" id="t08"><span class="num">08-H</span>직무소진 이론(Maslach)</p>
-      <p>장기간의 스트레스·감정노동이 누적되면 나타나는 세 가지 증상입니다.</p>
-      <ul>
-        <li><strong>정서적 소진</strong> — 정서적 자원이 고갈된 상태.</li>
-        <li><strong>냉소(비인격화)</strong> — 고객·동료를 감정 없는 대상처럼 대하게 되는 것.</li>
-        <li><strong>직업효능감 저하</strong> — 자신의 업무 역량에 대한 자신감 하락.</li>
-      </ul>
-
-      <p class="learn-part lp-side" id="t09"><span class="num">08-I</span>사회적 태만(Social Loafing)</p>
-      <p>집단으로 과업을 수행할 때 개인의 노력 정도가 명확히 드러나지 않아 개인별 노력 수준이 낮아지는 현상입니다. 책임감 분산, 평가 불가능성 인식이 주요 원인입니다.</p>
-      <p class="mini-note">해결방안 — 개인별 과업·책임 명확화, 개인 기여도 측정 체계, 팀 규모 적정화.</p>
-
-      <p class="learn-part lp-link" id="t10"><span class="num">08-J</span>조직갈등 이론</p>
-      <ul>
-        <li><strong>과업갈등(Task Conflict)</strong> — 업무 방식·의견 차이에서 오는 갈등. 적정 수준은 오히려 토론을 촉진할 수 있습니다.</li>
-        <li><strong>관계갈등(Relationship Conflict)</strong> — 감정적 대립·인간관계 마찰. 성과에 대체로 부정적입니다.</li>
-      </ul>
-
-      <p class="learn-part lp-core" id="t11"><span class="num">08-K</span>심리적 안전감(Edmondson)</p>
-      <p>구성원이 실수나 다른 의견을 말해도 처벌받거나 무시당하지 않을 것이라는 믿음을 갖는 조직 분위기입니다. 리더가 방어적으로 반응하지 않고 경청하며, 실수를 학습 기회로 다룰 때 높아집니다.</p>
-
-      <p class="learn-part lp-case" id="t12"><span class="num">08-L</span>조직공정성 이론</p>
-      <ul>
-        <li><strong>분배공정성</strong> — 결과(보상·승진) 자체의 공정함.</li>
-        <li><strong>절차공정성</strong> — 결과를 결정하는 과정·기준의 공정함.</li>
-        <li><strong>대인공정성</strong> — 평가 과정에서 받는 대우의 공정함.</li>
-        <li><strong>정보공정성</strong> — 결정 근거를 충분히 설명받는지 여부.</li>
-      </ul>
-
-      <p class="learn-part lp-call" id="t13"><span class="num">08-M</span>자기결정이론(Deci &amp; Ryan)</p>
-      <p>인간은 <strong>자율성·유능감·관계성</strong>이라는 세 가지 기본 심리욕구가 충족될 때 스스로 동기를 갖고 행동하는 내재적 동기가 높아집니다. 외적 보상(금전)만으로는 내재적 동기를 끌어올리는 데 한계가 있습니다.</p>
-
-      <p class="learn-part lp-side" id="t14"><span class="num">08-N</span>전략적 HRM(Wright · Ulrich · Cappelli)</p>
-      <ul>
-        <li><strong>Patrick Wright</strong> — 인적자본과 경쟁우위의 관계, 전략적 HRM 이론의 발전.</li>
-        <li><strong>Dave Ulrich</strong> — HR 비즈니스 파트너(HRBP), 인사부서의 전략적 역할모형.</li>
-        <li><strong>Peter Cappelli</strong> — 채용·인재 확보를 비용이 아닌 투자로 보는 관점.</li>
-      </ul>
-      <p class="mini-note">07부(미국 대표 HRM 학자)에서 더 자세히 다룹니다.</p>
-
+      <p style="margin:40px 0 4px;padding-top:14px;border-top:2px solid #d8e1e9;font-size:12px;font-weight:800;letter-spacing:.14em;color:#8c95a3;text-transform:uppercase;">이론 파트 · 인적자원관리 대표 이론 30선 (5대 영역)</p>
+      <p class="mini-note">대학 강의용으로 정리된 HRM 핵심 이론 목록입니다. 03 · 09 · 12 · 17 · 21 · 25 · 26 · 27번은 앞서 본문(00~08부)과 시험 매뉴얼에서 이미 다룬 이론이며, 나머지는 이 파트에서 새로 소개합니다.</p>
+      <p class="lead" style="background:#eef6ff;border-left:4px solid #2459b5;padding:12px 16px;border-radius:8px;font-size:15px;">📖 <a class="shine-it" href="hrm-30-theories-field-guide.html" target="_blank" rel="noopener"><strong>인적자원관리 30대 핵심 이론 도감</strong> — 15주차별 강의 로드맵·전체 학습 구조·이론별 상세 도감·특히 강조할 핵심 이론 12개·HRM 통합 개념모형·이론별 강의자료 제작 기준 ↗</a><br /><span style="font-size:13px;color:#5b6b7b;">위 30개 카드의 요약을 한 학기 강의 설계 전체로 펼친 딥다이브 자료입니다.</span></p>
+      <p class="learn-part theory-group" id="th-g1">Ⅰ · 인적자원의 확보 및 개발</p>
+      <div class="theory-grid">
+        <div class="theory-card" id="th01"><div class="tc-n">01</div><div class="tc-body"><p class="tc-tt">자원기반관점 <span class="tc-en">(Resource-Based View (RBV))</span> <span class="tc-cite">Barney (1991)</span></p><p class="tc-k"><b>핵심 개념</b> 가치 있고 희소하며 모방과 대체가 어려운 자원이 지속적 경쟁우위의 원천이 된다.</p><p class="tc-a"><b>산업 적용</b> 호텔 직원의 전문성과 서비스 노하우를 경쟁우위로 활용</p></div></div>
+        <div class="theory-card" id="th02"><div class="tc-n">02</div><div class="tc-body"><p class="tc-tt">인적자본이론 <span class="tc-en">(Human Capital Theory)</span> <span class="tc-cite">Becker (1964)</span></p><p class="tc-k"><b>핵심 개념</b> 교육·훈련·경험에 대한 투자는 개인의 생산성과 경제적 가치를 높일 수 있다.</p><p class="tc-a"><b>산업 적용</b> 호텔 직원의 외국어 및 서비스 교육 투자</p></div></div>
+        <div class="theory-card" id="th03"><div class="tc-n">03</div><div class="tc-body"><p class="tc-tt">직무특성이론 <span class="tc-en">(Job Characteristics Model (JCM))</span> <span class="tc-cite">Hackman &amp; Oldham (1976)</span></p><p class="tc-k"><b>핵심 개념</b> 다섯 가지 직무특성이 심리상태를 형성하고 내재적 동기와 직무성과에 영향을 미친다.</p><p class="tc-a"><b>산업 적용</b> 프런트 직원의 자율성과 피드백 강화</p></div></div>
+        <div class="theory-card" id="th04"><div class="tc-n">04</div><div class="tc-body"><p class="tc-tt">개인-환경 적합성이론 <span class="tc-en">(Person–Environment Fit Theory)</span> <span class="tc-cite">Kristof (1996); Edwards (1991)</span></p><p class="tc-k"><b>핵심 개념</b> 개인의 능력·욕구·가치관과 직무 및 조직환경의 적합성이 직무태도에 영향을 미친다.</p><p class="tc-a"><b>산업 적용</b> 호텔 지원자의 서비스 가치관과 기업문화 비교</p></div></div>
+        <div class="theory-card" id="th05"><div class="tc-n">05</div><div class="tc-body"><p class="tc-tt">유인-선발-이탈 모형 <span class="tc-en">(Attraction–Selection–Attrition Model)</span> <span class="tc-cite">Schneider (1987)</span></p><p class="tc-k"><b>핵심 개념</b> 사람은 자신과 유사한 조직에 매력을 느끼며, 조직은 적합한 사람을 선발하고 부적합한 사람은 이탈할 수 있다.</p><p class="tc-a"><b>산업 적용</b> 호텔 브랜드별 직원 특성과 채용문화</p></div></div>
+        <div class="theory-card" id="th06"><div class="tc-n">06</div><div class="tc-body"><p class="tc-tt">조직사회화이론 <span class="tc-en">(Organizational Socialization)</span> <span class="tc-cite">Van Maanen &amp; Schein (1979)</span></p><p class="tc-k"><b>핵심 개념</b> 신입사원이 조직의 가치·규범·역할 및 업무수행 방식을 학습하는 과정이다.</p><p class="tc-a"><b>산업 적용</b> 신입 호텔 직원의 멘토링과 온보딩</p></div></div>
+        <div class="theory-card" id="th07"><div class="tc-n">07</div><div class="tc-body"><p class="tc-tt">사회학습이론 <span class="tc-en">(Social Learning Theory)</span> <span class="tc-cite">Bandura (1977)</span></p><p class="tc-k"><b>핵심 개념</b> 타인의 행동을 관찰하고 모방하며 행동과 결과의 관계를 학습한다.</p><p class="tc-a"><b>산업 적용</b> 우수 호텔 직원의 고객응대 행동 관찰</p></div></div>
+        <div class="theory-card" id="th08"><div class="tc-n">08</div><div class="tc-body"><p class="tc-tt">경험학습이론 <span class="tc-en">(Experiential Learning Theory)</span> <span class="tc-cite">Kolb (1984)</span></p><p class="tc-k"><b>핵심 개념</b> 구체적 경험, 성찰적 관찰, 추상적 개념화, 능동적 실험을 순환하며 학습한다.</p><p class="tc-a"><b>산업 적용</b> 호텔 현장실습 후 성찰보고서와 재실습</p></div></div>
+      </div>
+      <p class="learn-part theory-group" id="th-g2">Ⅱ · 동기부여 및 성과관리</p>
+      <div class="theory-grid">
+        <div class="theory-card" id="th09"><div class="tc-n">09</div><div class="tc-body"><p class="tc-tt">욕구단계이론 <span class="tc-en">(Hierarchy of Needs Theory)</span> <span class="tc-cite">Maslow (1943)</span></p><p class="tc-k"><b>핵심 개념</b> 인간의 욕구를 생리적·안전·사회적·존경·자아실현 욕구로 설명한다.</p><p class="tc-a"><b>산업 적용</b> 급여, 고용안정, 소속감, 승진 및 성장기회</p></div></div>
+        <div class="theory-card" id="th10"><div class="tc-n">10</div><div class="tc-body"><p class="tc-tt">2요인이론 <span class="tc-en">(Two-Factor Theory)</span> <span class="tc-cite">Herzberg et al. (1959)</span></p><p class="tc-k"><b>핵심 개념</b> 위생요인은 불만족 감소에, 동기요인은 만족과 동기 형성에 관련된다.</p><p class="tc-a"><b>산업 적용</b> 근무환경 개선과 직원의 성취·인정 기회 제공</p></div></div>
+        <div class="theory-card" id="th11"><div class="tc-n">11</div><div class="tc-body"><p class="tc-tt">기대이론 <span class="tc-en">(Expectancy Theory)</span> <span class="tc-cite">Vroom (1964)</span></p><p class="tc-k"><b>핵심 개념</b> 동기는 노력-성과 기대, 성과-보상 수단성, 보상의 유의성에 의해 설명된다.</p><p class="tc-a"><b>산업 적용</b> 호텔 성과급 제도의 동기부여 효과</p></div></div>
+        <div class="theory-card" id="th12"><div class="tc-n">12</div><div class="tc-body"><p class="tc-tt">자기결정이론 <span class="tc-en">(Self-Determination Theory (SDT))</span> <span class="tc-cite">Deci &amp; Ryan (1985, 2000)</span></p><p class="tc-k"><b>핵심 개념</b> 자율성·유능성·관계성 욕구의 충족이 자율적 동기 형성에 중요하다.</p><p class="tc-a"><b>산업 적용</b> 직원의 업무 선택권과 역량개발 지원</p></div></div>
+        <div class="theory-card" id="th13"><div class="tc-n">13</div><div class="tc-body"><p class="tc-tt">공정성이론 <span class="tc-en">(Equity Theory)</span> <span class="tc-cite">Adams (1965)</span></p><p class="tc-k"><b>핵심 개념</b> 자신의 투입과 보상 비율을 타인과 비교하여 공정성을 판단한다.</p><p class="tc-a"><b>산업 적용</b> 동일 업무 직원 간 급여 및 성과급 비교</p></div></div>
+        <div class="theory-card" id="th14"><div class="tc-n">14</div><div class="tc-body"><p class="tc-tt">목표설정이론 <span class="tc-en">(Goal-Setting Theory)</span> <span class="tc-cite">Locke &amp; Latham (1990, 2002)</span></p><p class="tc-k"><b>핵심 개념</b> 구체적이고 도전적인 목표는 목표몰입과 피드백 등의 조건에서 성과를 높일 수 있다.</p><p class="tc-a"><b>산업 적용</b> 호텔 객실 판매 및 고객만족 목표 설정</p></div></div>
+      </div>
+      <p class="learn-part theory-group" id="th-g3">Ⅲ · 직원관계 및 심리적 건강</p>
+      <div class="theory-grid">
+        <div class="theory-card" id="th15"><div class="tc-n">15</div><div class="tc-body"><p class="tc-tt">사회교환이론 <span class="tc-en">(Social Exchange Theory (SET))</span> <span class="tc-cite">Blau (1964)</span></p><p class="tc-k"><b>핵심 개념</b> 상호호혜적 교환을 통해 신뢰와 의무감이 형성된다.</p><p class="tc-a"><b>산업 적용</b> 기업의 직원 지원과 직원의 조직 기여 행동</p></div></div>
+        <div class="theory-card" id="th16"><div class="tc-n">16</div><div class="tc-body"><p class="tc-tt">심리적 계약이론 <span class="tc-en">(Psychological Contract Theory)</span> <span class="tc-cite">Rousseau (1989, 1995)</span></p><p class="tc-k"><b>핵심 개념</b> 고용관계에서 상호 약속과 의무에 대한 개인의 주관적 믿음을 설명한다.</p><p class="tc-a"><b>산업 적용</b> 채용 당시 약속한 승진·교육기회가 지켜지지 않는 상황</p></div></div>
+        <div class="theory-card" id="th17"><div class="tc-n">17</div><div class="tc-body"><p class="tc-tt">감정노동이론 <span class="tc-en">(Emotional Labor)</span> <span class="tc-cite">Hochschild (1983); Grandey (2000)</span></p><p class="tc-k"><b>핵심 개념</b> 조직이 요구하는 감정 표현을 위해 실제 감정 또는 외적 표현을 조절한다.</p><p class="tc-a"><b>산업 적용</b> 호텔 직원의 표면행위와 내면행위</p></div></div>
+        <div class="theory-card" id="th18"><div class="tc-n">18</div><div class="tc-body"><p class="tc-tt">직무요구-자원 모형 <span class="tc-en">(Job Demands–Resources Model (JD-R))</span> <span class="tc-cite">Demerouti et al. (2001)</span></p><p class="tc-k"><b>핵심 개념</b> 과도한 직무요구는 소진을 유발할 수 있으며, 직무자원은 동기와 열의를 지원한다.</p><p class="tc-a"><b>산업 적용</b> 성수기 업무부담과 동료·상사의 지원</p></div></div>
+        <div class="theory-card" id="th19"><div class="tc-n">19</div><div class="tc-body"><p class="tc-tt">자원보존이론 <span class="tc-en">(Conservation of Resources Theory (COR))</span> <span class="tc-cite">Hobfoll (1989)</span></p><p class="tc-k"><b>핵심 개념</b> 개인은 가치 있는 자원을 획득하고 유지하려 하며, 자원의 손실 또는 손실 위협에서 스트레스를 경험한다.</p><p class="tc-a"><b>산업 적용</b> 시간·에너지·정서적 자원 고갈과 이직의도</p></div></div>
+        <div class="theory-card" id="th20"><div class="tc-n">20</div><div class="tc-body"><p class="tc-tt">직무요구-통제 모형 <span class="tc-en">(Job Demand–Control Model)</span> <span class="tc-cite">Karasek (1979)</span></p><p class="tc-k"><b>핵심 개념</b> 높은 직무요구와 낮은 의사결정 재량이 결합하면 직무긴장이 커질 수 있다.</p><p class="tc-a"><b>산업 적용</b> 과도한 업무량과 낮은 고객응대 재량권</p></div></div>
+      </div>
+      <p class="learn-part theory-group" id="th-g4">Ⅳ · 조직행동 및 리더십</p>
+      <div class="theory-grid">
+        <div class="theory-card" id="th21"><div class="tc-n">21</div><div class="tc-body"><p class="tc-tt">사회적 태만 <span class="tc-en">(Social Loafing)</span> <span class="tc-cite">Latané et al. (1979); Karau &amp; Williams (1993)</span></p><p class="tc-k"><b>핵심 개념</b> 개인의 기여도가 식별되기 어려운 집단에서 개인적 노력 수준이 감소할 수 있다.</p><p class="tc-a"><b>산업 적용</b> 호텔 팀 업무와 대학 조별과제의 무임승차</p></div></div>
+        <div class="theory-card" id="th22"><div class="tc-n">22</div><div class="tc-body"><p class="tc-tt">과업갈등·관계갈등 모형 <span class="tc-en">(Task and Relationship Conflict)</span> <span class="tc-cite">Jehn (1995)</span></p><p class="tc-k"><b>핵심 개념</b> 업무 내용에 관한 의견 차이와 대인관계에서 발생하는 정서적 갈등을 구분한다.</p><p class="tc-a"><b>산업 적용</b> 호텔 부서 간 업무 의견 충돌과 개인적 감정 충돌</p></div></div>
+        <div class="theory-card" id="th23"><div class="tc-n">23</div><div class="tc-body"><p class="tc-tt">변혁적 리더십이론 <span class="tc-en">(Transformational Leadership Theory)</span> <span class="tc-cite">Burns (1978); Bass (1985)</span></p><p class="tc-k"><b>핵심 개념</b> 비전과 영감, 지적 자극, 개별적 배려 등을 통해 구성원의 동기와 변화를 이끈다.</p><p class="tc-a"><b>산업 적용</b> 호텔 총지배인의 비전 제시와 직원 성장 지원</p></div></div>
+        <div class="theory-card" id="th24"><div class="tc-n">24</div><div class="tc-body"><p class="tc-tt">리더-구성원 교환이론 <span class="tc-en">(Leader–Member Exchange Theory (LMX))</span> <span class="tc-cite">Graen &amp; Uhl-Bien (1995)</span></p><p class="tc-k"><b>핵심 개념</b> 리더와 개별 구성원 사이의 교환관계의 질에 주목한다.</p><p class="tc-a"><b>산업 적용</b> 상사와 직원 간 신뢰·지원 및 차별적 관계</p></div></div>
+        <div class="theory-card" id="th25"><div class="tc-n">25</div><div class="tc-body"><p class="tc-tt">심리적 안전감 <span class="tc-en">(Psychological Safety)</span> <span class="tc-cite">Edmondson (1999)</span></p><p class="tc-k"><b>핵심 개념</b> 대인관계상의 위험을 감수해도 안전하다는 팀의 공유된 믿음이다.</p><p class="tc-a"><b>산업 적용</b> 호텔 직원이 실수와 고객 안전 문제를 자유롭게 보고</p></div></div>
+        <div class="theory-card" id="th26"><div class="tc-n">26</div><div class="tc-body"><p class="tc-tt">조직공정성이론 <span class="tc-en">(Organizational Justice)</span> <span class="tc-cite">Greenberg (1987); Colquitt (2001)</span></p><p class="tc-k"><b>핵심 개념</b> 분배·절차·대인·정보공정성의 관점에서 조직 내 공정성 인식을 설명한다.</p><p class="tc-a"><b>산업 적용</b> 인사평가 결과, 평가절차, 존중 및 설명의 공정성</p></div></div>
+      </div>
+      <p class="learn-part theory-group" id="th-g5">Ⅴ · 직원 유지 및 전략적 HRM</p>
+      <div class="theory-grid">
+        <div class="theory-card" id="th27"><div class="tc-n">27</div><div class="tc-body"><p class="tc-tt">3요소 조직몰입 모형 <span class="tc-en">(Three-Component Model of Commitment)</span> <span class="tc-cite">Meyer &amp; Allen (1991)</span></p><p class="tc-k"><b>핵심 개념</b> 조직몰입을 정서적·지속적·규범적 몰입으로 구분한다.</p><p class="tc-a"><b>산업 적용</b> 좋아서, 떠나는 비용 때문에, 의무감 때문에 근속하는 직원</p></div></div>
+        <div class="theory-card" id="th28"><div class="tc-n">28</div><div class="tc-body"><p class="tc-tt">이직과정 모형 <span class="tc-en">(Employee Turnover Process Model)</span> <span class="tc-cite">Mobley (1977)</span></p><p class="tc-k"><b>핵심 개념</b> 직무불만족 이후 이직에 대한 생각, 대안 탐색과 평가, 이직의도 및 실제 이직으로 이어질 수 있는 과정을 설명한다.</p><p class="tc-a"><b>산업 적용</b> 호텔 신입사원의 조기 이직 과정 분석</p></div></div>
+        <div class="theory-card" id="th29"><div class="tc-n">29</div><div class="tc-body"><p class="tc-tt">AMO 모형 <span class="tc-en">(Ability–Motivation–Opportunity Model)</span> <span class="tc-cite">Appelbaum et al. (2000)</span></p><p class="tc-k"><b>핵심 개념</b> 직원의 능력, 동기 및 참여기회를 지원하는 HR 관행이 성과 창출에 기여한다.</p><p class="tc-a"><b>산업 적용</b> 직원 교육, 성과보상, 의사결정 참여</p></div></div>
+        <div class="theory-card" id="th30"><div class="tc-n">30</div><div class="tc-body"><p class="tc-tt">고성과 작업시스템 <span class="tc-en">(High-Performance Work Systems (HPWS))</span> <span class="tc-cite">Huselid (1995); Appelbaum et al. (2000)</span></p><p class="tc-k"><b>핵심 개념</b> 상호보완적인 채용·훈련·보상·참여 등의 HR 관행을 시스템으로 운영한다.</p><p class="tc-a"><b>산업 적용</b> 호텔의 선발·교육·보상·권한위임 통합 운영</p></div></div>
+      </div>
       <p class="learn-part pt-part pp-9" id="evaluation"><span class="pt"><i>파트</i><b>09</b></span><span class="pt-ti">성적평가 체계(제안)</span><span class="pt-sub">출석24 · 수업태도16 · 시험·퀴즈·과제·발표 60점 — 신설 과목 평가방안 초안</span></p>
       <p class="lead" style="background:#eef6ff;border-left:4px solid #2459b5;padding:12px 16px;border-radius:8px;font-size:15px;">📋 <a class="shine-it" href="hrm-exam-grading-manual.html" target="_blank" rel="noopener"><strong>교수자용 — 호텔·관광 HRM 시험 출제 및 채점 매뉴얼</strong> ↗</a> — 중간·기말 20문항씩 문제은행에서 5문항 랜덤 출제, 시험지 생성, 학생별 채점까지 지원</p>
       <p class="lead" style="background:#fff7e6;border-left:4px solid #e0a106;padding:12px 16px;border-radius:8px;font-size:15px;">✍️ <strong>검수 요청</strong> — 이 평가체계는 MICE 산업론 · 지속가능관광 및 ESG와 동일한 틀(출석24 · 수업태도16 · 평가항목 6개×10점)로 설계한 제안이며, 아직 실제 강의계획서에 확정된 내용이 아닙니다. 시험 문항 수, 퀴즈 횟수, 과제 분량, 세부 채점기준은 담당 교수님 확인 후 조정해 주세요.</p>
