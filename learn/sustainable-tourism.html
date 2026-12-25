@@ -23,6 +23,49 @@
     /* 리드 문단 바로 다음의 첫 learn-part는 :first-of-type 규칙(margin-top:8px)이 적용되어
        다른 파트 사이 간격(52px)보다 훨씬 좁아 보였음 — 이 페이지에서만 보정 */
     .learn-article .lead + .learn-part:first-of-type { margin-top: 44px; }
+    /* ===== 참고교재 책 형태 그리드 — hotel-tourism-hrm.html의 책장형 카드와 같은 양식 ===== */
+    .hrm-bk-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(128px, 1fr)); gap: 20px 16px; margin: 14px 0 22px; }
+    .hrm-bk-card { display: flex; flex-direction: column; }
+    .hrm-bk-cover { position: relative; display: block; width: 100%; aspect-ratio: 3/4.2; border-radius: 6px; overflow: hidden; background: #e3e9f0; box-shadow: 0 5px 14px rgba(20,35,60,.18); transition: transform .15s, box-shadow .15s; }
+    .hrm-bk-cover img { width: 100%; height: 100%; object-fit: cover; display: block; }
+    .hrm-bk-card:hover .hrm-bk-cover { transform: translateY(-4px) rotate(-.4deg); box-shadow: 0 10px 20px rgba(20,35,60,.28); }
+    .hrm-bk-tt { font-size: 13px; font-weight: 800; margin-top: 9px; line-height: 1.35; color: var(--deep); text-decoration: none; }
+    .hrm-bk-tt[href]:hover { text-decoration: underline; }
+    .hrm-bk-by { font-size: 11.5px; color: var(--muted); margin-top: 3px; line-height: 1.55; display: block; }
+    .hrm-bk-by a { font-weight: 700; }
+    @media (max-width: 620px) { .hrm-bk-grid { grid-template-columns: repeat(auto-fill, minmax(104px, 1fr)); gap: 16px 12px; } }
+    /* ===== 파트 머리글 색 배지 — hotel-tourism-hrm.html과 같은 양식 ===== */
+    .learn-article .learn-part.pt-part {
+      display: grid; grid-template-columns: 56px minmax(0, 1fr);
+      align-items: stretch; gap: 0;
+      margin: 36px 0 16px; padding: 0; overflow: hidden;
+      border: 1px solid var(--pp-ln, var(--pp-ac)); border-radius: 10px;
+      background: var(--pp-bg); color: var(--pp-dk);
+      font-size: 17px; font-weight: 800; letter-spacing: -.3px;
+      box-shadow: 0 1px 0 rgba(16,32,48,.04);
+    }
+    .learn-article .learn-part.pt-part:first-of-type { margin-top: 10px; }
+    .learn-article .learn-part.pt-part .pt {
+      grid-column: 1; grid-row: 1 / span 2;
+      display: flex; flex-direction: column; align-items: center; justify-content: center;
+      background: var(--pp-ac); color: #fff; line-height: 1;
+    }
+    .learn-article .learn-part.pt-part .pt i { font-style: normal; font-size: 9px; font-weight: 700; letter-spacing: .12em; opacity: .78; margin-bottom: 3px; }
+    .learn-article .learn-part.pt-part .pt b { font-size: 24px; font-weight: 800; letter-spacing: -.02em; }
+    .learn-article .learn-part.pt-part.pp-x { --pp-ac:#66788a; --pp-bg:#f2f5f8; --pp-dk:#3f4d5a; --pp-ln:#d3dce4; }
+    .learn-article .learn-part.pt-part .pt-ti { grid-column: 2; grid-row: 1; display: block; padding: 10px 15px 0; line-height: 1.35; }
+    .learn-article .learn-part.pt-part .pt-sub { grid-column: 2; grid-row: 2; display: block; padding: 4px 15px 10px; min-width: 0; font-size: 11.5px; font-weight: 500; line-height: 1.6; letter-spacing: -.2px; color: var(--pp-dk); opacity: .82; }
+    @media (max-width: 620px) {
+      .learn-article .learn-part.pt-part { grid-template-columns: 1fr; font-size: 15px; }
+      .learn-article .learn-part.pt-part .pt { grid-column: 1; grid-row: 1; flex-direction: row; justify-content: flex-start; gap: 7px; padding: 5px 14px; }
+      .learn-article .learn-part.pt-part .pt i { margin-bottom: 0; }
+      .learn-article .learn-part.pt-part .pt-ti { grid-column: 1; grid-row: 2; }
+      .learn-article .learn-part.pt-part .pt-sub { grid-column: 1; grid-row: 3; }
+    }
+    /* 파트 지도 — 상단 목차 네비게이션 */
+    .part-nav { display: flex; flex-wrap: wrap; gap: 6px; margin: 14px 0 28px; }
+    .part-nav a { font-size: 12px; font-weight: 700; color: #2f5148; background: #eef4f1; border: 1px solid #d8e5df; border-radius: 999px; padding: 5px 11px; text-decoration: none; white-space: nowrap; }
+    .part-nav a:hover { background: #2f5148; color: #fff; border-color: #2f5148; }
   </style>
 </head>
 <body>
@@ -50,21 +93,300 @@
 
       <p class="lead">지속가능한 관광(Sustainable Tourism)은 "방문객의 만족과 지역 경제의 이익을 유지하면서도, 그 과정에서 자연·사회·문화 자원을 훼손하지 않고 미래 세대의 이용 가능성까지 지키는 관광"을 뜻합니다(UNWTO 정의 기반). 핵심은 성장을 멈추는 것이 아니라, <strong>지금의 이익이 나중의 손실로 돌아오지 않게 설계</strong>하는 것입니다.</p>
 
-      <p class="learn-part">참고 교재 — 「지속가능한 관광」 목차</p>
-      <p>이 모듈은 <a href="https://www.yes24.com/product/goods/119878208" target="_blank" rel="noopener">「지속가능한 관광」(Alexandra Coghlan 저 · 최규환·황영현·윤해진·송명근·강상훈 역, 청람, 2023) ↗</a>의 3부 구성을 참고합니다. 아래 01~14절은 이 교재의 체계를 환대·관광산업 맥락으로 압축한 것이고, 교재는 각 부를 훨씬 깊게 다룹니다.</p>
-      <div class="tbl-wrap">
-        <table class="ref">
-          <thead><tr><th>부</th><th>내용</th></tr></thead>
-          <tbody>
-            <tr><td>제1부 서론</td><td>지속가능한 관광의 정의·기원·도전과제, 관광의 경제적·사회문화적·환경적 영향</td></tr>
-            <tr><td>제2부 지속가능성의 관리</td><td>정책 프레임워크·거버넌스·윤리·측정 도구·운영 방식</td></tr>
-            <tr><td>제3부 미래</td><td>변화와 혁신, 결론</td></tr>
-          </tbody>
-        </table>
+      <nav class="part-nav" aria-label="파트 지도">
+        <a href="#books">책</a>
+        <a href="#p01">01 트리플 보텀라인</a>
+        <a href="#p02">02 수용력·오버투어리즘</a>
+        <a href="#p03">03 인증·에코라벨</a>
+        <a href="#p04">04 ESG 경영전략</a>
+        <a href="#p05">05 탄소중립</a>
+        <a href="#p06">06 디지털전환·AI</a>
+        <a href="#p07">07 UN SDGs</a>
+        <a href="#p08">08 리더십·조직문화</a>
+        <a href="#p09">09 혁신 프로젝트</a>
+        <a href="#p10">10 거버넌스·컴플라이언스</a>
+        <a href="#p11">11 그린워싱</a>
+        <a href="#p12">12 디지털시민성</a>
+        <a href="#p13">13 부산 사례</a>
+        <a href="#p14">14 왜 중요한가</a>
+        <a href="#p15">15 성적평가 기준</a>
+      </nav>
+
+      <p class="learn-part pt-part pp-x" id="books"><span class="pt"><i>참고</i><b>책</b></span><span class="pt-ti">참고교재 10권</span><span class="pt-sub">주교재 1권 · 관광학 참고교재 3권 · ESG 실무·교양 참고자료 6권 — 성격이 달라 1~3단으로 나눴습니다</span></p>
+      <p class="learn-part">주교재 — 교재 소개 · 목차 (1단)</p>
+      <div class="hrm-bk-grid">
+        <div class="hrm-bk-card">
+          <a class="hrm-bk-cover" href="https://www.yes24.com/product/goods/119878208" target="_blank" rel="noopener"><img src="https://image.yes24.com/goods/119878208/XL" alt="지속가능한 관광 표지" loading="lazy" /></a>
+          <a class="hrm-bk-tt" href="https://www.yes24.com/product/goods/119878208" target="_blank" rel="noopener">지속가능한 관광</a>
+          <span class="hrm-bk-by">Alexandra Coghlan 저 · 최규환·황영현·윤해진·송명근·강상훈 역 · 청람 · 2023 · <a href="https://www.yes24.com/product/goods/119878208" target="_blank" rel="noopener">교재 구매(YES24) ↗</a></span>
+        </div>
       </div>
+      <p>주교재 「지속가능한 관광」은 서론(정의·기원·도전과제, 관광의 경제적·사회문화적·환경적 영향) → 지속가능성의 관리(정책 프레임워크·거버넌스·윤리·측정 도구·운영 방식) → 미래(변화와 혁신, 결론) 3부로 구성됩니다. 아래 01~14절은 이 체계를 환대·관광산업 맥락으로 압축한 것이고, 교재는 각 부를 훨씬 깊게 다룹니다.</p>
       <p class="mini-note">목차 세부 항목·서문 등 교재 서지정보는 담당 교수님 확인 후 채워 넣어 주세요.</p>
 
-      <p class="learn-part">01 · 트리플 보텀라인</p>
+      <p class="learn-part">그 외 지속가능관광 참고교재 (2단)</p>
+      <div class="hrm-bk-grid">
+        <div class="hrm-bk-card">
+          <a class="hrm-bk-cover" href="https://www.yes24.com/product/goods/29418621" target="_blank" rel="noopener"><img src="https://image.yes24.com/goods/29418621/XL" alt="지속가능한 관광과 ODA 표지" loading="lazy" /></a>
+          <a class="hrm-bk-tt" href="https://www.yes24.com/product/goods/29418621" target="_blank" rel="noopener">지속가능한 관광과 ODA</a>
+          <span class="hrm-bk-by">류광민·최영희·김현정 · 백산출판사 · 2016 · <a href="https://www.yes24.com/product/goods/29418621" target="_blank" rel="noopener">교재 구매(YES24) ↗</a></span>
+        </div>
+        <div class="hrm-bk-card">
+          <a class="hrm-bk-cover" href="https://www.yes24.com/product/goods/1820064" target="_blank" rel="noopener"><img src="https://image.yes24.com/goods/1820064/XL" alt="지속 가능한 관광 표지" loading="lazy" /></a>
+          <a class="hrm-bk-tt" href="https://www.yes24.com/product/goods/1820064" target="_blank" rel="noopener">지속 가능한 관광</a>
+          <span class="hrm-bk-by">이후석 역 · 백산출판사 · 2005 · <a href="https://www.yes24.com/product/goods/1820064" target="_blank" rel="noopener">교재 구매(YES24) ↗</a></span>
+        </div>
+        <div class="hrm-bk-card">
+          <a class="hrm-bk-cover" href="https://www.yes24.com/product/goods/140191117" target="_blank" rel="noopener"><img src="https://image.yes24.com/goods/140191117/XL" alt="10YFP 지속가능한 관광프로그램 관련 국제적 동향 분석 및 아젠다 개발 연구 표지" loading="lazy" /></a>
+          <a class="hrm-bk-tt" href="https://www.yes24.com/product/goods/140191117" target="_blank" rel="noopener">10YFP 지속가능한 관광프로그램 국제동향 분석(연구보고서)</a>
+          <span class="hrm-bk-by">이성태 · 한국문화관광연구원 · 2015 · <a href="https://www.yes24.com/product/goods/140191117" target="_blank" rel="noopener">자료 보기(YES24) ↗</a></span>
+        </div>
+      </div>
+
+      <p class="learn-part">ESG 실무 · 교양 참고자료 (3단)</p>
+      <div class="hrm-bk-grid">
+        <div class="hrm-bk-card">
+          <a class="hrm-bk-cover" href="https://www.yes24.com/product/goods/207210889" target="_blank" rel="noopener"><img src="https://image.yes24.com/goods/207210889/XL" alt="ESG 어떻게 실천할 것인가 표지" loading="lazy" /></a>
+          <a class="hrm-bk-tt" href="https://www.yes24.com/product/goods/207210889" target="_blank" rel="noopener">ESG 어떻게 실천할 것인가</a>
+          <span class="hrm-bk-by">양세훈·오수길·사득환·허남식·오용운 외 11명 · 이담북스 · 2026 · <a href="https://www.yes24.com/product/goods/207210889" target="_blank" rel="noopener">교재 구매(YES24) ↗</a></span>
+        </div>
+        <div class="hrm-bk-card">
+          <a class="hrm-bk-cover" href="https://www.yes24.com/product/goods/197667048" target="_blank" rel="noopener"><img src="https://image.yes24.com/goods/197667048/XL" alt="AI시대 ESG 경영 컨설팅 실전 바이블 표지" loading="lazy" /></a>
+          <a class="hrm-bk-tt" href="https://www.yes24.com/product/goods/197667048" target="_blank" rel="noopener">AI시대 ESG 경영 컨설팅 실전 바이블</a>
+          <span class="hrm-bk-by">김재일 · 북트리 · 2026 · <a href="https://www.yes24.com/product/goods/197667048" target="_blank" rel="noopener">교재 구매(YES24) ↗</a></span>
+        </div>
+        <div class="hrm-bk-card">
+          <a class="hrm-bk-cover" href="https://www.yes24.com/product/goods/199435897" target="_blank" rel="noopener"><img src="https://image.yes24.com/goods/199435897/XL" alt="1일 1단어 1분으로 끝내는 ESG공부 표지" loading="lazy" /></a>
+          <a class="hrm-bk-tt" href="https://www.yes24.com/product/goods/199435897" target="_blank" rel="noopener">1일 1단어 1분으로 끝내는 ESG공부</a>
+          <span class="hrm-bk-by">김성희 · 글담 · 2026 · <a href="https://www.yes24.com/product/goods/199435897" target="_blank" rel="noopener">교재 구매(YES24) ↗</a></span>
+        </div>
+        <div class="hrm-bk-card">
+          <a class="hrm-bk-cover" href="https://www.yes24.com/product/goods/200725115" target="_blank" rel="noopener"><img src="https://image.yes24.com/goods/200725115/XL" alt="아무도 알려주지 않는 영문 ESG 보고서의 비밀 표지" loading="lazy" /></a>
+          <a class="hrm-bk-tt" href="https://www.yes24.com/product/goods/200725115" target="_blank" rel="noopener">아무도 알려주지 않는 영문 ESG 보고서의 비밀</a>
+          <span class="hrm-bk-by">이선재 · BOOKK(부크크) · 2026 · <a href="https://www.yes24.com/product/goods/200725115" target="_blank" rel="noopener">교재 구매(YES24) ↗</a></span>
+        </div>
+        <div class="hrm-bk-card">
+          <a class="hrm-bk-cover" href="https://www.yes24.com/product/goods/199841183" target="_blank" rel="noopener"><img src="https://image.yes24.com/goods/199841183/XL" alt="아무도 알려주지 않는 영문 ESG 보고서의 비밀 별책 용어집과 사례집 표지" loading="lazy" /></a>
+          <a class="hrm-bk-tt" href="https://www.yes24.com/product/goods/199841183" target="_blank" rel="noopener">아무도 알려주지 않는 영문 ESG 보고서의 비밀 별책 — 용어집과 사례집</a>
+          <span class="hrm-bk-by">이선재 · BOOKK(부크크) · 2026 · <a href="https://www.yes24.com/product/goods/199841183" target="_blank" rel="noopener">교재 구매(YES24) ↗</a></span>
+        </div>
+        <div class="hrm-bk-card">
+          <a class="hrm-bk-cover" href="https://www.yes24.com/product/goods/118608704" target="_blank" rel="noopener"><img src="https://image.yes24.com/goods/118608704/XL" alt="중소기업의 ESG경영 보고서 작성 안내서 표지" loading="lazy" /></a>
+          <a class="hrm-bk-tt" href="https://www.yes24.com/product/goods/118608704" target="_blank" rel="noopener">중소기업의 ESG경영 보고서 작성 안내서</a>
+          <span class="hrm-bk-by">강근명(AI활용) · 열린인공지능 · 2023 · <a href="https://www.yes24.com/product/goods/118608704" target="_blank" rel="noopener">교재 구매(YES24) ↗</a></span>
+        </div>
+        <div class="hrm-bk-card">
+          <a class="hrm-bk-cover" href="https://www.yes24.com/product/goods/192979492" target="_blank" rel="noopener"><img src="https://image.yes24.com/goods/192979492/XL" alt="ESG로 만드는 지속가능한 우리 동네 이야기 표지" loading="lazy" /></a>
+          <a class="hrm-bk-tt" href="https://www.yes24.com/product/goods/192979492" target="_blank" rel="noopener">ESG로 만드는 지속가능한 우리 동네 이야기</a>
+          <span class="hrm-bk-by">정명근·민병덕·조성진 · 메이킹북스 · 2026 · <a href="https://www.yes24.com/product/goods/192979492" target="_blank" rel="noopener">교재 구매(YES24) ↗</a></span>
+        </div>
+        <div class="hrm-bk-card">
+          <a class="hrm-bk-cover" href="https://www.yes24.com/product/goods/142804647" target="_blank" rel="noopener"><img src="https://image.yes24.com/goods/142804647/XL" alt="건설산업의 ESG 표지" loading="lazy" /></a>
+          <a class="hrm-bk-tt" href="https://www.yes24.com/product/goods/142804647" target="_blank" rel="noopener">건설산업의 ESG — 지속가능성을 향한 전략</a>
+          <span class="hrm-bk-by">안창범·이종섭·한미글로벌 · 보문당 · 2025 · <a href="https://www.yes24.com/product/goods/142804647" target="_blank" rel="noopener">교재 구매(YES24) ↗</a></span>
+        </div>
+      </div>
+      <details class="bk-toc">
+        <summary>「중소기업의 ESG경영 보고서 작성 안내서」 목차 (펼쳐보기)</summary>
+        <ol start="1">
+          <li><strong>ESG 경영이란?</strong> — 정의 및 설명 · 역사적 배경과 동향 · 현대 비즈니스에서의 중요성 · 핵심 원칙 및 프레임워크</li>
+          <li><strong>ESG 경영의 중요성과 이점</strong> — 기업·사회에 미치는 영향 · 비즈니스 운영 통합의 이점 · 성공 사례 · 도전 과제와 리스크</li>
+          <li><strong>ESG 보고서 작성을 위한 기본 원칙</strong> — 핵심 구성 요소 · 이슈 파악과 우선순위 · 데이터 수집·분석 모범 방안 · 정확성과 투명성 확보</li>
+          <li><strong>보고서 데이터 수집 및 분석 방법</strong> — 수집·분석의 중요성 · 데이터 소스와 수집 방법 · 분석·해석 기법 · 문제 식별과 우선순위 지정</li>
+          <li><strong>ESG 보고서 예시 및 템플릿</strong> — 산업별 예시 · 유형별 템플릿과 형식 · 회사 맞춤 작성법 · 시각적으로 이해하기 쉬운 보고서 팁</li>
+          <li><strong>ESG 보고서를 검토하고 수정하는 방법</strong> — 정기 검토·수정의 중요성 · 효과성 평가 방법 · 개선 영역 식별과 다음 주기 목표 설정 · 이해관계자 참여·피드백 수집</li>
+          <li><strong>ESG 보고서를 효과적으로 활용하고 관리하는 방법</strong> — 전략적 의사결정 도구로 활용 · 전체 비즈니스 전략 통합 · 이해관계자 전달 · 지속적 개선과 혁신 Tip</li>
+        </ol>
+        <p class="mini-note">챗GPT를 활용해 집필된 서적으로, 수록된 URL 등 세부 정보는 담당 교수님 확인 후 보강해 주세요. 출처: <a href="https://www.yes24.com/product/goods/118608704" target="_blank" rel="noopener">YES24 ↗</a></p>
+      </details>
+      <details class="bk-toc">
+        <summary>「아무도 알려주지 않는 영문 ESG 보고서의 비밀 별책」 목차 (펼쳐보기)</summary>
+        <p class="hrm-sch-h">제1부 · ESG 전문 용어 Glossary 500</p>
+        <p>한국어 표제어를 정한 원칙 · 읽는 법을 먼저 안내하고, 500개 용어를 아래 5개 영역 100개씩으로 나눠 정리합니다.</p>
+        <ul class="topic-grid">
+          <li><b>1</b>환경(1~100)</li>
+          <li><b>2</b>사회(101~200)</li>
+          <li><b>3</b>거버넌스(201~300)</li>
+          <li><b>4</b>공시기준·데이터·공급망(301~400)</li>
+          <li><b>5</b>평가·금융·실행(401~500)</li>
+        </ul>
+        <p class="hrm-sch-h">제2부 · 자주 틀리는 ESG 영문 표현 사례집</p>
+        <ol start="1">
+          <li>경영체계와 지속가능경영</li>
+          <li>책임경영</li>
+          <li>인권경영</li>
+          <li>준법경영</li>
+          <li>윤리강령과 행동강령</li>
+          <li>윤리원칙과 윤리규범</li>
+          <li>위원회를 운영하다</li>
+          <li>친환경</li>
+          <li>환경경영</li>
+          <li>협력사</li>
+          <li>상생</li>
+          <li>사회공헌</li>
+          <li>제3자 검증</li>
+          <li>사외이사</li>
+          <li>의사결정 체계</li>
+          <li>기업지배구조</li>
+          <li>전사·전 세계·전 범위</li>
+        </ol>
+        <p class="mini-note">사례집은 17번 이후로도 이어집니다 — 전체 목록은 담당 교수님 확인 후 보강해 주세요.</p>
+      </details>
+      <details class="bk-toc">
+        <summary>「1일 1단어 1분으로 끝내는 ESG공부」 목차 — 10장 100개 용어 (펼쳐보기)</summary>
+
+        <p class="hrm-sch-h">1장 ESG 이해하기</p>
+        <ol start="1">
+          <li><strong>ESG</strong> — ESG란 무엇일까?</li>
+          <li><strong>지속가능성</strong> — 지금 우리만 잘 살면 되는 걸까?</li>
+          <li><strong>사회적 가치</strong> — 어떻게 착한 행동 하나가 사회 전체를 바꿀까?</li>
+          <li><strong>기업의 사회적 책임</strong> — 이제는 기업도 착해야 살아남을 수 있다고?</li>
+          <li><strong>사회적 책임투자</strong> — 투자를 잘하면 기업을 착하게 바꿀 수 있다고?</li>
+          <li><strong>지속가능발전목표</strong> — 전 세계가 지구를 위해 함께 정한 17개 약속이란?</li>
+          <li><strong>녹색성장</strong> — 환경을 지키며 경제도 성장할 수 있을까?</li>
+          <li><strong>윤리적 소비</strong> — 나의 소비가 지구에 영향을 줄 수 있다고?</li>
+          <li><strong>사회혁신</strong> — 좋은 아이디어 하나로 세상을 바꿀 수 있을까?</li>
+          <li><strong>세대 간 정의</strong> — 미래세대의 목소리에도 귀 기울여야 하는 이유는?</li>
+        </ol>
+        <p class="mini-note"><em>ESG로 세상 읽기 Ⅰ</em> — ESG를 왜 청소년이 알아야 할까?_ESG와 미래세대</p>
+
+        <p class="hrm-sch-h">2장 환경을 지키는 방법</p>
+        <ol start="11">
+          <li><strong>탄소 중립</strong> — 탄소를 모두 없애면 지구를 지킬 수 있을까?</li>
+          <li><strong>온실가스 감축</strong> — 온실가스가 계속 증가하면 왜 위험할까?</li>
+          <li><strong>기후변화 대응</strong> — 기후변화는 그저 날씨가 바뀌는 것과는 다르다고?</li>
+          <li><strong>재생에너지</strong> — 햇빛과 바람으로 전기를 만들 수 있다고?</li>
+          <li><strong>순환경제</strong> — 버려진 쓰레기도 자원이 될까?</li>
+          <li><strong>플라스틱 제로 운동</strong> — 플라스틱 없이 사는 것은 불가능할까?</li>
+          <li><strong>탄소발자국</strong> — 오늘 내가 남긴 탄소의 양은 얼마나 될까?</li>
+          <li><strong>녹색 금융</strong> — 은행 상품만 잘 골라도 환경을 지킬 수 있다고?</li>
+          <li><strong>자연자원 보호</strong> — 숲과 바다를 지키는 일은 왜 중요할까?</li>
+          <li><strong>친환경 도시</strong> — 자연과 사람이 함께 살아가는 도시의 모습은?</li>
+        </ol>
+        <p class="mini-note"><em>ESG로 세상 읽기 Ⅱ</em> — 자연경관만 훌륭하면 모두 친환경 도시일까?_친환경 도시의 조건</p>
+
+        <p class="hrm-sch-h">3장 더 나은 사회를 위한 조건</p>
+        <ol start="21">
+          <li><strong>다양성과 포용성</strong> — 서로의 다름을 인정해야 더 나은 사회가 된다고?</li>
+          <li><strong>노동권과 인권</strong> — 일하는 사람에게 꼭 필요한 권리는 무엇일까?</li>
+          <li><strong>안전하고 건강한 일터</strong> — 몸과 마음을 지키며 일하는 것이 중요한 이유는?</li>
+          <li><strong>지역사회 공헌</strong> — 기업이 우리 동네를 위해 할 수 있는 일은?</li>
+          <li><strong>사회적기업</strong> — 돈도 벌고 좋은 일도 하는 회사가 있다고?</li>
+          <li><strong>공정무역</strong> — 소비자와 생산자 모두 만족할 수 있는 거래가 있을까?</li>
+          <li><strong>생산자의 책임</strong> — 물건을 만든 기업의 책임은 판매하고 나면 끝날까?</li>
+          <li><strong>교육 기회의 평등</strong> — 교육 불평등은 왜 개인이 아닌 사회의 문제일까?</li>
+          <li><strong>디지털 포용</strong> — 기술에 대한 접근과 활용도 우리의 권리라고?</li>
+          <li><strong>미닝 아웃</strong> — 내가 믿는 가치를 소비로 응원해도 될까?</li>
+        </ol>
+        <p class="mini-note"><em>ESG로 세상 읽기 Ⅲ</em> — 미소금융, 아름다운가게, 베어베터가 하는 일은?_우리나라의 사회적기업</p>
+
+        <p class="hrm-sch-h">4장 좋은 기업의 조건</p>
+        <ol start="31">
+          <li><strong>투명경영</strong> — 회사를 투명하게 경영한다는 것은 무슨 뜻일까?</li>
+          <li><strong>이사회 구성 다양성</strong> — 다양한 사람이 모이면 어떤 장점이 있을까?</li>
+          <li><strong>주주권 보호</strong> — 투자를 많이 할수록 더 많은 권한을 갖는 게 당연할까?</li>
+          <li><strong>내부통제 강화</strong> — 회사 스스로 규칙을 정하고 지키는 것은 왜 중요할까?</li>
+          <li><strong>부패 방지</strong> — 작은 부정부패라도 그냥 넘기면 안 되는 이유는?</li>
+          <li><strong>위험 관리</strong> — 회사는 어떻게 위험에 대비할까?</li>
+          <li><strong>준법 윤리경영</strong> — 법과 제도만 잘 지키면 좋은 기업일까?</li>
+          <li><strong>정보공개</strong> — 투명한 정보공개는 왜 회사 발전에 도움이 될까?</li>
+          <li><strong>지속가능경영보고서</strong> — 회사의 약속과 실천을 기록하는 보고서가 있다고?</li>
+          <li><strong>주주 가치와 장기 경영</strong> — 기업들이 당장의 이익보다 중요하게 생각하는 것은?</li>
+        </ol>
+        <p class="mini-note"><em>ESG로 세상 읽기 Ⅳ</em> — 투명경영은 기업에 정말 도움이 될까?_존슨앤드존슨의 타이레놀 사건</p>
+
+        <p class="hrm-sch-h">5장 ESG는 세계 공통어</p>
+        <ol start="41">
+          <li><strong>그린딜</strong> — 유럽은 왜 경제 문제의 해법을 환경에서 찾으려 할까?</li>
+          <li><strong>파리협정</strong> — 전 세계는 기후위기를 막기 위해 어떤 약속을 했을까?</li>
+          <li><strong>탄소국경조정제도</strong> — 탄소에도 세금을 매긴다고?</li>
+          <li><strong>RE100 캠페인</strong> — 기업들이 100퍼센트 재생에너지로 전환하려는 까닭은?</li>
+          <li><strong>ESG 점수</strong> — ESG 점수는 무엇을 기준으로 평가할까?</li>
+          <li><strong>ESG와 투자</strong> — 글로벌 투자회사 블랙록은 왜 ESG를 강조했을까?</li>
+          <li><strong>책임 있는 공급망 관리</strong> — 제품 생산의 모든 과정이 공정해야 한다고?</li>
+          <li><strong>인플레이션 감축법</strong> — 미국의 친환경 정책 IRA는 어떤 내용일까?</li>
+          <li><strong>아시아의 ESG</strong> — 한국, 일본, 인도는 어떤 노력을 할까?</li>
+          <li><strong>공정한 전환</strong> — 친환경 사회로 바뀌는 과정도 공정해야 한다고?</li>
+        </ol>
+        <p class="mini-note"><em>ESG로 세상 읽기 Ⅴ</em> — 선진국이 탄소 감축 부담을 개발도상국에 떠넘긴다고?_탄소배출권의 두 얼굴</p>
+
+        <p class="hrm-sch-h">6장 기업의 ESG 활동</p>
+        <ol start="51">
+          <li><strong>테슬라와 탄소배출권</strong> — 전기차를 타면 정말 환경에 좋을까?</li>
+          <li><strong>스타벅스의 공정무역</strong> — 커피 한 잔이 세상을 바꿀 수 있을까?</li>
+          <li><strong>파타고니아의 환경운동</strong> — 이익보다 지구를 택하는 경영은 가능할까?</li>
+          <li><strong>애플과 공급망 노동윤리</strong> — 최신 기술 뒤에 숨은 이야기는?</li>
+          <li><strong>유니레버의 지속가능 경영</strong> — 기업의 선택은 우리 일상을 어떻게 바꿔놓을까?</li>
+          <li><strong>한국 기업의 RE100 선언</strong> — 재생에너지 100퍼센트는 현실 가능할까?</li>
+          <li><strong>SK와 사회적 가치 경영</strong> — 기업은 어떤 사회적 가치를 만들어낼 수 있을까?</li>
+          <li><strong>포스코의 탄소 중립 도전</strong> — 철강 산업도 친환경이 될 수 있을까?</li>
+          <li><strong>아모레퍼시픽의 ESG 활동</strong> — 지구와 사람이 함께 아름다워지려면?</li>
+          <li><strong>카카오의 ESG 활동</strong> — 모두가 쓰는 플랫폼은 어떤 책임을 져야 할까?</li>
+        </ol>
+        <p class="mini-note"><em>ESG로 세상 읽기 Ⅵ</em> — 기업의 ESG 활동은 진짜일까, 쇼일까?_그린워싱</p>
+
+        <p class="hrm-sch-h">7장 지구를 구하는 기술</p>
+        <ol start="61">
+          <li><strong>전기차</strong> — 전기차가 완벽한 친환경 이동 수단이 되려면?</li>
+          <li><strong>수소 경제</strong> — 수소가 미래 에너지의 핵심으로 주목받는 이유는?</li>
+          <li><strong>스마트시티</strong> — 도시도 똑똑해질 수 있을까?</li>
+          <li><strong>에너지저장장치</strong> — 전기를 모아 두었다가 쓸 수 있다면?</li>
+          <li><strong>친환경 건축</strong> — 건물 하나가 기후를 바꿀 수 있다고?</li>
+          <li><strong>탄소 포집 저장 기술</strong> — 대기로 퍼지기 전에 탄소를 잡아놓는 기술이 있다고?</li>
+          <li><strong>지구 디지털 트윈</strong> — 쌍둥이 지구로 기후위기의 영향을 예측할 수 있을까?</li>
+          <li><strong>ESG와 블록체인</strong> — 기술이 신뢰를 만들어 줄 수 있을까?</li>
+          <li><strong>디지털 탄소발자국</strong> — 인터넷만 사용해도 탄소가 배출된다고?</li>
+          <li><strong>그린 스타트업</strong> — 환경을 지키는 회사가 돈도 잘 벌 수 있을까?</li>
+        </ol>
+        <p class="mini-note"><em>ESG로 세상 읽기 Ⅶ</em> — AI는 환경을 지키는 기술일까, 부담을 주는 기술일까?_인공지능의 딜레마</p>
+
+        <p class="hrm-sch-h">8장 ESG와 금융</p>
+        <ol start="71">
+          <li><strong>녹색채권</strong> — 지구를 살리는 특별한 투자가 있다고?</li>
+          <li><strong>ESG ETF</strong> — 책임 있는 기업들만 하나로 묶어 놓은 상품이 있다고?</li>
+          <li><strong>지속가능 대출</strong> — ESG 점수에 따라 이자가 달라지는 대출이 있다고?</li>
+          <li><strong>탄소 가격제</strong> — 탄소배출에 세금을 매기는 이유는?</li>
+          <li><strong>ESG 신용평가</strong> — ESG 점수가 기업의 미래를 평가하는 기준이 된 이유는?</li>
+          <li><strong>녹색 예금</strong> — 내가 은행에 맡긴 돈으로 환경을 살릴 수 있다면?</li>
+          <li><strong>지속가능 투자 포트폴리오</strong> — 가치에 투자하면서 수익도 낼 수 있는 투자 설계란?</li>
+          <li><strong>책임 있는 기관투자자</strong> — 큰손 투자자일수록 ESG에 신경 써야 하는 이유는?</li>
+          <li><strong>금융 배출</strong> — 금융기관은 탄소 감축을 위해 어떤 노력을 해야 할까?</li>
+          <li><strong>금융감독</strong> — 금융회사의 ESG 실천 여부를 감시하는 기관이 있다고?</li>
+        </ol>
+        <p class="mini-note"><em>ESG로 세상 읽기 Ⅷ</em> — 기업의 그린워싱에 속지 않으려면?_녹색 인증 제도</p>
+
+        <p class="hrm-sch-h">9장 나도 ESG 실천가</p>
+        <ol start="81">
+          <li><strong>친환경 소비생활</strong> — 장바구니를 채우면서도 ESG 활동을 할 수 있다고?</li>
+          <li><strong>제로 웨이스트</strong> — 쓰레기를 줄이기 위한 기본 원칙 다섯 가지는?</li>
+          <li><strong>윤리적 투자</strong> — 내가 바라는 세상을 지지하며 투자하는 방식은?</li>
+          <li><strong>플로깅 운동</strong> — 걷거나 달리면서 쓰레기를 줍는 운동이 있다고?</li>
+          <li><strong>기후파업</strong> — 청소년 기후파업은 어떤 점에서 특별한 의미가 있을까?</li>
+          <li><strong>탄소 다이어트</strong> — 일상에서 불필요한 탄소를 어떻게 줄일 수 있을까?</li>
+          <li><strong>공정여행</strong> — 여행을 하면서 ESG까지 실천할 수 있다고?</li>
+          <li><strong>생태계 보호 활동</strong> — 특정한 생물 종이 사라지는 것은 왜 문제가 될까?</li>
+          <li><strong>그린잡</strong> — 지구를 지키는 직업에는 어떤 것들이 있을까?</li>
+          <li><strong>청소년과 지속가능한 미래</strong> — 오늘의 작은 선택이 미래를 바꿀 수 있을까?</li>
+        </ol>
+        <p class="mini-note"><em>ESG로 세상 읽기 Ⅸ</em> — 기후위기 앞에서 청소년은 어떤 목소리를 낼 수 있을까?_청소년기후행동</p>
+
+        <p class="hrm-sch-h">10장 ESG의 미래</p>
+        <ol start="91">
+          <li><strong>ESG 규제 강화</strong> — ESG는 이제 꼭 지켜야 할 규칙이 될까?</li>
+          <li><strong>ESG와 인공지능</strong> — 인공지능은 사람과 사회를 어떻게 바꿔 놓을까?</li>
+          <li><strong>사회적 책임의 확대</strong> — 사회적 책임은 어느 영역까지 확대되어야 할까?</li>
+          <li><strong>지속가능 브랜드의 부상</strong> — ESG가 브랜드 선호도를 좌우하게 될 거라고?</li>
+          <li><strong>ESG와 교육</strong> — 학교에서는 ESG를 어떻게 가르쳐야 할까?</li>
+          <li><strong>ESG 리더십</strong> — 미래세대를 이끌 지도자에게 필요한 역량은?</li>
+          <li><strong>ESG와 글로벌 거버넌스</strong> — ESG를 위해 전 세계가 연대하고 협력해야 하는 이유는?</li>
+          <li><strong>기후난민과 국제연대</strong> — 환경 문제를 왜 인권 문제라고 하는 걸까?</li>
+          <li><strong>포스트 ESG 시대</strong> — ESG 다음에는 무엇이 올까?</li>
+          <li><strong>ESG와 살아가기</strong> — 미래를 위해 우리는 어떤 선택을 해야 할까?</li>
+        </ol>
+        <p class="mini-note"><em>ESG로 세상 읽기 Ⅹ</em> — 오늘부터 내가 시작할 수 있는 ESG 실천은 무엇일까?_나의 ESG 실천 다짐</p>
+      </details>
+
+      <p class="learn-part" id="p01">01 · 트리플 보텀라인</p>
       <p>지속가능성은 보통 세 축으로 나눠 봅니다. 이 세 축이 동시에 성립할 때만 "지속가능하다"고 말할 수 있습니다.</p>
       <ul>
         <li><strong>경제적 지속가능성</strong> — 관광 수익이 지역 안에 남고(leakage 최소화), 계절·경기에 과도하게 흔들리지 않는 구조.</li>
@@ -73,62 +395,62 @@
       </ul>
       <p class="mini-note">기업 경영 쪽에서는 같은 세 축을 <strong>ESG(환경·사회·거버넌스)</strong>라는 틀로 다룹니다 — <a href="https://www.outsourcing.co.kr/news/articleList.html?sc_area=A&view_type=sm&sc_word=%EC%9D%B4%EC%9A%A9%EA%B8%B0+%EA%B5%90%EC%88%98%EC%9D%98+ESG+%EA%B2%BD%EC%98%81+%EC%9D%B4%EC%95%BC%EA%B8%B0" target="_blank" rel="noopener">이용기 교수의 「ESG 경영 이야기」 칼럼 시리즈 ↗</a> (탄소중립·저탄소 비즈니스모델·ESG 전략 통합 등)에서 트리플 보텀라인이 실제 기업 경영에서 어떻게 지표·전략으로 구체화되는지 참고할 수 있습니다.</p>
 
-      <p class="learn-part">02 · 수용력과 오버투어리즘</p>
+      <p class="learn-part" id="p02">02 · 수용력과 오버투어리즘</p>
       <p><strong>관광 수용력(Carrying Capacity)</strong>은 한 장소가 환경·시설·주민 삶의 질을 해치지 않고 받아들일 수 있는 방문객의 한계치입니다. 이 한계를 넘어서면 <strong>오버투어리즘(Overtourism)</strong>이 발생합니다 — 혼잡·쓰레기·소음·임대료 상승으로 주민이 떠나고, 역설적으로 여행 경험의 질도 함께 떨어집니다.</p>
       <p>해결책은 "관광객을 막는 것"이 아니라 <strong>분산과 조절</strong>입니다. 방문 시기·시간·장소를 분산시키는 것(비수기 프로모션, 예약제, 혼잡 지역의 대안 코스 안내)이 대표적입니다.</p>
 
-      <p class="learn-part">03 · 인증과 에코라벨</p>
+      <p class="learn-part" id="p03">03 · 인증과 에코라벨</p>
       <p>지속가능성을 주장만으로 끝내지 않도록, 제3자가 기준을 세우고 확인하는 인증 제도가 있습니다. 대표적으로 <strong>GSTC(Global Sustainable Tourism Council) 기준</strong>이 여행지·숙박업체의 지속가능 경영을 평가하는 국제 표준으로 쓰입니다. 숙박업체 단위에서는 그린키(Green Key), 에코 라벨 같은 인증이 "이 숙소는 에너지·물·폐기물을 관리한다"는 신호를 소비자에게 전달합니다.</p>
       <p>다만 실제로 기준을 지키지 않으면서 친환경을 내세우는 <strong>그린워싱(Greenwashing)</strong>도 흔합니다. 인증 유무와 실제 운영 방식을 함께 확인하는 안목이 필요합니다.</p>
 
-      <p class="learn-part">04 · 관광기업의 ESG 경영 전략</p>
+      <p class="learn-part" id="p04">04 · 관광기업의 ESG 경영 전략</p>
       <p>트리플 보텀라인을 실제 기업이 전략·측정 체계로 구체화하면 ESG 경영이 됩니다. 호텔·여행사·MICE 기업이 ESG를 비용이 아니라 경쟁우위로 가져가려면, 이론적 토대부터 전략 통합, 프레임워크 구축까지 단계가 필요합니다.</p>
       <p class="mini-note"><b>이론적 토대</b> — <a href="https://www.outsourcing.co.kr/news/articleView.html?idxno=201082" target="_blank" rel="noopener">경영진을 위한 전략적 통찰 ↗</a> · <a href="https://www.outsourcing.co.kr/news/articleView.html?idxno=201197" target="_blank" rel="noopener">이해관계자 이론 ↗</a> · <a href="https://www.outsourcing.co.kr/news/articleView.html?idxno=201302" target="_blank" rel="noopener">정당성 이론과 제도이론 ↗</a> · <a href="https://www.outsourcing.co.kr/news/articleView.html?idxno=201415" target="_blank" rel="noopener">자원기반관점과 동적 역량 ↗</a> · <a href="https://www.outsourcing.co.kr/news/articleView.html?idxno=201524" target="_blank" rel="noopener">공유가치의 개념 ↗</a> · <a href="https://www.outsourcing.co.kr/news/articleView.html?idxno=201645" target="_blank" rel="noopener">Triple Bottom Line의 개념과 사례 ↗</a> · <a href="https://www.outsourcing.co.kr/news/articleView.html?idxno=201762" target="_blank" rel="noopener">시스템 사고와 지속가능성 전환 ↗</a></p>
       <p class="mini-note"><b>전략적 통합과 측정</b> — <a href="https://www.outsourcing.co.kr/news/articleView.html?idxno=201876" target="_blank" rel="noopener">ESG를 통한 경쟁우위 확보 ↗</a> · <a href="https://www.outsourcing.co.kr/news/articleView.html?idxno=202028" target="_blank" rel="noopener">ESG가 경쟁 우위를 창출하는 메커니즘 ↗</a> · <a href="https://www.outsourcing.co.kr/news/articleView.html?idxno=202149" target="_blank" rel="noopener">ESG-경영전략의 일치 메커니즘 ↗</a> · <a href="https://www.outsourcing.co.kr/news/articleView.html?idxno=202259" target="_blank" rel="noopener">리더십·조직문화·변화관리 ↗</a> · <a href="https://www.outsourcing.co.kr/news/articleView.html?idxno=202402" target="_blank" rel="noopener">ESG 측정과 가치 창출(균형성과표 통합) ↗</a></p>
       <p class="mini-note"><b>효과적 ESG 프레임워크 구축</b> — <a href="https://www.outsourcing.co.kr/news/articleView.html?idxno=200116" target="_blank" rel="noopener">중대성 평가 ↗</a> · <a href="https://www.outsourcing.co.kr/news/articleView.html?idxno=102162" target="_blank" rel="noopener">이해관계자 참여 ↗</a> · <a href="https://www.outsourcing.co.kr/news/articleView.html?idxno=101991" target="_blank" rel="noopener">화이부실의 방지 ↗</a> · <a href="https://www.outsourcing.co.kr/news/articleView.html?idxno=200279" target="_blank" rel="noopener">SMART ESG 전략의 목표와 정의 ↗</a> · <a href="https://www.outsourcing.co.kr/news/articleView.html?idxno=200390" target="_blank" rel="noopener">ESG 이사회 ↗</a> · <a href="https://www.outsourcing.co.kr/news/articleView.html?idxno=200511" target="_blank" rel="noopener">올바른 ESG 데이터 수집과 관리 ↗</a> · <a href="https://www.outsourcing.co.kr/news/articleView.html?idxno=200609" target="_blank" rel="noopener">ESG 경영을 위한 안전문화 시스템 구축 ↗</a></p>
 
-      <p class="learn-part">05 · 관광산업의 탄소중립과 기후변화 대응</p>
+      <p class="learn-part" id="p05">05 · 관광산업의 탄소중립과 기후변화 대응</p>
       <p>항공·호텔·크루즈는 탄소배출이 큰 업종입니다. 기후변화는 더 이상 환경 담당 부서만의 일이 아니라, 관광기업의 리스크 관리와 신사업 기회(저탄소 상품, 탄소중립 숙박 등)로 직결됩니다.</p>
       <p class="mini-note"><a href="https://www.outsourcing.co.kr/news/articleView.html?idxno=204421" target="_blank" rel="noopener">탄소중립(Net-Zero)의 7가지 속성과 3가지 원칙 ↗</a> · <a href="https://www.outsourcing.co.kr/news/articleView.html?idxno=204038" target="_blank" rel="noopener">저탄소 비즈니스 모델, 사례, 그 효과 ↗</a> · <a href="https://www.outsourcing.co.kr/news/articleView.html?idxno=203792" target="_blank" rel="noopener">기후변화 완화와 적응 전략 ↗</a> · <a href="https://www.outsourcing.co.kr/news/articleView.html?idxno=203575" target="_blank" rel="noopener">기후변화 리스크의 유형과 기업의 대응 ↗</a> · <a href="https://www.outsourcing.co.kr/news/articleView.html?idxno=97072" target="_blank" rel="noopener">기후변화 대비를 위한 환경 지식 ↗</a> · <a href="https://www.outsourcing.co.kr/news/articleView.html?idxno=96972" target="_blank" rel="noopener">기후변화 대비를 위한 가치지향성 교육 ↗</a> · <a href="https://www.outsourcing.co.kr/news/articleView.html?idxno=96860" target="_blank" rel="noopener">전쟁이 기후변화에 미치는 영향 ↗</a> · <a href="https://www.outsourcing.co.kr/news/articleView.html?idxno=96760" target="_blank" rel="noopener">기후변화가 건강에 미치는 영향 ↗</a> · <a href="https://www.outsourcing.co.kr/news/articleView.html?idxno=96668" target="_blank" rel="noopener">지속가능한 기후변화 리더십 ↗</a></p>
 
-      <p class="learn-part">06 · 디지털전환·AI와 관광 ESG</p>
+      <p class="learn-part" id="p06">06 · 디지털전환·AI와 관광 ESG</p>
       <p>예약·운영·마케팅 전 과정이 디지털화되면서, AI와 자동화가 관광기업의 ESG 성과를 추적·관리하는 도구로도 쓰입니다.</p>
       <p class="mini-note"><a href="https://www.outsourcing.co.kr/news/articleView.html?idxno=203335" target="_blank" rel="noopener">자동화·로봇공학·5.0 산업의 ESG 과제(고용) ↗</a> · <a href="https://www.outsourcing.co.kr/news/articleView.html?idxno=203051" target="_blank" rel="noopener">디지털 전환과 ESG 혁신: 자동화 ↗</a> · <a href="https://www.outsourcing.co.kr/news/articleView.html?idxno=202628" target="_blank" rel="noopener">공급사슬의 디지털라이제이션 ↗</a> · <a href="https://www.outsourcing.co.kr/news/articleView.html?idxno=202513" target="_blank" rel="noopener">ESG 추적 및 모니터링에 있어 AI의 활용 ↗</a> · <a href="https://www.outsourcing.co.kr/news/articleView.html?idxno=200989" target="_blank" rel="noopener">디지털 혁신이 ESG 경영에 주는 통찰 ↗</a> · <a href="https://www.outsourcing.co.kr/news/articleView.html?idxno=99084" target="_blank" rel="noopener">AI를 통한 지속가능성과 ESG 목표 달성 ↗</a> · <a href="https://www.outsourcing.co.kr/news/articleView.html?idxno=98943" target="_blank" rel="noopener">디지털 전환(DX)을 통한 ESG 목표 달성 ↗</a> · <a href="https://www.outsourcing.co.kr/news/articleView.html?idxno=202844" target="_blank" rel="noopener">지갑 속의 투표용지 — '태도'를 구매하는 시대 ↗</a></p>
 
-      <p class="learn-part">07 · 관광과 UN SDGs</p>
+      <p class="learn-part" id="p07">07 · 관광과 UN SDGs</p>
       <p>관광은 UN 지속가능발전목표(SDGs) 17개 중 특히 일자리(8)·지속가능한 도시(11)·책임있는 소비(12)와 직결됩니다. 아래는 AI가 SDGs 17개 각각의 달성에 어떻게 기여할 수 있는지를 목표별로 다룬 연재입니다 — 자신의 관심 목표부터 골라 읽어보십시오.</p>
       <p class="mini-note"><a href="https://www.outsourcing.co.kr/news/articleView.html?idxno=200903" target="_blank" rel="noopener">SDGs 달성을 위한 책임 있는 AI 프레임워크(총론) ↗</a> · <a href="https://www.outsourcing.co.kr/news/articleView.html?idxno=200795" target="_blank" rel="noopener">AI와 지속가능개발의 연계(총론) ↗</a> · <a href="https://www.outsourcing.co.kr/news/articleView.html?idxno=99214" target="_blank" rel="noopener">SDG 2·3 기아 퇴치와 건강 ↗</a> · <a href="https://www.outsourcing.co.kr/news/articleView.html?idxno=99344" target="_blank" rel="noopener">SDG 4 교육 ↗</a> · <a href="https://www.outsourcing.co.kr/news/articleView.html?idxno=99451" target="_blank" rel="noopener">SDG 5 성평등 ↗</a> · <a href="https://www.outsourcing.co.kr/news/articleView.html?idxno=99588" target="_blank" rel="noopener">SDG 6 물과 위생 ↗</a> · <a href="https://www.outsourcing.co.kr/news/articleView.html?idxno=99685" target="_blank" rel="noopener">SDG 7 청정에너지 ↗</a> · <a href="https://www.outsourcing.co.kr/news/articleView.html?idxno=99793" target="_blank" rel="noopener">SDG 8 괜찮은 일자리 ↗</a> · <a href="https://www.outsourcing.co.kr/news/articleView.html?idxno=99875" target="_blank" rel="noopener">SDG 9 산업·혁신·인프라 ↗</a> · <a href="https://www.outsourcing.co.kr/news/articleView.html?idxno=99997" target="_blank" rel="noopener">SDG 10 불평등 해소 ↗</a> · <a href="https://www.outsourcing.co.kr/news/articleView.html?idxno=100109" target="_blank" rel="noopener">SDG 11 지속가능한 도시 ↗</a> · <a href="https://www.outsourcing.co.kr/news/articleView.html?idxno=100192" target="_blank" rel="noopener">SDG 12 지속가능한 소비·생산 ↗</a> · <a href="https://www.outsourcing.co.kr/news/articleView.html?idxno=100303" target="_blank" rel="noopener">SDG 13 기후변화 대처 ↗</a> · <a href="https://www.outsourcing.co.kr/news/articleView.html?idxno=100454" target="_blank" rel="noopener">SDG 14 해양자원 보존 ↗</a> · <a href="https://www.outsourcing.co.kr/news/articleView.html?idxno=100527" target="_blank" rel="noopener">SDG 15 육상생태계 보호 ↗</a> · <a href="https://www.outsourcing.co.kr/news/articleView.html?idxno=100632" target="_blank" rel="noopener">SDG 15 산림 황폐화 손실 감소 ↗</a> · <a href="https://www.outsourcing.co.kr/news/articleView.html?idxno=100759" target="_blank" rel="noopener">SDG 15 사막화·토지황폐화·가뭄 감소 ↗</a> · <a href="https://www.outsourcing.co.kr/news/articleView.html?idxno=100941" target="_blank" rel="noopener">SDG 16 사이버 폭력 감소 ↗</a> · <a href="https://www.outsourcing.co.kr/news/articleView.html?idxno=101082" target="_blank" rel="noopener">SDG 16 정부의 투명성 ↗</a> · <a href="https://www.outsourcing.co.kr/news/articleView.html?idxno=101157" target="_blank" rel="noopener">SDG 16 사회적 정의 ↗</a> · <a href="https://www.outsourcing.co.kr/news/articleView.html?idxno=101277" target="_blank" rel="noopener">SDG 17 글로벌 파트너십 ↗</a></p>
 
-      <p class="learn-part">08 · ESG 리더십과 조직문화</p>
+      <p class="learn-part" id="p08">08 · ESG 리더십과 조직문화</p>
       <p>아무리 좋은 ESG 전략도 조직 문화와 리더십이 뒷받침하지 않으면 구호에 그칩니다. 관광업은 특히 현장 접점 직원의 태도가 서비스 품질과 직결되는 업종이라, 조직 문화 쪽 논의가 더 중요합니다.</p>
       <p class="mini-note"><a href="https://www.outsourcing.co.kr/news/articleView.html?idxno=96348" target="_blank" rel="noopener">ESG 경영 혁신에 대한 저항 ↗</a> · <a href="https://www.outsourcing.co.kr/news/articleView.html?idxno=96235" target="_blank" rel="noopener">내부브랜딩 전략 ↗</a> · <a href="https://www.outsourcing.co.kr/news/articleView.html?idxno=96134" target="_blank" rel="noopener">개인-환경의 적합 환경 구축 ↗</a> · <a href="https://www.outsourcing.co.kr/news/articleView.html?idxno=96035" target="_blank" rel="noopener">지속가능한 기업문화의 구축 ↗</a> · <a href="https://www.outsourcing.co.kr/news/articleView.html?idxno=95942" target="_blank" rel="noopener">진정성 리더십 ↗</a> · <a href="https://www.outsourcing.co.kr/news/articleView.html?idxno=96562" target="_blank" rel="noopener">지속가능한 윤리적 리더십 ↗</a> · <a href="https://www.outsourcing.co.kr/news/articleView.html?idxno=96470" target="_blank" rel="noopener">지속가능한 리더십 통찰력 ↗</a> · <a href="https://www.outsourcing.co.kr/news/articleView.html?idxno=95853" target="_blank" rel="noopener">혁신적 리더십의 성과 평가 ↗</a> · <a href="https://www.outsourcing.co.kr/news/articleView.html?idxno=95757" target="_blank" rel="noopener">혁신적 리더십의 유형과 속성 ↗</a> · <a href="https://www.outsourcing.co.kr/news/articleView.html?idxno=95667" target="_blank" rel="noopener">혁신적 리더십의 역량 ↗</a></p>
 
-      <p class="learn-part">09 · ESG 혁신 프로젝트 실행 방법론</p>
+      <p class="learn-part" id="p09">09 · ESG 혁신 프로젝트 실행 방법론</p>
       <p>ESG를 실제 프로젝트로 추진하는 단계별 방법론입니다. 신규 관광 상품이나 친환경 숙박 전환 프로젝트를 기획할 때, 아이디어 → 전략 수립 → 경영층 설득 → 실행까지의 흐름을 참고할 수 있습니다.</p>
       <p class="mini-note"><b>동기와 역량</b> — <a href="https://www.outsourcing.co.kr/news/articleView.html?idxno=95012" target="_blank" rel="noopener">에코혁신을 위한 요건 ↗</a> · <a href="https://www.outsourcing.co.kr/news/articleView.html?idxno=94942" target="_blank" rel="noopener">기업가 열정 ↗</a> · <a href="https://www.outsourcing.co.kr/news/articleView.html?idxno=94840" target="_blank" rel="noopener">창업역량 교육 ↗</a> · <a href="https://www.outsourcing.co.kr/news/articleView.html?idxno=94470" target="_blank" rel="noopener">액티브시니어의 증가 ↗</a></p>
       <p class="mini-note"><b>전략 수립 — SWOT·비전·사례</b> — <a href="https://www.outsourcing.co.kr/news/articleView.html?idxno=94714" target="_blank" rel="noopener">혁신성과 ↗</a> · <a href="https://www.outsourcing.co.kr/news/articleView.html?idxno=94598" target="_blank" rel="noopener">신상품·시장·판매 소구점 아이디어 창출 ↗</a> · <a href="https://www.outsourcing.co.kr/news/articleView.html?idxno=94373" target="_blank" rel="noopener">전략적 목표의 정의 ↗</a> · <a href="https://www.outsourcing.co.kr/news/articleView.html?idxno=94288" target="_blank" rel="noopener">기업 비전 ↗</a> · <a href="https://www.outsourcing.co.kr/news/articleView.html?idxno=94179" target="_blank" rel="noopener">SWOT 분석 ↗</a> · <a href="https://www.outsourcing.co.kr/news/articleView.html?idxno=94100" target="_blank" rel="noopener">지속가능 핫스폿 업데이트 ↗</a> · <a href="https://www.outsourcing.co.kr/news/articleView.html?idxno=94012" target="_blank" rel="noopener">스탭들과의 워크샵·인터뷰 ↗</a> · <a href="https://www.outsourcing.co.kr/news/articleView.html?idxno=93927" target="_blank" rel="noopener">실사 감사 실행과 자원확보전략 ↗</a> · <a href="https://www.outsourcing.co.kr/news/articleView.html?idxno=93833" target="_blank" rel="noopener">BikeBizz Co. 비즈니스모델 사례 ↗</a> · <a href="https://www.outsourcing.co.kr/news/articleView.html?idxno=93747" target="_blank" rel="noopener">현재의 비즈니스 모델 이해 ↗</a> · <a href="https://www.outsourcing.co.kr/news/articleView.html?idxno=93660" target="_blank" rel="noopener">현재의 비즈니스 전략 이해 ↗</a></p>
       <p class="mini-note"><b>실행 — 경영층 설득과 워크샵</b> — <a href="https://www.outsourcing.co.kr/news/articleView.html?idxno=95564" target="_blank" rel="noopener">최고경영층 설득 ↗</a> · <a href="https://www.outsourcing.co.kr/news/articleView.html?idxno=95469" target="_blank" rel="noopener">프로젝트 계획 구축 ↗</a> · <a href="https://www.outsourcing.co.kr/news/articleView.html?idxno=95385" target="_blank" rel="noopener">CEO에게 구현 로드맵 제시 ↗</a> · <a href="https://www.outsourcing.co.kr/news/articleView.html?idxno=95286" target="_blank" rel="noopener">프로젝트 요구사항 정의 ↗</a> · <a href="https://www.outsourcing.co.kr/news/articleView.html?idxno=95189" target="_blank" rel="noopener">에코혁신 워크샵 수행 ↗</a> · <a href="https://www.outsourcing.co.kr/news/articleView.html?idxno=95088" target="_blank" rel="noopener">에코혁신 워크샵 로드맵 준비 ↗</a></p>
 
-      <p class="learn-part">10 · 거버넌스·컴플라이언스와 관광안전</p>
+      <p class="learn-part" id="p10">10 · 거버넌스·컴플라이언스와 관광안전</p>
       <p>ESG의 G(거버넌스)는 준법·안전·리스크관리입니다. 관광업은 현장 안전사고(시설·교통·식음료)가 바로 평판 리스크로 이어지므로, 컴플라이언스 체계가 특히 중요합니다.</p>
       <p class="mini-note"><a href="https://www.outsourcing.co.kr/news/articleView.html?idxno=101876" target="_blank" rel="noopener">거버넌스 트라이앵글 ↗</a> · <a href="https://www.outsourcing.co.kr/news/articleView.html?idxno=101792" target="_blank" rel="noopener">AI기반 컴플라이언스 프레임워크 ↗</a> · <a href="https://www.outsourcing.co.kr/news/articleView.html?idxno=101661" target="_blank" rel="noopener">그린인적자원관리 ↗</a> · <a href="https://www.outsourcing.co.kr/news/articleView.html?idxno=101544" target="_blank" rel="noopener">컴플라이언스 준수의 실천 ↗</a> · <a href="https://www.outsourcing.co.kr/news/articleView.html?idxno=101382" target="_blank" rel="noopener">ESG 규제와 준수 방안 ↗</a> · <a href="https://www.outsourcing.co.kr/news/articleView.html?idxno=98788" target="_blank" rel="noopener">AI 시대의 컴플라이언스 전략: CCO의 역할 ↗</a> · <a href="https://www.outsourcing.co.kr/news/articleView.html?idxno=98694" target="_blank" rel="noopener">컴플라이언스 최고경영자의 역할 ↗</a> · <a href="https://www.outsourcing.co.kr/news/articleView.html?idxno=98597" target="_blank" rel="noopener">컴플라이언스 리스크관리로 비용 최소화 ↗</a> · <a href="https://www.outsourcing.co.kr/news/articleView.html?idxno=98514" target="_blank" rel="noopener">컴플라이언스 리스크 유형 ↗</a> · <a href="https://www.outsourcing.co.kr/news/articleView.html?idxno=98393" target="_blank" rel="noopener">컴플라이언스 프로그램의 7가지 핵심요소 ↗</a> · <a href="https://www.outsourcing.co.kr/news/articleView.html?idxno=98246" target="_blank" rel="noopener">컴플라이언스 관리의 중요성 ↗</a> · <a href="https://www.outsourcing.co.kr/news/articleView.html?idxno=98114" target="_blank" rel="noopener">EU 공급망 실사지침과 중소·중견기업 ↗</a></p>
 
-      <p class="learn-part">11 · 그린워싱과 ESG 커뮤니케이션</p>
+      <p class="learn-part" id="p11">11 · 그린워싱과 ESG 커뮤니케이션</p>
       <p>"친환경"을 표방하면서 실제로는 기준을 지키지 않는 그린워싱은 위 03파트(인증·에코라벨)와 직결됩니다. 소비자에게 ESG 성과를 어떻게 정직하게 전달할 것인가의 문제이기도 합니다.</p>
       <p class="mini-note"><a href="https://www.outsourcing.co.kr/news/articleView.html?idxno=97185" target="_blank" rel="noopener">ESG 경영 — 그린워싱(greenwashing) ↗</a> · <a href="https://www.outsourcing.co.kr/news/articleView.html?idxno=97967" target="_blank" rel="noopener">환경지향성을 통한 신기업철학의 실천 ↗</a> · <a href="https://www.outsourcing.co.kr/news/articleView.html?idxno=97407" target="_blank" rel="noopener">ESG경영/마케팅을 위한 교환에 대한 이해 ↗</a> · <a href="https://www.outsourcing.co.kr/news/articleView.html?idxno=97284" target="_blank" rel="noopener">ESG 정보 메시지의 구성요소 ↗</a></p>
 
-      <p class="learn-part">12 · 디지털시민성과 사회적 책임</p>
+      <p class="learn-part" id="p12">12 · 디지털시민성과 사회적 책임</p>
       <p>관광객이자 시민으로서의 디지털 책임(가짜 리뷰, 악성 댓글, 과도한 SNS 노출 등)도 지속가능한 관광의 한 축입니다. 기업의 사회공헌과 고객의 자발적 행동도 같은 맥락에서 다룹니다.</p>
       <p class="mini-note"><a href="https://www.outsourcing.co.kr/news/articleView.html?idxno=97875" target="_blank" rel="noopener">디지털시민성과 민주문화 역량 ↗</a> · <a href="https://www.outsourcing.co.kr/news/articleView.html?idxno=97778" target="_blank" rel="noopener">디지털시민성과 지속가능성의 실현 ↗</a> · <a href="https://www.outsourcing.co.kr/news/articleView.html?idxno=97605" target="_blank" rel="noopener">고객의 자발적 행위의 창출 ↗</a> · <a href="https://www.outsourcing.co.kr/news/articleView.html?idxno=97508" target="_blank" rel="noopener">기업의 사회공헌활동 ↗</a></p>
 
-      <p class="learn-part">13 · 부산 사례로</p>
+      <p class="learn-part" id="p13">13 · 부산 사례로</p>
       <p>감천문화마을은 좁은 골목에 주거지와 관광지가 겹쳐 있어, 방문객 증가가 곧바로 주민 불편(사생활 침해, 소음, 쓰레기)으로 이어지는 대표적인 사례입니다. 방문 시간대 안내, 주민 생활 공간 표시, 해설 투어를 통한 질서 있는 동선 유도 같은 장치는 모두 "지역을 소진시키지 않는 관광"을 위한 실천입니다. 해동용궁사의 새벽 예불 프로그램처럼 방문 시간 자체를 분산시키는 기획도 오버투어리즘을 완화하는 방법입니다.</p>
 
-      <p class="learn-part">14 · 왜 이 모듈이 중요한가</p>
+      <p class="learn-part" id="p14">14 · 왜 이 모듈이 중요한가</p>
       <p>지속가능한 관광은 환경 보호 캠페인이 아니라 <strong>관광 사업의 생존 전략</strong>입니다. 자원을 소진한 여행지는 몇 년 안에 매력을 잃고, 반대로 수용력 안에서 관리된 곳은 재방문과 평판으로 더 오래 수익을 냅니다. 창업·마케팅·HRM 등 다른 모듈에서 배운 전략도, 이 지속가능성 전제 위에서 세워야 오래갑니다.</p>
       <p class="mini-note">위 04~12파트의 칼럼은 모두 <a href="https://www.outsourcing.co.kr/news/articleList.html?sc_area=A&view_type=sm&sc_word=%EC%9D%B4%EC%9A%A9%EA%B8%B0+%EA%B5%90%EC%88%98%EC%9D%98+ESG+%EA%B2%BD%EC%98%81+%EC%9D%B4%EC%95%BC%EA%B8%B0" target="_blank" rel="noopener">이용기 교수의 「ESG 경영 이야기」 칼럼 시리즈(전체 110편) ↗</a>에서 가져왔습니다. 시사성이 강한 <a href="https://www.outsourcing.co.kr/news/articleView.html?idxno=93563" target="_blank" rel="noopener">「전쟁과 미친 지도자의 영향」 ↗</a> 편처럼 관광과 직접 연결되지 않는 글도 있지만, ESG 경영이 등장한 배경을 이해하는 데 참고할 수 있습니다.</p>
 
-      <p class="learn-part">15 · 성적평가 기준(제3차 지속가능관광·ESG)</p>
+      <p class="learn-part" id="p15">15 · 성적평가 기준(제3차 지속가능관광·ESG)</p>
       <p class="lead" style="background:#eef6ff;border-left:4px solid #2459b5;padding:12px 16px;border-radius:8px;font-size:15px;">📋 <a href="esg-exam-grading-manual.html" target="_blank" rel="noopener"><strong>교수자용 — 지속가능관광·ESG 시험 출제 및 채점 매뉴얼</strong> ↗</a> — 중간·기말 20문항씩 문제은행에서 5문항 랜덤 출제, 시험지 생성, 학생별 채점까지 지원</p>
       <p class="lead" style="background:#fff7e6;border-left:4px solid #e0a106;padding:12px 16px;border-radius:8px;font-size:15px;">✍️ <strong>검수 요청</strong> — 이 평가체계는 인적자원관리 · MICE 산업론과 동일한 틀(출석24 · 수업태도16 · 평가항목 6개×10점)로 설계한 제안이며, 아직 실제 강의계획서에 확정된 내용이 아닙니다. 시험 문항 수, 퀴즈 횟수, 과제 분량, 세부 채점기준은 담당 교수님 확인 후 조정해 주세요.</p>
       <div class="tbl-wrap">
