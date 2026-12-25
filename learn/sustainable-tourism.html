@@ -24,7 +24,7 @@
        다른 파트 사이 간격(52px)보다 훨씬 좁아 보였음 — 이 페이지에서만 보정 */
     .learn-article .lead + .learn-part:first-of-type { margin-top: 44px; }
     /* ===== 참고교재 책 형태 그리드 — hotel-tourism-hrm.html의 책장형 카드와 같은 양식 ===== */
-    .hrm-bk-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(128px, 1fr)); gap: 20px 16px; margin: 14px 0 22px; }
+    .hrm-bk-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(128px, 1fr)); gap: 22px; margin: 14px 0 22px; }
     .hrm-bk-card { display: flex; flex-direction: column; }
     .hrm-bk-cover { position: relative; display: block; width: 100%; aspect-ratio: 3/4.2; border-radius: 6px; overflow: hidden; background: #e3e9f0; box-shadow: 0 5px 14px rgba(20,35,60,.18); transition: transform .15s, box-shadow .15s; }
     .hrm-bk-cover img { width: 100%; height: 100%; object-fit: cover; display: block; }
@@ -63,12 +63,12 @@
       .learn-article .learn-part.pt-part .pt-sub { grid-column: 1; grid-row: 3; }
     }
     /* 파트 지도 — 상단 목차 네비게이션 */
-    .part-nav { display: flex; flex-wrap: wrap; gap: 6px; margin: 14px 0 28px; }
+    .part-nav { display: flex; flex-wrap: wrap; gap: 10px 8px; margin: 14px 0 28px; }
     .part-nav a { font-size: 12px; font-weight: 700; color: #2f5148; background: #eef4f1; border: 1px solid #d8e5df; border-radius: 999px; padding: 5px 11px; text-decoration: none; white-space: nowrap; }
     .part-nav a:hover { background: #2f5148; color: #fff; border-color: #2f5148; }
   </style>
 </head>
-<body>
+<body class="mod-tourism">
 
   <header class="learn-header">
     <div class="lw">

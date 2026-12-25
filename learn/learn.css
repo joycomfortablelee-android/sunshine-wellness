@@ -39,7 +39,8 @@ body.mod-career .lw,
 body.mod-hotel .lw,
 body.mod-self-dev .lw,
 body.mod-trade .lw,
-body.mod-smart .lw { max-width: 1160px; }
+body.mod-smart .lw,
+body.mod-tourism .lw { max-width: 1160px; }
 
 /* ===== 상담 일지 — 접고 펴기 =====
    매번 여는 자리가 아니라 상담이 있을 때만 여는 자리라, 닫아 두고 제목 줄만 남긴다.
@@ -733,7 +734,7 @@ body.mod-smart .learn-article .lw > p.mini-note { max-width: 820px; }
 
 /* 번호 선택지 목록을 카드형 그리드로 — 과제·PT·서면발표 선택 주제 등 */
 .learn-article ul.topic-grid {
-  display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 8px;
+  display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 22px;
   margin: 10px 0 16px; padding: 0; list-style: none;
 }
 .learn-article ul.topic-grid li {
