@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow, noarchive, nosnippet">
+<title>MICE 경영 | 컨벤션 기획 실무</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f1f5f6;color:#203344;font:16px/1.65 'Nanum Gothic','나눔고딕',Arial,sans-serif}h1,h2,h3,b,button{font-family:'NanumSquare','나눔스퀘어','Nanum Gothic',Arial,sans-serif}button{cursor:pointer;font-size:14px;color:inherit}header{position:sticky;top:0;z-index:2;background:#fff;border-bottom:1px solid #cad8dd;box-shadow:0 2px 8px #1937480c}.lw{max-width:1160px;margin:auto;padding:0 14px}.bar,.nav,.controls{display:flex;align-items:center;gap:6px}.bar{justify-content:space-between;min-height:42px}.brand{font-weight:bold;color:#125b62;white-space:nowrap}.nav{overflow:auto;padding:3px 0 7px;scrollbar-width:thin}button{border:1px solid #cad8dd;background:white;border-radius:7px;padding:5px 10px;white-space:nowrap}button:hover,button:focus-visible{border-color:#16878a;background:#e8f7f4}button.active{background:#125b62;color:white;border-color:#125b62}.track{height:3px;background:#e2ebee}.track i{display:block;height:100%;background:#16878a;transition:width .2s}.slide{background:white;border:1px solid #d4dfe3;border-radius:15px;margin:14px 0;padding:20px 24px;min-height:55vh}.eyebrow{font-size:12px;letter-spacing:.09em;color:#127277;font-weight:bold}h1{font-size:clamp(23px,3.4vw,36px);line-height:1.25;margin:4px 0 8px}h2{font-size:21px;margin:18px 0 7px}h3{font-size:17px;margin:0 0 5px}p{margin:5px 0 10px}.lead{color:#475e6a}.flow{display:flex;align-items:stretch;gap:7px;flex-wrap:wrap;margin:12px 0}.node{flex:1;min-width:120px;padding:10px;background:#eaf5f3;border:1px solid #c7e0dc;border-radius:9px}.arrow{align-self:center;color:#167476;font-weight:bold}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.card{border:1px solid #d5e0e4;border-radius:9px;padding:12px}.tag{font-size:12px;background:#dcefeb;color:#135e61;border-radius:5px;padding:2px 6px}.note{background:#fff7df;border-left:4px solid #d8a338;padding:9px 12px;margin:12px 0}.tablewrap{overflow:auto}table{width:100%;border-collapse:collapse;font-size:14px}th,td{padding:8px 10px;border:1px solid #d4dfe3;text-align:left;vertical-align:top}th{background:#e8f0f2}label.check{display:block;padding:4px 0}input[type=checkbox]{accent-color:#126d70}textarea{width:100%;min-height:110px;border:1px solid #bdcfd5;border-radius:8px;padding:10px;font:inherit;resize:vertical}pre{white-space:pre-wrap;background:#f0f5f6;padding:12px;border-radius:8px;font:14px/1.65 'Nanum Gothic',Arial,sans-serif}details{border:1px solid #d5e0e4;border-radius:8px;padding:8px 12px;margin:8px 0}summary{cursor:pointer;font-weight:bold}.controls{justify-content:space-between;margin:10px 0 18px}.muted,small{font-size:13px;color:#526976}.right{margin-left:auto}[hidden]{display:none!important}footer{padding:6px 0 18px}a{color:#125f69}
+@media(max-width:640px){.lw{padding:0 8px}.slide{padding:13px}.grid{grid-template-columns:1fr}.brand{font-size:14px}.bar button{padding:4px 6px}.arrow{display:none}}
+@media print{header,.controls,.noprint{display:none!important}body{background:white}.slide[hidden]{display:block!important}.slide{border:0;margin:0;padding:0;min-height:0;break-before:page}.slide:first-child{break-before:auto}details{display:block}textarea{border:1px solid #bbb}.card,tr{break-inside:avoid}}
+
+.workspace{display:grid;grid-template-columns:252px minmax(0,1fr);gap:16px;align-items:start}
+#tocPanel{position:sticky;top:105px;margin-top:14px;max-height:calc(100vh - 120px);overflow:auto;background:#fff;border:1px solid #c7d7dc;border-radius:12px;padding:10px;scrollbar-width:thin}
+.tochead{display:flex;align-items:center;justify-content:space-between;padding:2px 3px 7px;border-bottom:1px solid #d3dfe3}.tochead b{font-size:18px;color:#125b62}.tochead button{font-size:12px;padding:3px 6px}
+#tocList details{margin:5px 0;padding:0;border:0;border-bottom:1px solid #e0e8eb;border-radius:0}
+#tocList summary{padding:6px 3px;cursor:pointer;font-size:15px;line-height:1.45;color:#223d4c}
+#tocList a{display:block;text-decoration:none;font-size:14px;line-height:1.45;padding:5px 6px 5px 16px;border-radius:5px;color:#334d5b;white-space:normal}
+#tocList a:hover,#tocList a:focus-visible{background:#e5f3f0}
+#tocList a.current,#tocList summary.current{background:#dcefeb;color:#10565a;font-weight:bold}
+#tocList a.sub{padding-left:27px;font-size:13px;color:#496473}.slide h3{scroll-margin-top:110px}#main{min-width:0}.slide h2,.slide h1{scroll-margin-top:110px}
+body.toc-closed .workspace{grid-template-columns:minmax(0,1fr)}body.toc-closed #tocPanel{display:none}
+#tocToggle{font-weight:bold;color:#125b62}
+@media(max-width:850px){.workspace{display:block}#tocPanel{position:relative;top:auto;max-height:48vh;margin:8px 0 0}#tocList{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 8px}}
+@media(max-width:480px){#tocList{display:block}.bar{flex-wrap:wrap}}
+@media print{.workspace{display:block}#tocPanel{display:none!important}}
+
+/* Part colors */
+[data-part="1"]{--ink:#2454a1;--tint:#edf3ff;--edge:#b8cef2}
+[data-part="2"]{--ink:#7542a0;--tint:#f4edfc;--edge:#d5bdee}
+[data-part="3"]{--ink:#00727c;--tint:#e5f5f6;--edge:#a5d8dc}
+[data-part="4"]{--ink:#a25313;--tint:#fff1df;--edge:#edc493}
+[data-part="5"]{--ink:#a33161;--tint:#fcebf2;--edge:#e9b5cb}
+[data-part="6"]{--ink:#414a86;--tint:#edf0fc;--edge:#c3cbea}
+
+:root{--ink:#125b62;--tint:#e8f4f2;--edge:#b5dcd5}
+header{background:#fcfefe;border-bottom:1px solid #bdd3d5}
+.brand{color:#124f55}
+.slide{border-top:5px solid var(--ink)}
+.slide h1,.slide h2{color:var(--ink)}
+.slide .eyebrow{color:var(--ink)}
+.slide .node{background:var(--tint);border-color:var(--edge)}
+.slide .arrow{color:var(--ink)}
+.slide .card{background:var(--tint);border-color:var(--edge)}
+.slide .card h3{color:var(--ink)}
+.slide th{background:var(--tint);color:var(--ink);border-color:var(--edge)}
+.slide .tag{background:var(--tint);color:var(--ink);border:1px solid var(--edge)}
+#tocList details{border-left:3px solid var(--edge);padding-left:5px}
+#tocList summary{color:var(--ink)}
+#tocList a.current,#tocList summary.current{background:var(--tint);color:var(--ink)}
+#tocList a:hover{background:var(--tint)}
+.nav button{border-bottom:3px solid var(--edge)}
+.nav button.active{background:var(--ink);border-color:var(--ink);color:#fff}
+.track i{background:#167a7b}
+.slide .note{background:#fff7e2;border-left-color:#b98123;color:#573e17}
+@media print{.slide{border-top:3px solid var(--ink)}}
+
+body{font-weight:500;color:#20303b;-webkit-text-stroke:0}
+h1,h2,h3,.brand,.tochead b,#tocList summary,th,b,strong,button{font-weight:700}
+p,td,.card,.node,.check{font-weight:500}
+strong.key{font-weight:700;color:#21313b}
+mark{background:#ffeb82;color:#292411;font-weight:700;padding:1px 3px;border-radius:3px;box-decoration-break:clone;-webkit-box-decoration-break:clone}
+.slide .note{border-left:4px solid #b08020}
+#tocList a{font-weight:600}
+#tocList a.sub{font-weight:500}
+#tocList a.current,#tocList summary.current{font-weight:700}
+.slide th{font-weight:700}
+.slide td:first-child{font-weight:700;color:var(--ink)}
+@media print{mark{background:#ffeb82;print-color-adjust:exact;-webkit-print-color-adjust:exact}}
+
+/* Neutral surfaces and distinct section colors */
+:root{--ink:#293858;--tint:#edf0f6;--edge:#c6cfdf}
+body{background:#f4f5f8;color:#222c3b}
+header{background:#fff;border-bottom:1px solid #cbd1df}
+.brand,#tocToggle,.tochead b{color:#293858}
+button{border-color:#cbd1df}
+.nav button{background:var(--tint);color:var(--ink);border:1px solid var(--edge);border-bottom:3px solid var(--ink);font-weight:700}
+.nav button.active{background:var(--ink);color:white;border-color:var(--ink)}
+#tocList details{border-left:4px solid var(--ink);background:var(--tint);padding:2px 5px 4px 7px}
+#tocList summary{color:var(--ink)}
+#tocList a{color:#283346}
+#tocList a.current,#tocList summary.current{background:var(--ink);color:#fff}
+#tocList a:hover{background:var(--edge);color:#202a3a}
+.slide{border-top:5px solid var(--ink);background:#fff}
+.slide h1,.slide h2,.slide .eyebrow,.slide .card h3,.slide .arrow{color:var(--ink)}
+.slide .node,.slide .card,.slide .tag{background:var(--tint);border-color:var(--edge)}
+.slide th{background:var(--tint);color:var(--ink);border-color:var(--edge)}
+.slide tbody tr:nth-child(even) td{background:#f6f7fa}
+.slide td:first-child{color:var(--ink)}
+.slide pre{background:#eef1f7;color:#273450;border-left:4px solid var(--ink)}
+.slide .note{background:#fff7df;border-left-color:#bc851c;color:#574016}
+mark{background:#ffeb82;color:#30250c}
+input[type=checkbox]{accent-color:var(--ink)}
+.track{background:#e0e4ed}.track i{background:#414a86}
+a{color:#294f9a}
+@media print{#tocList details{background:white}}
+</style></head><body>
+<header><div class="lw"><div class="bar"><span class="brand">MICE 경영 · 컨벤션 기획 실무</span><div><button id="tocToggle" aria-expanded="true" aria-controls="tocPanel">☰ 목차</button> <button id="all">전체 보기</button> <button onclick="window.print()">인쇄</button></div></div><nav class="nav" id="nav" aria-label="파트 이동"></nav></div><div class="track"><i id="progress"></i></div></header>
+<div class="lw workspace">
+<aside id="tocPanel" aria-label="전체 목차"><div class="tochead"><b>목차</b><button id="expand">모두 접기</button></div><div id="tocList"></div></aside>
+<main id="main">
+<section class="slide" data-part="1" data-title="기획의 기본">
+<div class="eyebrow">PART 01 · PROPOSAL</div><h1>행사 기본계획</h1>
+<p class="lead"><strong class="key">의뢰 조건</strong>을 읽고 행사 목적, 대상, 일정, 공간을 하나의 제안으로 연결합니다.</p>
+<div class="flow"><div class="node"><b>의뢰 분석</b><br><small><mark>요구 항목·제약</mark></small></div><span class="arrow">→</span><div class="node"><b>행사 콘셉트</b><br><small>목적·대상·핵심 메시지</small></div><span class="arrow">→</span><div class="node"><b>기본계획</b><br><small>개요·구성·일정</small></div></div>
+<div class="note"><b>공통 실습 사례</b> · 가상 행사 「2027 국제관광콘퍼런스」, 제주 ICC, 3일, 300명. 실제 행사나 확정 견적을 뜻하지 않습니다.</div>
+<h2>기획서의 기본 구성</h2><div class="tablewrap"><table><tr><th>항목</th><th>작성 내용</th><th>실습 예시</th></tr>
+<tr><td>표지·목차</td><td>행사명, 작성 주체, 목차</td><td>국제관광콘퍼런스 운영 제안서</td></tr>
+<tr><td><mark>행사 개요</mark></td><td>일시·장소·주최·주관·대상·규모</td><td>제주 ICC, 300명</td></tr>
+<tr><td>목적·콘셉트</td><td>개최 필요성과 운영 방향</td><td>지역관광 교류와 공동사업 발굴</td></tr>
+<tr><td>행사 구성</td><td>프로그램별 대상·내용</td><td>기조강연·분과회의·현장방문</td></tr>
+<tr><td>일정표</td><td><strong>날짜·시간·장소·진행 내용</strong></td><td>1일차 등록 및 환영행사</td></tr></table></div>
+<h2>학생 실습</h2><p>의뢰 조건을 정리하고 <mark>3일 일정표</mark>를 작성하세요.</p><textarea data-key="p1" placeholder="행사 목적 / 대상 / 일정 / 장소 / 기대효과"></textarea>
+</section>
+<section class="slide" data-part="2" data-title="행사 프로그램" hidden>
+<div class="eyebrow">PART 02 · PROGRAM</div><h1>행사 프로그램과 의전</h1>
+<p class="lead">회의, 개·폐회식, 학술행사와 전시의 운영 순서를 설계합니다.</p>
+<h2>프로그램별 운영 항목</h2><div class="grid"><div class="card"><h3>개회식 Opening Ceremony</h3>영접, 개회 선언, 환영사, 기조강연의 순서를 확인합니다.</div><div class="card"><h3>폐회식 Closing Ceremony</h3>성과 발표, 감사 인사, 차기 개최지 소개를 검토합니다.</div><div class="card"><h3>회의·학술 Sessions</h3>발표자, 좌장, 초록 접수, <strong>발표 시간과 질의응답</strong>을 배정합니다.</div><div class="card"><h3>전시 Exhibition</h3>부스 수, 설치·철거 시간, 관람 동선과 안내 인력을 계획합니다.</div></div>
+<h2>세부 진행표 예시</h2><table><tr><th>시간</th><th>진행</th><th>담당·점검</th></tr><tr><td>09:30–10:00</td><td>등록</td><td>등록데스크 · 명찰 확인</td></tr><tr><td>10:00–10:10</td><td>개회 선언</td><td>사회자 · 음향 확인</td></tr><tr><td>10:10–10:30</td><td>환영사</td><td>의전 담당 · 연단 준비</td></tr><tr><td>10:30–11:20</td><td>기조강연</td><td>학술 담당 · 발표 파일 확인</td></tr></table>
+<h2>공간 배치 점검</h2><div class="flow"><div class="node">입구·안내</div><span class="arrow">→</span><div class="node">등록데스크</div><span class="arrow">→</span><div class="node">회의장</div><span class="arrow">↔</span><div class="node">휴게·전시 공간</div></div>
+<p class="muted">동선 개념도입니다. 실제 배치 시 <mark>출입구·비상구·수용 인원</mark>과 시설 규정을 확인하세요.</p>
+<label class="check"><input type="checkbox"> 진행 시간과 전환 시간을 확인했다</label><label class="check"><input type="checkbox"> 담당자와 장비를 배정했다</label>
+</section>
+<section class="slide" data-part="3" data-title="참가자 운영" hidden>
+<div class="eyebrow">PART 03 · PARTICIPANT</div><h1>참가자 운영</h1>
+<p class="lead">신청부터 귀가까지 참가자에게 필요한 서비스를 연결합니다.</p>
+<div class="flow"><div class="node">온라인 등록</div><span class="arrow">→</span><div class="node">영접·수송</div><span class="arrow">→</span><div class="node">숙박·회의</div><span class="arrow">→</span><div class="node">관광·만찬</div><span class="arrow">→</span><div class="node">영송</div></div>
+<h2>참가자 서비스별 점검</h2><table><tr><th>업무</th><th>필수 검토 사항</th></tr><tr><td>등록</td><td>대상별 등록비, 결제, <mark>취소·환불</mark>, 확인 메일, 개인정보</td></tr><tr><td>숙박</td><td>객실 유형·수량, 체크인·아웃, 예약 기한</td></tr><tr><td>수송</td><td>항공 도착 시간, 차량 수용 인원, 배차·연락망</td></tr><tr><td>관광</td><td>방문지·소요시간·이동·식사·<strong>우천 대안</strong></td></tr><tr><td>사교행사</td><td>환영·환송 만찬, 좌석, 식이 제한, 진행 순서</td></tr></table>
+<h2>학생 실습</h2><p>해외 참가자 <strong>80명</strong>이 서로 다른 시간에 도착합니다. 영접 및 수송안을 작성하세요.</p><textarea data-key="p3" placeholder="도착 시간대 / 인원 / 차량 / 담당자 / 지연 대응"></textarea>
+</section>
+<section class="slide" data-part="4" data-title="운영 관리" hidden>
+<div class="eyebrow">PART 04 · OPERATIONS</div><h1>예산·홍보·인력 관리</h1>
+<p class="lead">프로그램을 실제로 운영할 수 있도록 비용, 담당자, 위험을 점검합니다.</p>
+<h2>운영 관리 항목</h2><div class="grid"><div class="card"><h3>예산 Budget</h3><mark>수량 × 단가</mark>로 비용을 계산하고 <strong>수입, 지출, 예비비</strong>를 구분합니다.</div><div class="card"><h3>홍보 Promotion</h3>대상별 메시지, 채널, 시기, 등록 전환 지표를 정합니다.</div><div class="card"><h3>인력 Staffing</h3>등록·의전·학술·수송 담당자와 교대 시간, 연락망을 지정합니다.</div><div class="card"><h3>위험 Risk</h3>발표자 불참, 기상 악화, 장비 장애별 <strong>대응 책임자</strong>를 지정합니다.</div></div>
+<h2>예산 계산 실습</h2><p class="muted">아래 금액은 교육용 가정입니다. <mark>세금 포함 여부와 계약 조건</mark>은 별도로 확인합니다.</p>
+<table><tr><th>항목</th><th>수량</th><th>단가(원)</th><th>금액(원)</th></tr><tr><td>식음료</td><td><input class="qty" type="number" min="0" value="300" aria-label="식음료 수량"></td><td><input class="price" type="number" min="0" value="35000" aria-label="식음료 단가"></td><td class="amount"></td></tr><tr><td>회의장</td><td><input class="qty" type="number" min="0" value="3" aria-label="회의장 일수"></td><td><input class="price" type="number" min="0" value="2000000" aria-label="회의장 단가"></td><td class="amount"></td></tr><tr><td>셔틀</td><td><input class="qty" type="number" min="0" value="4" aria-label="셔틀 수량"></td><td><input class="price" type="number" min="0" value="500000" aria-label="셔틀 단가"></td><td class="amount"></td></tr><tr><th colspan="3">예시 지출 합계</th><th id="total"></th></tr></table>
+<style>td input[type=number]{width:100%;min-width:60px;max-width:140px;border:1px solid #bdcfd5;border-radius:5px;padding:4px;font:inherit}</style>
+<h2>운영 점검</h2><label class="check"><input type="checkbox"> 예산 단위와 수량을 확인했다</label><label class="check"><input type="checkbox"> 비상 연락망과 대체 계획을 마련했다</label>
+</section>
+<section class="slide" data-part="5" data-title="영문서신" hidden>
+<div class="eyebrow">PART 05 · CORRESPONDENCE</div><h1>영문서신과 등록 양식</h1>
+<p class="lead">국제회의 참가자와 주최기관에 목적이 분명한 서신을 작성합니다.</p>
+<h2>서신 유형별 작성 항목</h2><table><tr><th>유형</th><th>포함할 내용</th></tr><tr><td>초청 Invitation</td><td>행사명·일시·장소·초청 목적·회신 기한</td></tr><tr><td>등록 Registration</td><td>성명·소속·연락처·등록 유형·결제·<mark>취소 및 환불 조건</mark></td></tr><tr><td>확인 Confirmation</td><td>접수 상태·결제 상태·참가 안내</td></tr><tr><td>유치 제안 Bid Proposal</td><td>개최지 장점·시설·지원·제안 조건</td></tr><tr><td>감사 Thank-you Letter</td><td>참여에 대한 감사·성과·후속 안내</td></tr></table>
+<h2>초청서신 작성 틀</h2><pre>Date: [Date]
+Dear [Name / Members],
+
+We are pleased to invite you to [Event Name].
+The conference will take place at [Venue] from [Date] to [Date].
+The event will bring together [Participants] to discuss [Topic].
+Please confirm your attendance by [Deadline].
+
+Sincerely,
+[Name / Position / Organization]
+[Contact Information]</pre>
+<p class="muted">학습용 예문입니다. 실제 수신자와 행사 조건에 맞게 수정하세요.</p>
+<textarea data-key="p5" placeholder="영문 초청서신을 작성하세요."></textarea>
+<label class="check"><input type="checkbox"> <mark>날짜·장소·회신 기한·연락처</mark>를 확인했다</label>
+</section>
+<section class="slide" data-part="6" data-title="통합 실습" hidden>
+<div class="eyebrow">PART 06 · PROJECT</div><h1>통합 기획 프로젝트</h1>
+<p class="lead">하나의 의뢰를 받아 기본계획, 운영계획, 영문서신을 완성합니다.</p>
+<h2>복합 과제 선택</h2><div class="grid"><div class="card"><span class="tag">A</span> <b>회의·관광·폐회식</b><br>회의 일정, 현장 관광, 폐회식 진행표</div><div class="card"><span class="tag">B</span> <b>개회식·등록·숙박</b><br>의전, 등록 흐름, 객실 배정</div><div class="card"><span class="tag">C</span> <b>관광·숙박·만찬</b><br>이동 일정, 객실, 갈라디너</div><div class="card"><span class="tag">D</span> <b>회의·환송·전시</b><br>회의장, 만찬, 부스 운영</div><div class="card"><span class="tag">E</span> <b>온라인 등록·예산</b><br>등록 화면 항목, 비용 산출</div><div class="card"><span class="tag">F</span> <b>학술·홍보·의전</b><br>초록 접수, 홍보 일정, 영접·영송</div></div>
+<h2>제출 전 자기 점검</h2><div id="finalchecks">
+<label class="check"><input type="checkbox"> <mark>의뢰서에서 요구한 항목을 모두 포함했다</mark></label>
+<label class="check"><input type="checkbox"> 행사 개요와 날짜·장소가 일치한다</label>
+<label class="check"><input type="checkbox"> 세부 일정과 담당자가 구체적이다</label>
+<label class="check"><input type="checkbox"> <strong>공간·인력·예산이 서로 맞는다</strong></label>
+<label class="check"><input type="checkbox"> 영문서신의 목적과 회신 방법이 명확하다</label>
+<label class="check"><input type="checkbox"> 출력 시 글자와 표가 읽기 쉽다</label></div>
+<p id="score" class="muted"></p>
+<div class="note">교재의 기출 유형을 교육용으로 요약했습니다. <mark>공식 시험 형식과 배점</mark>은 응시 연도의 Q-Net 공고를 확인하세요.</div>
+<details><summary>교재 및 기존 강의 연결</summary><p>첨부 실기 교재의 기본계획·세부운영계획·영문서신·복원문제 유형을 참고했습니다. 기존 MICE 경영의 05부 기획·정산, 09-B 마케팅, 09-D 품질관리, 16부 유치마케팅, 17부 기획 단계와 연결할 수 있습니다.</p><a href="https://www.q-net.or.kr/" target="_blank" rel="noopener">Q-Net 공식 홈페이지</a></details>
+</section>
+<div class="controls"><button id="prev">← 이전</button><span class="muted" id="position"></span><button id="next">다음 →</button></div>
+<footer class="muted">MICE 경영 · 컨벤션 기획 실무 교육자료 · 좌우 화살표로 이동</footer>
+</main></div>
+<script>
+const slides=[...document.querySelectorAll('.slide')],nav=document.getElementById('nav');let index=0,all=false;
+function show(n){index=Math.max(0,Math.min(slides.length-1,n));all=false;render()}
+function render(){slides.forEach((s,i)=>s.hidden=!all&&i!==index);[...nav.children].forEach((b,i)=>{b.classList.toggle('active',!all&&i===index);b.setAttribute('aria-current',!all&&i===index?'page':'false')});document.getElementById('all').textContent=all?'한 장 보기':'전체 보기';document.getElementById('position').textContent=all?'전체 6파트':(index+1)+' / '+slides.length;document.getElementById('progress').style.width=(all?100:(index+1)/slides.length*100)+'%';document.getElementById('prev').disabled=all||index===0;document.getElementById('next').disabled=all||index===slides.length-1}
+slides.forEach((s,i)=>{let b=document.createElement('button');b.dataset.part=String(i+1);b.textContent=String(i+1).padStart(2,'0')+' '+s.dataset.title;b.onclick=()=>{show(i);window.scrollTo(0,0)};nav.appendChild(b)});
+const tocList=document.getElementById('tocList');
+const tocGroups=[];
+slides.forEach((slide,i)=>{
+  const group=document.createElement('details');group.dataset.part=String(i+1);group.open=true;
+  const title=document.createElement('summary');title.textContent=String(i+1).padStart(2,'0')+' '+slide.dataset.title;group.appendChild(title);
+  const headings=[slide.querySelector('h1'),...slide.querySelectorAll('h2,h3')];
+  headings.forEach((heading,j)=>{
+    heading.id='part-'+(i+1)+'-section-'+j;
+    const a=document.createElement('a');a.href='#'+heading.id;
+    a.textContent=j===0?'파트 개요':String(i+1)+'.'+j+' '+heading.textContent; if(heading.tagName==='H3')a.classList.add('sub');
+    a.onclick=e=>{e.preventDefault();if(!all)show(i);updateToc(i,heading.id);heading.scrollIntoView({behavior:'smooth',block:'start'});if(window.innerWidth<=850)closeToc()};
+    group.appendChild(a);
+  });
+  title.addEventListener('click',e=>{if(!group.open){show(i);updateToc(i);}});
+  tocList.appendChild(group);tocGroups.push(group);
+});
+function updateToc(i,id){
+ tocGroups.forEach((g,n)=>{g.querySelector('summary').classList.toggle('current',n===i);g.querySelectorAll('a').forEach((a,j)=>a.classList.toggle('current',n===i&&(id?a.hash==='#'+id:j===0)))});
+ if(tocGroups[i])tocGroups[i].open=true;
+}
+const oldShow=show;
+show=function(n){oldShow(n);updateToc(index)};
+document.getElementById('expand').onclick=()=>{
+ const shouldOpen=tocGroups.some(g=>!g.open);tocGroups.forEach(g=>g.open=shouldOpen);
+ document.getElementById('expand').textContent=shouldOpen?'모두 접기':'모두 펼치기';
+};
+function closeToc(){document.body.classList.add('toc-closed');document.getElementById('tocToggle').setAttribute('aria-expanded','false')}
+function openToc(){document.body.classList.remove('toc-closed');document.getElementById('tocToggle').setAttribute('aria-expanded','true')}
+document.getElementById('tocToggle').onclick=()=>document.body.classList.contains('toc-closed')?openToc():closeToc();
+if(window.innerWidth<=850)closeToc();
+updateToc(0);
+document.getElementById('prev').onclick=()=>{show(index-1);window.scrollTo(0,0)};document.getElementById('next').onclick=()=>{show(index+1);window.scrollTo(0,0)};document.getElementById('all').onclick=()=>{all=!all;render();window.scrollTo(0,0)};
+document.addEventListener('keydown',e=>{if(/INPUT|TEXTAREA|BUTTON|SUMMARY/.test(e.target.tagName)||all)return;if(e.key==='ArrowRight')show(index+1);if(e.key==='ArrowLeft')show(index-1)});
+function calc(){let sum=0;document.querySelectorAll('.amount').forEach((el,i)=>{let v=Math.max(0,Number(document.querySelectorAll('.qty')[i].value))*Math.max(0,Number(document.querySelectorAll('.price')[i].value));sum+=v;el.textContent=v.toLocaleString('ko-KR')});document.getElementById('total').textContent=sum.toLocaleString('ko-KR')}
+document.querySelectorAll('input[type=number]').forEach(e=>e.addEventListener('input',calc));calc();
+function score(){let a=[...document.querySelectorAll('#finalchecks input')];document.getElementById('score').textContent='점검 완료 '+a.filter(e=>e.checked).length+' / '+a.length}document.getElementById('finalchecks').onchange=score;score();render();
+</script></body></html>
