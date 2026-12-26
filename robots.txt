@@ -22,6 +22,7 @@ Disallow: /learn/hr-management-14chapter-workbook.html
 Disallow: /learn/hr-management-kangseongchun-12chapter-workbook.html
 Disallow: /learn/trade-tourism-mgmt-workbook.html
 Disallow: /learn/mice-management-mgmt-workbook.html
+Disallow: /learn/convention-planner-exam-workbook.html
 Disallow: /learn/hrm-sustainable-growth-3rd-toc.html
 Disallow: /learn/smart-hrm-visual-roadmap.html
 Disallow: /learn/hotel-management-14chapter-workbook.html
