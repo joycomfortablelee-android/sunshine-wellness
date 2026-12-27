@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>지속가능한 관광 | ESG 발표 과제</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#eef2f6;color:#17283b;font-family:system-ui,"Malgun Gothic",sans-serif;font-size:16px;line-height:1.6;font-weight:500} .lw{max-width:1160px;margin:auto;padding:20px}header{background:#152f46;color:white;border-radius:18px;padding:26px 30px}h1{font-size:clamp(26px,4vw,42px);line-height:1.25;margin:8px 0}h2{font-size:25px;margin:0 0 12px}h3{font-size:19px;margin:14px 0 6px}.eyebrow{font-weight:800;letter-spacing:.09em;font-size:13px;color:#9ee5cb}p{margin:8px 0}nav{display:flex;gap:6px;overflow:auto;position:sticky;top:0;background:#eef2f6;padding:10px 0;z-index:2}button,select{font:inherit;font-weight:700;border:1px solid #b6c7d4;border-radius:9px;padding:8px 13px;background:white;color:#17334b;cursor:pointer;white-space:nowrap}button[aria-selected=true],button:hover{background:#17634f;color:white;border-color:#17634f}section{background:white;border:1px solid #d4dfe7;border-radius:15px;padding:22px;margin:0 0 15px}a{color:#155c99;font-weight:700;text-underline-offset:3px}table{border-collapse:collapse;width:100%;font-size:15px}th,td{text-align:left;padding:10px 12px;border-bottom:1px solid #dce4eb;vertical-align:top}th{background:#e8eff5;color:#17334b}tr:last-child td{border-bottom:0}.scroll{overflow-x:auto}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:10px}.card{background:#f4f7fa;border:1px solid #d8e2e9;padding:14px;border-radius:12px}.tag{font-weight:800;border-radius:6px;padding:2px 8px;display:inline-block;background:#dcefe5;color:#145840}.e{background:#dcefe5}.s{background:#deebfa}.g{background:#eee3fa}.key{background:#fff1b9;padding:2px 5px;border-radius:4px;font-weight:800}.muted{font-size:14px;color:#45586c}.flow{display:flex;gap:7px;flex-wrap:wrap;align-items:center;margin:12px 0}.flow b{background:#e2f1e9;border-radius:9px;padding:8px 12px}blockquote{border-left:5px solid #25916d;background:#eaf6ef;margin:12px 0;padding:12px 16px;font-weight:700} .toolbar{display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap} [hidden]{display:none!important}ul,ol{padding-left:22px;margin:8px 0}footer{color:#45586c;font-size:13px;text-align:center} @media(max-width:600px){.lw{padding:10px}section,header{padding:15px}th,td{padding:7px;min-width:95px}} @media print{nav,.toolbar button,footer{display:none}section[hidden]{display:block!important}body{background:white}section{break-inside:avoid}.lw{max-width:none;padding:0}header{color:#17283b;background:white}}
+</style></head><body><main class="lw">
+<header><div class="eyebrow">SUSTAINABLE TOURISM · CLASS ASSIGNMENT</div><h1>관광산업 ESG 담당자 되어보기</h1><p>지속가능경영 사례 분석 · 개선 전략 제안 · 성과 측정</p></header>
+<nav aria-label="과제 메뉴" role="tablist" id="tabs"></nav>
+<section id="p0"><h2>01 · 과제 안내</h2>
+<blockquote>여러분은 오늘 관광산업의 ESG 담당자입니다. 관광·호텔·공항·카지노·외식·MICE 등 관심 있는 분야의 기업이나 기관을 하나 선정하세요. 공개된 지속가능경영 자료를 분석하고, 활동의 성과와 한계를 평가한 뒤 실행 가능한 개선안과 성과 측정 방법을 제안하세요.</blockquote>
+<div class="grid"><div class="card"><span class="tag">과제 형태</span><p>개인 발표 권장</p></div><div class="card"><span class="tag">발표 분량</span><p>5~7분 · PPT 5~7장 권장</p></div><div class="card"><span class="tag">자료</span><p>공식 보고서 또는 ESG 페이지 1개 이상</p></div></div>
+<h3>발표의 흐름</h3><div class="flow"><b>현황 분석</b> → <b>핵심 사례</b> → <b>성과와 한계</b> → <b>개선안</b> → <b>KPI</b></div>
+<h3>핵심 질문</h3><p>관광기업은 수익과 고객 경험을 유지하면서 환경 부담을 줄이고 지역사회와 함께 성장하려면 무엇을 해야 할까요?</p>
+<p class="muted">기업 소개는 간단히 하고, 자료에 근거한 평가와 자신의 개선 제안에 발표 시간을 충분히 배분하세요.</p></section>
+<section id="p1" hidden><h2>02 · 분야별 기업·기관 선택</h2><p>분야를 선택하면 관련 공식 자료와 발표 관점을 볼 수 있습니다. 예시 외 기업도 공식 자료를 확보하면 선택할 수 있습니다.</p>
+<div class="toolbar"><label for="filter">분야 보기</label><select id="filter"><option value="all">전체 분야</option></select></div>
+<div class="scroll"><table><thead><tr><th>분야</th><th>기업·기관 및 자료 링크</th><th>발표 관점</th></tr></thead><tbody id="rows"></tbody></table></div>
+<p class="muted">ESG 전용 페이지·보고서 링크를 우선 수록했습니다. ‘공식 홈페이지’는 보고서 직행 링크가 아닙니다. 기관별 자료 공개 범위가 다르므로 최신 자료의 발행연도와 적용 사업장을 확인하세요.</p></section>
+<section id="p2" hidden><h2>03 · 인천공항·호텔 사례</h2>
+<div class="grid"><div class="card"><span class="tag">공항</span><h3>인천국제공항공사</h3><a href="https://www.airport.kr/co_ko/600/subview.do">인천공항 ESG 경영</a><p>저탄소 공항, 여객 접근성, 안전, 이해관계자 소통을 살펴보세요.</p><b>질문</b><p>이용객이 늘어날 때 환경 부담과 이동 편의를 어떻게 함께 관리할까요?</p></div>
+<div class="card"><span class="tag">호텔</span><h3>호텔롯데</h3><a href="https://www.hotellotte.com/ko/esg/archive/reports">지속가능성 보고서 자료실</a><p><a href="https://app.lottehotel.com/global/ko/about-lottehotel/sustainability">롯데호텔앤리조트 Re:Think</a></p><p>객실·식음료·지역사회·ESG 성과를 살펴보세요.</p><b>질문</b><p>고객 만족을 유지하며 호텔의 자원 사용을 줄이려면?</p></div>
+<div class="card"><span class="tag">호텔</span><h3>워커힐</h3><a href="https://www.walkerhill.com/about/ESG">ESG & Green 상품</a><p>모바일 체크인, 객실 비품, 다이닝, 친환경 프로그램과 지역사회 사례를 살펴보세요.</p><b>질문</b><p>친환경 상품의 효과를 고객 참여와 실제 자원 절감으로 어떻게 확인할까요?</p></div></div>
+<h3>비교 관점</h3><div class="scroll"><table><tr><th>영역</th><th>공항</th><th>호텔</th></tr><tr><td><b>E 환경</b></td><td>공항 에너지·지상교통 배출</td><td>객실 에너지·물·음식물쓰레기</td></tr><tr><td><b>S 사회</b></td><td>여객 안전·교통약자 접근성</td><td>고객·직원·협력업체·지역주민</td></tr><tr><td><b>G 지배구조</b></td><td>공공기관 책임·정보 공개</td><td>윤리경영·성과 관리</td></tr></table></div>
+<p class="muted">위 질문은 분석 예시입니다. 실제 시행 여부와 성과 수치는 공식 자료에서 확인하세요.</p></section>
+<section id="p3" hidden><h2>04 · 발표 자료 구성</h2><p>아래 7개 항목을 5~7장에 배치하세요. 필요한 경우 두 항목을 한 장에 담아도 됩니다.</p>
+<div class="scroll"><table><tr><th>순서</th><th>내용</th><th>답할 질문</th></tr>
+<tr><td>01</td><td><b>기업·기관 소개</b></td><td>관광산업에서 어떤 역할을 하나요?</td></tr>
+<tr><td>02</td><td><b>ESG 전략</b></td><td>어떤 목표와 이해관계자를 고려하나요?</td></tr>
+<tr><td>03</td><td><b>E·S·G 활동</b></td><td>각 영역에서 확인한 활동은 무엇인가요?</td></tr>
+<tr><td>04</td><td><b>핵심 사례</b></td><td>한 가지 사례가 왜 지속가능한 관광에 중요한가요?</td></tr>
+<tr><td>05</td><td><b>성과와 한계</b></td><td>근거로 확인되는 성과와 확인하기 어려운 부분은?</td></tr>
+<tr><td>06</td><td><b>개선 제안</b></td><td>무엇을 누구와 어떻게 실행할 건가요?</td></tr>
+<tr><td>07</td><td><b>성과지표·출처</b></td><td>효과를 어떻게 측정하나요? 자료의 연도와 페이지는?</td></tr></table></div>
+<h3>발표 전 점검</h3><div id="checks">
+<label><input type="checkbox"> 공식 자료의 제목·연도·URL·페이지 또는 메뉴명을 기록했다.</label><br>
+<label><input type="checkbox"> E·S·G 사례를 원문과 대조했다.</label><br>
+<label><input type="checkbox"> 개선안과 기대효과를 구분했다.</label><br>
+<label><input type="checkbox"> KPI의 단위와 측정 방법을 적었다.</label><br>
+<label><input type="checkbox"> AI 사용 시 사례와 수치를 원문에서 확인했다.</label></div></section>
+<section id="p4" hidden><h2>05 · 개선안 작성 예시</h2>
+<p><span class="key">예시 · 호텔 조식 음식물쓰레기 줄이기</span></p>
+<div class="scroll"><table><tr><th>질문</th><th>학생 작성 예시</th></tr>
+<tr><td>문제 발견</td><td>조식에서 남는 음식이 발생한다. 실제 발생량은 조사하여 확인한다.</td></tr>
+<tr><td>개선안</td><td>예약 단계에서 조식 이용 여부와 선호 식사량을 선택하도록 제안한다.</td></tr>
+<tr><td>실행 방법</td><td>한 식당에서 시범 운영하고 조리팀과 예약팀이 데이터를 확인한다.</td></tr>
+<tr><td>기대효과</td><td>음식물 낭비와 식재료 비용 감소 가능성</td></tr>
+<tr><td>KPI</td><td>조식 이용객 1인당 음식물쓰레기 kg, 고객 만족도</td></tr>
+<tr><td>예상 어려움</td><td>예약 시스템 변경 비용, 고객 선택 부담</td></tr></table></div>
+<h3>추가 사고 질문</h3><ul><li>예산이 1,000만 원이라면 무엇부터 시도할까요?</li><li>친환경 서비스에 추가 비용이 발생하면 어떻게 설득할까요?</li><li>지역주민과 협력업체에는 어떤 이익이 생길까요?</li><li>기업의 ESG 약속과 성과를 어떤 자료로 확인할까요?</li></ul>
+<p class="muted">위 내용은 가상의 제안 예시이며 특정 기업의 실제 운영 성과를 뜻하지 않습니다.</p></section>
+<section id="p5" hidden><h2>06 · 평가 기준</h2>
+<div class="scroll"><table><tr><th>평가 항목</th><th>배점</th><th>확인 내용</th></tr>
+<tr><td>자료 이해 및 정확성</td><td>20</td><td>공식 자료·연도·출처 확인</td></tr>
+<tr><td>ESG 개념 적용</td><td>20</td><td>환경·사회·지배구조와 관광의 연결</td></tr>
+<tr><td>사례 분석</td><td>20</td><td>구체적 근거, 성과와 한계</td></tr>
+<tr><td><b>개선안과 KPI</b></td><td><b>25</b></td><td>실행 방법·현실성·성과 측정</td></tr>
+<tr><td>발표 전달력</td><td>15</td><td>구성·시간·설명</td></tr><tr><th>합계</th><th>100</th><th>평가 기준 예시</th></tr></table></div>
+<h3>관광 지속가능성과 연결</h3><div class="grid"><div class="card"><b>환경</b><p>탄소·물·폐기물 부담</p></div><div class="card"><b>경제</b><p>사업 지속성과 지역경제</p></div><div class="card"><b>사회·문화</b><p>접근성·인권·지역사회</p></div><div class="card"><b>책임경영</b><p>투명성·책임·성과 공개</p></div></div></section>
+<footer>지속가능한 관광 · ESG 발표 과제 안내 | 자료는 각 기관의 공식 페이지에서 확인하세요.</footer>
+</main><script>
+const data=[
+["🏨 호텔","객실·식음료·자원순환",[["호텔롯데 보고서","https://www.hotellotte.com/ko/esg/archive/reports"],["워커힐 ESG","https://www.walkerhill.com/about/ESG"],["호텔신라 ESG 보고서","https://www.hotelshilla.net/navigate.do?HPPageId=AVETbUKIAEECZlq7"],["롯데호텔 Re:Think","https://app.lottehotel.com/global/ko/about-lottehotel/sustainability"]]],
+["✈️ 공항","탄소중립·여객 접근성",[["인천국제공항공사 ESG","https://www.airport.kr/co_ko/600/subview.do"]]],
+["🎰 카지노","책임도박·지역사회 상생",[["강원랜드 공식 홈페이지","https://kangwonland.high1.com"],["GKL 공식 홈페이지","https://www.grandkorea.com"]]],
+["🌏 관광","지속가능한 관광목적지",[["한국관광공사 공식 홈페이지","https://kto.visitkorea.or.kr/kor.kto"],["한국관광공사 ESG 공시","https://alio.go.kr/upload/disclosure/2026/01/09/2026010903099688/doc.html"]]],
+["🍽️ 외식","식품폐기물·지속가능한 식재료",[["롯데GRS 2024 지속가능성 보고서","https://m.lotte.co.kr/upload/report/grs/lottegrs_SR_kor_2024.pdf"],["롯데GRS 공식 홈페이지","https://www.lottegrs.com"],["CJ푸드빌 ESG 가치","https://www.cjfoodville.co.kr/share/esg_value.asp"]]],
+["🏛️ MICE","친환경 전시·컨벤션 운영",[["코엑스 공식 홈페이지","https://www.coex.co.kr"],["코엑스 친환경 행사 가이드","https://cdn-magok.coex.co.kr/wp-content/uploads/2025/04/%EC%B9%9C%ED%99%98%EA%B2%BD-%ED%96%89%EC%82%AC%EC%9A%B4%EC%98%81-%EA%B0%80%EC%9D%B4%EB%93%9C_%EA%B5%AD%EB%AC%B8-1.pdf"],["벡스코 공식 홈페이지","https://www.bexco.co.kr"]]],
+["🎢 관광·레저","방문객 관리·환경·안전",[["롯데월드 ESG 보고서 예시(2021)","https://adventure.lotteworld.com/cmm/download.do?subPath=Lotteworld_ESG_Report_2021.pdf"],["에버랜드 운영사 환경경영","https://rnc.samsungcnt.com/company/management/environmental/index.html"]]],
+["🛫 항공","탄소배출·서비스 책임",[["대한항공 ESG 보고서","https://www.koreanair.com/contents/footer/about-us/sustainable-management/report?hl=ko"],["아시아나항공 ESG","https://flyasiana.com/C/US/KO/contents/esg-management-esg1?site_preference=normal"]]]];
+const sel=document.getElementById('filter'),rows=document.getElementById('rows');
+data.forEach((d,i)=>{let o=document.createElement('option');o.value=i;o.textContent=d[0];sel.append(o)});
+function render(){rows.replaceChildren();data.forEach((d,i)=>{if(sel.value!=='all'&&Number(sel.value)!==i)return;let tr=document.createElement('tr');let a=document.createElement('td');a.textContent=d[0];let b=document.createElement('td');d[2].forEach(([name,url])=>{let l=document.createElement('a');l.href=url;l.target='_blank';l.rel='noopener noreferrer';l.textContent=name;b.append(l,document.createElement('br'))});let c=document.createElement('td');c.textContent=d[1];tr.append(a,b,c);rows.append(tr)})}sel.addEventListener('change',render);render();
+const titles=['과제 안내','분야별 자료','기관 사례','발표 구성','개선안 예시','평가 기준'];const tabs=document.getElementById('tabs');function show(i){titles.forEach((_,j)=>{document.getElementById('p'+j).hidden=j!==i;tabs.children[j].setAttribute('aria-selected',String(i===j))})}titles.forEach((t,i)=>{let b=document.createElement('button');b.textContent=String(i+1).padStart(2,'0')+' '+t;b.setAttribute('role','tab');b.onclick=()=>show(i);tabs.append(b)});show(0);
+</script></body></html>
