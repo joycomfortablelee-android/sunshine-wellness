@@ -35,5 +35,7 @@ Disallow: /learn/bm-sim/
 Disallow: /learn/ai-hrm-integrated-lecture-guide.html
 Disallow: /learn/hrm-job-postings-14-remember.html
 Disallow: /learn/hrm-publy-162-cases.html
+# 16주 실라버스 3종 설계 비교 — 확정 전 교수자용 기획 초안이라 검색 로봇을 막는다
+Disallow: /learn/hrm-16week-syllabus-compare.html
 
 Sitemap: https://www.sunshinewellness.co.kr/sitemap.xml
