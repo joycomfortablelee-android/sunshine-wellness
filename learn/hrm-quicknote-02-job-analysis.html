@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>HRM 02 직무분석</title>
+<style>
+@import url('https://cdn.jsdelivr.net/gh/moonspam/NanumSquare@2.0/nanumsquare.css');
+:root{--ink:#172b40;--muted:#506479;--bg:#f1f5f8;--line:#d5dfe7;--blue:#175ba5;--teal:#087e80;--purple:#6745a4;--gold:#ffeb93}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 'NanumSquare','나눔스퀘어','Nanum Gothic','나눔고딕',Arial,sans-serif}header{background:#142c45;color:white;position:sticky;top:0;z-index:3;padding:12px 18px} .bar,.lw{max-width:1160px;margin:auto}.bar{display:flex;align-items:center;gap:10px;flex-wrap:wrap}.brand{font-weight:800;letter-spacing:.04em;margin-right:auto}button,select{font:inherit;cursor:pointer}button,select{border:1px solid var(--line);border-radius:8px;padding:7px 13px;background:white;color:var(--ink)}button:focus-visible,select:focus-visible{outline:3px solid #e8a800;outline-offset:2px}header button,header select{font-size:14px}.lw{padding:22px 16px 40px}.slide{background:white;border:1px solid var(--line);border-radius:18px;padding:clamp(18px,3vw,36px);box-shadow:0 5px 20px #172b400a;min-height:420px}.slide[hidden]{display:none}.eyebrow{color:var(--blue);font-weight:800;font-size:13px;letter-spacing:.12em}h1,h2,h3{line-height:1.3;margin:8px 0 16px}h1{font-size:clamp(30px,4vw,48px)}h2{font-size:clamp(25px,3vw,36px)}h3{font-size:20px}p{margin:8px 0 14px}b,strong{font-weight:800}mark{background:var(--gold);padding:1px 4px;color:inherit}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(250px,100%),1fr));gap:14px}.card{border:1px solid var(--line);border-radius:12px;padding:16px;background:#f8fafc}.blue{border-top:4px solid var(--blue)}.teal{border-top:4px solid var(--teal)}.purple{border-top:4px solid var(--purple)}.tag{font-size:12px;font-weight:800;color:var(--blue);background:#e7f0fc;padding:3px 8px;border-radius:20px}.flow{display:flex;align-items:stretch;gap:9px;margin:20px 0;flex-wrap:wrap}.node{flex:1;min-width:130px;border-radius:12px;background:#e7f0fc;border:1px solid #b9cfe6;padding:14px;text-align:center;font-weight:800}.arrow{align-self:center;color:var(--muted);font-weight:800}.note{background:#fff7d7;border-left:4px solid #d49b16;padding:12px 16px;border-radius:6px;margin:16px 0}.muted{color:var(--muted);font-size:14px}.scroll{overflow-x:auto}table{border-collapse:collapse;width:100%;font-size:15px}th,td{border-bottom:1px solid var(--line);padding:11px 10px;text-align:left;vertical-align:top}th{background:#e8eff6;color:#193c60}tr:nth-child(even) td{background:#f8fafc}details{border:1px solid var(--line);border-radius:10px;padding:12px;margin:10px 0}summary{cursor:pointer;font-weight:800}.answers button{display:block;width:100%;text-align:left;margin:7px 0}.answers button.correct{background:#d7f5e5;border-color:#16804f}.answers button.wrong{background:#ffe3df;border-color:#b84436}.feedback{font-weight:700;min-height:28px}.foot{display:flex;justify-content:space-between;align-items:center;margin-top:14px;gap:10px}.progress{height:4px;background:#cad7e4}.progress i{display:block;height:100%;background:#3b9eea;transition:width .2s}ul{padding-left:22px}li{margin:5px 0}@media print{header,.foot{display:none}.slide[hidden]{display:block}.slide{break-after:page;box-shadow:none;border:0}.lw{padding:0}details{display:block}}
+</style></head><body>
+<header><div class="bar"><span class="brand">HRM · 02 직무분석</span><select id="jump" aria-label="파트 선택"></select><button onclick="window.print()">인쇄</button></div></header><div class="progress"><i id="progress"></i></div>
+<main class="lw">
+<section class="slide"><div class="eyebrow">01 / CONCEPT</div><h1>직무분석 <span class="muted">Job Analysis</span></h1>
+<p><mark>직무의 내용과 수행 요건을 체계적으로 파악하는 과정</mark></p>
+<div class="flow"><div class="node">직무 정보 수집<br><small>과업·책임·환경</small></div><span class="arrow">→</span><div class="node">분석 결과<br><small>JD · JS</small></div><span class="arrow">→</span><div class="node">HRM 활용<br><small>채용·교육·평가·보상</small></div></div>
+<div class="grid"><div class="card blue"><h3>직무란?</h3>유사한 과업과 책임을 가진 직위들의 집합입니다. 수행자의 개인적 특성과 구분합니다.</div><div class="card teal"><h3>왜 분석할까?</h3>호텔 프런트 직원에게 필요한 업무와 역량을 파악하여 선발과 교육의 기준을 마련합니다.</div></div>
+</section>
+<section class="slide" hidden><div class="eyebrow">02 / TERMINOLOGY</div><h2>직무 관련 기본 용어</h2>
+<div class="scroll"><table><thead><tr><th>용어</th><th>뜻</th><th>호텔 사례</th></tr></thead><tbody>
+<tr><td>요소 Element</td><td>작업의 최소 행동 단위</td><td>키보드 입력</td></tr>
+<tr><td>과업 Task</td><td>목적이 있는 일의 단위</td><td>예약 정보 등록</td></tr>
+<tr><td>직위 Position</td><td>한 사람에게 부여된 과업과 책임</td><td>직원 A의 프런트 직위</td></tr>
+<tr><td>직무 Job</td><td>유사한 직위들의 집합</td><td>프런트 직무</td></tr>
+<tr><td>직군 Job Family</td><td>유사한 직무들의 묶음</td><td>객실서비스 직군</td></tr>
+</tbody></table></div><div class="note"><b>판별 포인트</b> 동일 직무를 여러 직원이 맡을 수 있습니다. 직위와 직무를 구분하세요.</div>
+</section>
+<section class="slide" hidden><div class="eyebrow">03 / METHODS</div><h2>직무분석기법 비교</h2><div class="scroll"><table><thead><tr><th>기법</th><th>수집 방식</th><th>장점</th><th>한계</th></tr></thead><tbody>
+<tr><td><b>관찰법</b></td><td>현장 행동 관찰</td><td>표준 작업 파악</td><td>호손 효과, 사고 과정 파악 한계</td></tr>
+<tr><td><b>면접법</b></td><td>직원·상사 면담</td><td>판단과 예외 상황 파악</td><td>시간·비용, 직무 과장 가능성</td></tr>
+<tr><td><b>질문지법</b></td><td>설문 응답</td><td>다수 직무 정보 수집</td><td>오독·응답 편향</td></tr>
+<tr><td><b>작업일지법</b></td><td>업무·시간 직접 기록</td><td>시간 배분 파악</td><td>기록 부담·누락</td></tr>
+<tr><td><b>CIT</b></td><td>중요 성공·실패 사건 수집</td><td>핵심 행동 파악</td><td>일상 과업 누락</td></tr>
+<tr><td><b>PAQ</b></td><td>작업자 중심 표준 질문지</td><td>직무 간 비교</td><td>표준 항목의 해석 필요</td></tr>
+<tr><td><b>FJA</b></td><td>데이터·사람·사물 차원 분석</td><td>과업 특성 분류</td><td>코딩과 분석 역량 필요</td></tr>
+<tr><td><b>워크샘플링</b></td><td>표본 시점의 작업 상태 관찰</td><td>업무 시간 비중 추정</td><td>충분한 관찰 표본 필요</td></tr>
+</tbody></table></div>
+<div class="note">기획자의 판단 과정을 알고 싶다면 <b>면접법</b>, 객실 정비의 반복 동작은 <b>관찰법</b>이 유용합니다. 여러 방법을 함께 사용할 수 있습니다.</div></section>
+<section class="slide" hidden><div class="eyebrow">04 / DOCUMENTS</div><h2>직무기술서와 직무명세서</h2>
+<div class="grid"><div class="card blue"><span class="tag">Job Description · JD</span><h3>직무기술서</h3><b>일 중심</b><ul><li>직무 명칭과 목적</li><li>과업·절차·책임·권한</li><li>장비·환경·작업조건</li></ul><p>예: 예약 확인, 체크인, 요금 정산</p></div>
+<div class="card teal"><span class="tag">Job Specification · JS</span><h3>직무명세서</h3><b>수행 요건 중심</b><ul><li>지식과 기술</li><li>능력과 기타 특성(KSAO)</li><li>직무 관련 자격과 경력</li></ul><p>예: 예약시스템 활용, 외국어 의사소통</p></div></div>
+<div class="note"><mark>무엇을 하는가 → JD / 무엇이 필요한가 → JS</mark></div></section>
+<section class="slide" hidden><div class="eyebrow">05 / HRM APPLICATION</div><h2>직무분석과 인사관리</h2>
+<div class="scroll"><table><thead><tr><th>HRM 기능</th><th>활용</th><th>호텔 예시</th></tr></thead><tbody>
+<tr><td>확보</td><td>선발 기준 설정</td><td>프런트 면접에 고객응대 상황 제시</td></tr>
+<tr><td>개발</td><td>교육훈련 필요 역량 파악</td><td>예약시스템 교육</td></tr>
+<tr><td>평가</td><td>성과 기준 설정</td><td>예약 오류율·응대 품질 확인</td></tr>
+<tr><td>보상</td><td>직무평가의 기초자료 제공</td><td>책임과 난이도를 고려한 직무가치 평가</td></tr>
+<tr><td>안전</td><td>위험요인 파악</td><td>주방 화상·미끄럼 예방</td></tr>
+</tbody></table></div><div class="note"><b>직무분석 → 직무평가 → 보상 설계</b><br>직무평가는 직무의 상대적 가치를 비교하는 활동입니다.</div></section>
+<section class="slide" hidden><div class="eyebrow">06 / CASE</div><h2>호텔 프런트 적용 실습</h2><p>예약이 중복되어 고객이 항의하고 있습니다. 직원은 객실 상황을 확인하고 대안을 안내합니다.</p>
+<div class="grid"><div class="card blue"><h3>① 과업 찾기</h3>예약 확인, 객실 배정, 대안 안내</div><div class="card teal"><h3>② 요건 찾기</h3>예약 절차 지식, 의사소통 기술, 상황 판단 능력</div><div class="card purple"><h3>③ 기법 선택</h3>중요한 민원 대응 행동을 모으려면 CIT를 활용할 수 있습니다.</div></div>
+<details><summary>실습 해설 보기</summary><p>과업과 절차는 JD에, 업무 수행에 필요한 지식과 기술은 JS에 정리합니다. 민원 사례의 성공·실패 행동을 수집해 교육 사례나 행동평가 기준을 만들 수 있습니다.</p></details></section>
+<section class="slide" hidden><div class="eyebrow">07 / PRACTICE</div><h2>객관식 연습문제</h2><p class="muted">선지를 선택하면 정답과 해설이 표시됩니다.</p><div id="quiz"></div></section>
+<section class="slide" hidden><div class="eyebrow">08 / REVIEW</div><h2>핵심 지문과 서술형</h2>
+<details><summary>직무분석 결과는 채용에만 활용된다. O / X</summary><p><b>X</b> 교육, 평가, 보상, 안전관리에도 활용됩니다.</p></details>
+<details><summary>직무명세서는 직무수행자의 요건을 기술한다. O / X</summary><p><b>O</b> 지식·기술·능력 등 직무 관련 요건을 정리합니다.</p></details>
+<details><summary>직무분석만으로 선발 도구의 기준타당도가 입증된다. O / X</summary><p><b>X</b> 선발 점수와 실제 성과 기준의 관계를 별도로 검증해야 합니다.</p></details>
+<details><summary>서술형 예시 · 직무분석의 의의와 활용을 설명하시오.</summary><p><b>모범답안</b> 직무분석은 직무의 과업과 책임, 수행 환경 및 요구 역량을 파악하는 과정이다. 직무기술서와 직무명세서를 작성하여 채용 기준 설정, 교육훈련, 성과평가와 직무가치 평가에 활용한다.</p><p class="muted">채점 키워드 · 과업 / 수행 요건 / JD·JS / HRM 활용</p></details>
+<p class="muted">자료 기반 · 제공된 직무분석 블로그 본문을 교육용으로 요약·보완했습니다. 사례와 연습문제는 수업용으로 작성했습니다.</p></section>
+<div class="foot"><button id="prev">← 이전</button><span id="count" aria-live="polite"></span><button id="next">다음 →</button></div>
+<p class="muted" style="text-align:center">좌우 방향키로 이동할 수 있습니다.</p>
+</main>
+<script>
+const slides=[...document.querySelectorAll('.slide')],jump=document.getElementById('jump');let page=0;
+['개념','기본 용어','분석기법','JD와 JS','HRM 활용','호텔 실습','객관식','핵심 복습'].forEach((v,i)=>jump.add(new Option((i+1)+' · '+v,i)));
+function show(i){page=Math.max(0,Math.min(slides.length-1,i));slides.forEach((s,j)=>s.hidden=j!==page);jump.value=page;document.getElementById('count').textContent=(page+1)+' / '+slides.length;document.getElementById('progress').style.width=(page+1)/slides.length*100+'%';document.getElementById('prev').disabled=page===0;document.getElementById('next').disabled=page===slides.length-1;window.scrollTo(0,0)}
+document.getElementById('prev').onclick=()=>show(page-1);document.getElementById('next').onclick=()=>show(page+1);jump.onchange=()=>show(+jump.value);document.addEventListener('keydown',e=>{if(['SELECT','INPUT','BUTTON'].includes(e.target.tagName))return;if(e.key==='ArrowRight')show(page+1);if(e.key==='ArrowLeft')show(page-1)});show(0);
+const qs=[
+['직무기술서에 가장 적합한 내용은?',['직무 수행 절차','지원자의 성격','필요 자격증','요구되는 능력'],0,'직무기술서는 과업과 절차 등 직무 자체를 기술합니다.'],
+['중요사건기법의 핵심 자료는?',['전체 직원의 급여','성공과 실패를 가른 구체적 행동','학력 분포','장비 구입 비용'],1,'CIT는 성패에 중요한 행동과 사건을 수집합니다.'],
+['PAQ의 특징은?',['데이터·사람·사물 코딩','작업자 중심 표준 질문지','현장 관찰만 사용','급여 수준 직접 결정'],1,'PAQ는 작업자 행동 특성을 표준화하여 직무 비교에 활용합니다.'],
+['FJA의 세 차원은?',['지식·기술·능력','모집·선발·배치','데이터·사람·사물','임금·성과·근속'],2,'FJA는 데이터, 사람, 사물과의 관계를 분석합니다.'],
+['직무분석을 바탕으로 직무의 상대적 가치를 비교하는 활동은?',['직무평가','직원 면접','작업일지','현실적 직무소개'],0,'직무평가는 직무가치를 비교하여 보상 설계에 활용됩니다.'],
+['관찰법의 한계로 적절한 것은?',['다수 설문 응답 확보','관찰을 의식한 행동 변화','모든 판단 과정의 직접 확인','관찰자 편향의 완전한 제거'],1,'관찰받는다는 인식이 행동에 영향을 줄 수 있습니다.']
+];
+const root=document.getElementById('quiz');qs.forEach(([q,opts,answer,why],i)=>{const d=document.createElement('div');d.className='card';d.style.margin='12px 0';const h=document.createElement('h3');h.textContent=(i+1)+'. '+q;d.append(h);const a=document.createElement('div');a.className='answers';const f=document.createElement('p');f.className='feedback';f.setAttribute('aria-live','polite');opts.forEach((o,j)=>{const b=document.createElement('button');b.textContent=['①','②','③','④'][j]+' '+o;b.onclick=()=>{[...a.children].forEach(x=>x.className='');b.className=j===answer?'correct':'wrong';f.textContent=(j===answer?'정답입니다. ':'정답은 '+(answer+1)+'번입니다. ')+why};a.append(b)});d.append(a,f);root.append(d)});
+</script></body></html>

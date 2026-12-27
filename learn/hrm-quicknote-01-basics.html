@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>HRM 기초 | 호텔·관광경영</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f3f5f8;color:#182538;font-family:NanumGothic,'나눔고딕','Malgun Gothic',sans-serif;font-size:16px;line-height:1.65}h1,h2,h3,h4,nav{font-family:NanumSquare,'나눔스퀘어','Malgun Gothic',sans-serif}b,strong{font-weight:800}header{background:#172b46;color:white;padding:22px 20px}.lw{max-width:1160px;margin:auto}header h1{margin:3px 0;font-size:clamp(27px,4vw,43px)}header p{margin:3px 0;color:#dae5f2}.eyebrow{font-size:12px;letter-spacing:.12em;font-weight:bold;color:#91d6c9}.sticky{position:sticky;top:0;background:#fff;z-index:3;border-bottom:1px solid #ced7e2;box-shadow:0 2px 6px #172b4610}.navrow{display:flex;align-items:center;gap:7px;padding:8px 12px}.tabs{display:flex;gap:6px;overflow-x:auto;flex:1;scrollbar-width:thin}button{font:inherit;font-weight:700;cursor:pointer;border:1px solid #bdcbd8;background:white;color:#20344d;border-radius:8px;padding:7px 12px;white-space:nowrap}button:hover{background:#e9eff6}button:focus-visible,select:focus-visible{outline:3px solid #bd7600;outline-offset:2px}.tab[aria-selected=true]{background:#203c60;color:white;border-color:#203c60}.progress{height:4px;background:#e1e7ef}.bar{height:100%;background:#218778;transition:width .2s}main{padding:16px 12px 28px}.panel[hidden]{display:none}.card{background:white;border:1px solid #d4dce6;border-radius:13px;padding:18px 20px;margin:0 0 12px}.kicker{font-size:13px;font-weight:bold;color:#315c87;letter-spacing:.06em}h2{font-size:clamp(23px,3vw,32px);margin:2px 0 8px;line-height:1.35}h3{font-size:21px;margin:4px 0 9px}h4{font-size:17px;margin:0 0 4px}p{margin:5px 0 10px}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:10px}.tile{border:1px solid #d5deea;border-radius:10px;padding:13px;background:#f7f9fc}.blue{border-top:4px solid #396ca7}.teal{border-top:4px solid #218778}.purple{border-top:4px solid #7959a8}.amber{border-top:4px solid #bb791a}.tag{display:inline-block;border-radius:5px;background:#e5eef9;color:#234d7a;font-size:13px;font-weight:800;padding:2px 8px}.note{border-left:4px solid #bc851c;background:#fff3cb;padding:9px 12px;border-radius:5px;margin:10px 0}.flow{display:flex;align-items:stretch;gap:6px;overflow:auto;padding:4px 0}.flow .tile{flex:1;min-width:135px;text-align:center}.arrow{align-self:center;font-weight:bold;color:#426383}.scroll{overflow-x:auto}table{width:100%;border-collapse:collapse;font-size:15px}th,td{border-bottom:1px solid #d5deea;text-align:left;padding:9px;vertical-align:top}th{background:#e7eef7;color:#203c60}tr:nth-child(even) td{background:#f7f9fc}details{border:1px solid #d6dfe9;border-radius:8px;padding:9px 12px;margin:7px 0}summary{cursor:pointer;font-weight:800;color:#244c78}mark{background:#ffeb87;color:inherit;padding:1px 3px}.muted{color:#506277;font-size:14px}.foot{display:flex;justify-content:space-between;align-items:center;gap:8px}.quiz label{display:block;padding:5px 8px;border-radius:5px;cursor:pointer}.quiz label:hover{background:#eaf1fa}.feedback{margin-top:8px;padding:8px 11px;background:#e9f4f0;border-radius:6px}.compact p:last-child{margin-bottom:0}button:disabled{opacity:.45;cursor:default}footer{padding:8px 12px 24px;color:#526176;font-size:13px}
+@media(max-width:600px){.card{padding:13px}.navrow{padding:6px}.flow .tile{min-width:145px}body{font-size:15px}}
+@media print{.sticky,.foot,.no-print{display:none!important}.panel[hidden]{display:block!important}body{background:white}.card{break-inside:avoid;border-color:#aaa}header{background:white;color:#182538}header p,.eyebrow{color:#182538}}
+.roles td{width:38%;border:1px solid #d4dce6;padding:14px}.roles th{border:1px solid #d4dce6}.rp1{background:#e6ebff!important}.rp2{background:#e3f4ef!important}.rp3{background:#edf0f5!important}.rp4{background:#fff1d6!important}
+
+/* 넓은 강의 화면과 음성 안내 */
+.lw{max-width:1480px}
+.study-layout{display:grid;grid-template-columns:minmax(0,1fr) 280px;gap:18px;align-items:start;padding:16px 12px 28px}
+.study-layout main{padding:0;min-width:0;width:100%}
+.audio-rail{position:sticky;top:76px;min-width:0}
+.audio-box{background:#fff;border:1px solid #cbd8e7;border-radius:13px;padding:16px;box-shadow:0 3px 12px #172b4610}
+.audio-box h3{margin:0 0 5px}.audio-box button{padding:7px 10px}
+.audio-controls{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0}
+.audio-controls #playAudio{background:#203c60;color:white;border-color:#203c60}
+.audio-box select{width:100%;padding:6px;border:1px solid #bdcbd8;border-radius:6px;font:inherit}
+.audio-box label{display:block;font-size:14px;font-weight:bold;margin:9px 0 3px}
+#audioStatus{font-size:14px;color:#305e58;background:#e7f3ef;border-radius:6px;padding:8px;margin:8px 0}
+@media(min-width:1600px){.study-layout{grid-template-columns:minmax(0,1fr) 300px}}
+@media(max-width:900px){.study-layout{display:flex;flex-direction:column;gap:10px}.audio-rail{position:static;order:-1;width:100%}.study-layout main{width:100%}.audio-box{padding:12px}}
+@media print{.study-layout{display:block;padding:0}.audio-rail{display:none}}
+.card-audio{float:right;margin:0 0 6px 10px;font-size:13px;padding:4px 9px;color:#245e53;background:#e8f4ef;border-color:#a9cfc2}
+.card-audio:hover{background:#d4ece1}
+</style></head><body>
+<header><div class="lw"><div class="eyebrow">HUMAN RESOURCE MANAGEMENT · 01</div><h1>인적자원관리의 기초</h1><p>HRM Fundamentals · 호텔·관광경영 강의와 시험 대비</p></div></header>
+<div class="sticky"><div class="lw"><div class="navrow"><button id="prev" aria-label="이전 부분">‹</button><nav class="tabs" id="tabs" role="tablist" aria-label="강의 목차"></nav><button id="next" aria-label="다음 부분">›</button></div><div class="progress"><div class="bar" id="bar"></div></div></div>
+<div class="lw study-layout"><main>
+<section class="panel" id="p0">
+<div class="card"><div class="kicker">01 · FOUNDATIONS</div><h2>HRM은 무엇을 관리하는가?</h2><p><strong>인적자원관리(Human Resource Management)</strong>는 조직의 목표 달성과 구성원의 성장·욕구 충족을 위해 인력을 계획하고 확보하며 개발·평가·보상·유지하는 관리 활동이다. 인력의 이동과 퇴직 관리도 포함한다.</p><div class="note">핵심 질문 <strong>조직의 성과와 구성원의 근로생활을 어떻게 함께 개선할까?</strong></div>
+<div class="flow"><div class="tile blue"><h4>인력 계획</h4>필요 인원·역량 예측</div><span class="arrow">→</span><div class="tile teal"><h4>확보·개발</h4>채용·교육·배치</div><span class="arrow">→</span><div class="tile purple"><h4>평가·보상</h4>기여 확인·보상 설계</div><span class="arrow">→</span><div class="tile amber"><h4>유지·이동</h4>근로환경·경력·퇴직</div></div>
+<p class="muted">실제 운영에서는 평가와 피드백이 다음 인력 계획에 반영된다.</p></div>
+<div class="card"><h3>두 가지 목표의 균형</h3><div class="grid"><div class="tile blue"><h4>경제적 효율성</h4><span class="tag">Economic Efficiency</span><p>생산성, 비용 효율, 서비스 품질과 경쟁력</p><b>호텔 예</b> 체크인 대기시간과 오류 감소</div><div class="tile teal"><h4>근로생활의 질</h4><span class="tag">Quality of Working Life · QWL</span><p>안전, 공정성, 직무 만족, 성장과 참여</p><b>호텔 예</b> 예측 가능한 교대근무와 교육 기회</div></div><p>이중 고객 관점은 경영진과 구성원의 요구를 함께 고려한다. 두 목표는 때로 충돌하지만 교육과 업무 개선처럼 함께 좋아질 가능성도 있다.</p></div></section>
+<section class="panel" id="p1" hidden><div class="card"><h3>관리 패러다임의 변천</h3><p class="muted">시기 구분은 이해를 위한 대략적인 구분이다. 조직에서는 세 방식이 함께 나타날 수 있다.</p>
+<div class="scroll"><table><thead><tr><th>비교 기준</th><th>인사관리 PM</th><th>인적자원관리 HRM</th><th>전략적 인적자원관리 SHRM</th></tr></thead><tbody>
+<tr><td><b>등장 배경</b></td><td>전통적 관료제·과학적 관리<br>1900~1960년대</td><td>인간 중심 관리·행동과학 확대<br>1970~1980년대</td><td>글로벌 경쟁·지식기반 경쟁 심화<br>1990년대 이후 확산</td></tr>
+<tr><td><b>인간관</b></td><td>비용·통제 대상에 주목</td><td>성장 가능한 조직 자원</td><td>경쟁우위에 기여하는 인적 자본</td></tr>
+<tr><td><b>초점</b></td><td>근태·노사관계·행정</td><td>직무 만족·역량 개발·동기</td><td>사업 전략과 HR 제도의 정합성</td></tr>
+<tr><td><b>관리 방식</b></td><td>반응적·통제 중심</td><td>선제적·동기부여 중심</td><td>전략적 파트너·가치 창출</td></tr>
+<tr><td><b>책임 주체</b></td><td>인사부서 중심</td><td>인사부서와 현장 관리자</td><td>최고경영진·현장 관리자·인사부서</td></tr>
+<tr><td><b>조직 내 위상</b></td><td>행정 지원 부서</td><td>전문 인사 서비스 부서</td><td>전략적 사업 파트너</td></tr>
+</tbody></table></div><div class="note"><b>한눈에 보기</b> 행정·통제 → 역량·동기 → 전략·성과 연계</div></div>
+
+<div class="card"><div class="kicker">02 · PERSPECTIVES</div><h2>관리 관점과 인간관의 변화</h2><p>각 관점은 인간의 동기와 조직 운영을 다르게 설명한다. 아래 순서는 학습을 위한 흐름이며 실제 현장에서는 여러 관점이 공존한다.</p><div class="grid">
+<div class="tile blue"><h4>① 경제적 인간</h4><span class="tag">Economic Man</span><p>테일러의 과학적 관리와 연결. 작업 표준, 시간·동작 연구, 성과에 따른 임금.</p><b>사례</b> 객실 정비 절차와 소요시간 표준화</div>
+<div class="tile teal"><h4>② 사회적 인간</h4><span class="tag">Social Man</span><p>인간관계론과 연결. 소속감, 비공식 집단, 인정과 의사소통에 주목.</p><b>사례</b> 프런트 팀의 협업과 고충 청취</div>
+<div class="tile purple"><h4>③ 자아실현적 인간</h4><span class="tag">Self-actualizing Man</span><p>매슬로의 욕구 관점과 맥그리거의 Y이론에 연결. 자율성과 성장 기회 중시.</p><b>사례</b> 직원에게 고객 불만 해결 권한 부여</div>
+<div class="tile amber"><h4>④ 복합적 인간</h4><span class="tag">Complex Man</span><p>샤인의 관점과 연결. 개인과 상황에 따라 욕구와 동기가 달라진다.</p><b>사례</b> 경력 단계별 교육·복리후생 선택</div></div>
+<div class="note"><b>시험 주의</b> 테일러의 관점과 맥그리거의 X이론은 관련지어 설명할 수 있지만 동일한 이론은 아니다. Y이론도 모든 사람이 언제나 자율적으로 행동한다는 단정은 아니다.</div></div>
+<div class="card"><h3>관리 방식 비교</h3><div class="scroll"><table><tr><th>관점</th><th>관리의 초점</th><th>대표 제도</th></tr><tr><td>경제적</td><td>효율·표준</td><td>성과급, 작업 표준</td></tr><tr><td>사회적</td><td>관계·소속</td><td>팀 의사소통, 고충 처리</td></tr><tr><td>자아실현적</td><td>성장·자율</td><td>직무충실화, 참여, 목표관리(MBO)</td></tr><tr><td>복합적</td><td>개인·상황</td><td>선택적 복리후생, 맞춤 육성</td></tr></table></div></div></section>
+<section class="panel" id="p2" hidden>
+<div class="card"><div class="kicker">03 · STRATEGY</div><h2>전략적 인적자원관리</h2><p><b>Strategic HRM · SHRM</b>은 사업 전략을 실행할 인재와 역량을 정하고 인사제도 간 연결을 설계하는 접근이다.</p>
+<div class="flow"><div class="tile blue"><h4>사업 전략</h4>어떤 경쟁을 할 것인가?</div><span class="arrow">→</span><div class="tile teal"><h4>필요 역량</h4>어떤 인재와 행동이 필요한가?</div><span class="arrow">→</span><div class="tile purple"><h4>HR 제도</h4>채용·육성·평가·보상</div><span class="arrow">→</span><div class="tile amber"><h4>성과</h4>서비스·비용·직원 경험</div></div></div>
+<div class="card"><h3>수직적 정합성과 수평적 정합성</h3><div class="grid"><div class="tile blue"><h4>수직적 정합성</h4><span class="tag">Vertical Fit</span><p><b>사업 전략 ↔ HR 제도</b></p>고객 맞춤형 럭셔리 호텔은 서비스 판단 역량을 채용·교육·평가에 반영할 수 있다.</div><div class="tile teal"><h4>수평적 정합성</h4><span class="tag">Horizontal Fit</span><p><b>HR 제도 ↔ HR 제도</b></p>팀 협업을 교육했다면 평가·보상에도 팀 기여를 반영해 제도 간 충돌을 줄인다.</div></div>
+<div class="note">원가우위와 차별화에 맞는 HR 설계는 예시다. 실제 선택은 서비스 수준, 노동조건, 직무 특성과 함께 판단한다.</div></div>
+<div class="card"><h3>정합성 판단 연습</h3><p id="caseText"></p><div class="no-print"><button data-fit="v">수직적</button> <button data-fit="h">수평적</button> <button data-fit="b">둘 다 점검</button> <button id="caseNext">다음 사례</button></div><div id="caseFeedback" aria-live="polite"></div></div></section>
+<section class="panel" id="p3" hidden>
+<div class="card"><div class="kicker">04 · APPROACHES</div><h2>SHRM의 이론적 접근</h2><div class="grid"><div class="tile blue"><h4>보편주의</h4><span class="tag">Universalistic</span><p>여러 조직에서 좋은 성과와 관련되는 공통 인사 관행을 찾는다.</p><b>질문</b> 폭넓게 유효한 관행은 무엇인가?</div><div class="tile teal"><h4>상황적 접근</h4><span class="tag">Contingency</span><p>전략과 환경에 따라 효과적인 HR 관행이 달라진다고 본다.</p><b>질문</b> 이 호텔의 전략에 맞는가?</div><div class="tile purple"><h4>구성적 접근</h4><span class="tag">Configurational</span><p>서로 보완하는 HR 관행의 조합과 전략 적합성을 살핀다.</p><b>질문</b> 채용·교육·평가·보상이 함께 작동하는가?</div></div></div>
+<div class="card"><h3>호텔 사례에 적용하기</h3><div class="scroll"><table><tr><th>상황</th><th>설계 예</th><th>확인할 점</th></tr><tr><td>비용 효율 중시</td><td>업무 표준화와 다기능 교육</td><td>서비스 품질과 안전 유지</td></tr><tr><td>맞춤 서비스 중시</td><td>상황 판단 훈련과 권한 위임</td><td>고객 경험·직원 부담</td></tr><tr><td>협업 중시</td><td>팀 교육과 팀 기여 평가</td><td>개인 기여의 공정한 반영</td></tr></table></div></div><div class="card"><h3>HR의 네 가지 역할</h3><p>울리히(Ulrich)의 역할 모형은 <b>전략적·미래 지향 ↔ 운영·일상 지향</b>과 <b>프로세스 중심 ↔ 사람 중심</b>을 교차해 역할을 설명한다.</p>
+<div class="scroll"><table class="roles"><thead><tr><th>지향</th><th>프로세스 중심</th><th>사람 중심</th></tr></thead><tbody>
+<tr><th>전략·미래 지향</th><td class="rp1"><b>전략적 파트너</b><br><span class="tag">Strategic Partner</span><p>사업 전략과 인력 계획 연결</p><small>예: 신규 리조트 개장에 필요한 인재 계획</small></td><td class="rp2"><b>변화 주도자</b><br><span class="tag">Change Agent</span><p>조직 변화와 적응 지원</p><small>예: 무인 체크인 도입 시 직원 재교육</small></td></tr>
+<tr><th>운영·일상 지향</th><td class="rp3"><b>행정 전문가</b><br><span class="tag">Administrative Expert</span><p>인사 업무의 정확성과 효율 개선</p><small>예: 급여·근태 처리 절차 개선</small></td><td class="rp4"><b>직원 대변자</b><br><span class="tag">Employee Champion</span><p>직원 의견·근로환경과 고충에 관심</p><small>예: 교대근무 고충과 안전 요구 수렴</small></td></tr>
+</tbody></table></div><p class="muted">네 역할은 조직 상황에 따라 동시에 수행될 수 있다.</p></div>
+</section>
+<section class="panel" id="p4" hidden>
+<div class="card"><div class="kicker">05 · PRACTICE</div><h2>객관식 문제와 해설</h2><p>답을 고른 뒤 해설을 확인하세요.</p><div id="questions"></div><div class="foot no-print"><b id="score" aria-live="polite">응답 0 / 6</b><button id="reset">다시 풀기</button></div></div>
+<div class="card"><h3>서술형 실습</h3><p>관광호텔이 고객 맞춤 서비스를 강화하려 한다. 수직적·수평적 정합성을 각각 설명하고 채용·교육·평가·보상 사례를 제안하시오.</p><details><summary>모범답안과 채점 키워드</summary><p>수직적 정합성은 맞춤 서비스 전략과 직원의 고객 이해·문제 해결 역량을 연결하는 것이다. 수평적 정합성을 위해 해당 역량을 채용과 교육에 반영하고 평가·보상에서도 서비스 품질과 협업 기여를 고려한다.</p><mark>전략 연계 · 역량 · 제도 간 일관성 · 구체적 사례</mark></details></div></section>
+<div class="foot no-print"><button id="back">이전 부분</button><span class="muted" id="position"></span><button id="forward">다음 부분 →</button></div>
+</main>
+<aside class="audio-rail no-print" aria-label="강의 음성 듣기"><div class="audio-box">
+<div class="kicker">AUDIO · 강의 듣기</div><h3>현재 부분 듣기</h3>
+<p class="muted">현재 목차 전체 또는 각 카드의 듣기 버튼으로 음성을 재생합니다.</p>
+<div id="audioStatus" role="status" aria-live="polite">재생 준비</div>
+<div class="audio-controls"><button id="playAudio">▶ 듣기</button><button id="pauseAudio">Ⅱ 일시정지</button><button id="stopAudio">■ 정지</button></div>
+<label for="audioRate">읽기 속도</label><select id="audioRate"><option value="0.8">0.8배 · 천천히</option><option value="1">1.0배 · 보통</option><option value="1.2">1.2배</option><option value="1.5" selected>1.5배 · 기본</option></select>
+<label for="audioVoice">음성 선택</label><select id="audioVoice"><option value="">기본 한국어 음성</option></select>
+<p class="muted">브라우저와 운영체제의 음성 기능을 사용합니다. 한국어 음성의 종류와 지원 여부는 기기에 따라 달라집니다.</p>
+</div></aside></div><footer class="lw">제공된 HRM 요약을 바탕으로 재서술한 교육자료 · 호텔 사례와 연습문제는 학습용 예시 · 인쇄 시 모든 부분 표시</footer>
+<script>
+const names=['HRM 기초','인간관','전략과 정합성','이론적 접근','시험 연습'];let current=0;
+const tabs=document.getElementById('tabs');
+names.forEach((n,i)=>{let b=document.createElement('button');b.className='tab';b.id='tab'+i;b.setAttribute('role','tab');b.setAttribute('aria-controls','p'+i);b.textContent='0'+(i+1)+' '+n;b.onclick=()=>show(i);tabs.append(b)});
+function show(i){current=Math.max(0,Math.min(4,i));names.forEach((n,j)=>{document.getElementById('p'+j).hidden=j!==current;let b=document.getElementById('tab'+j);b.setAttribute('aria-selected',j===current);b.tabIndex=j===current?0:-1});document.getElementById('bar').style.width=(current+1)*20+'%';document.getElementById('position').textContent=(current+1)+' / 5';['prev','back'].forEach(x=>document.getElementById(x).disabled=current===0);['next','forward'].forEach(x=>document.getElementById(x).disabled=current===4);document.getElementById('tab'+current).scrollIntoView({block:'nearest',inline:'nearest'})}
+['prev','back'].forEach(x=>document.getElementById(x).onclick=()=>show(current-1));['next','forward'].forEach(x=>document.getElementById(x).onclick=()=>show(current+1));tabs.addEventListener('keydown',e=>{if(e.key==='ArrowRight'||e.key==='ArrowLeft'){e.preventDefault();show(current+(e.key==='ArrowRight'?1:-1));document.getElementById('tab'+current).focus()}});show(0);
+const cases=[['호텔은 차별화를 선언했지만 채용에서 고객 응대 역량을 전혀 확인하지 않는다.','v','전략과 채용 기준의 연결을 점검한다.'],['팀 협업을 교육하면서 보상은 개인 순위만으로 결정한다.','h','교육과 보상의 기준이 충돌할 수 있다.'],['맞춤 서비스 전략을 추진하지만 교육은 없고 평가도 객실 판매량만 반영한다.','b','전략과 제도의 연결, 교육·평가 간 일관성을 함께 점검한다.']];let ci=0;function renderCase(){document.getElementById('caseText').textContent=cases[ci][0];document.getElementById('caseFeedback').textContent=''}document.querySelectorAll('[data-fit]').forEach(b=>b.onclick=()=>{let c=cases[ci];document.getElementById('caseFeedback').innerHTML='<div class="feedback">'+(b.dataset.fit===c[1]?'정답. ':'다시 살펴보세요. ')+c[2]+'</div>'});document.getElementById('caseNext').onclick=()=>{ci=(ci+1)%cases.length;renderCase()};renderCase();
+const qs=[
+['HRM의 두 목표를 가장 잘 설명한 것은?',['경제적 효율성과 근로생활의 질','인건비 절감과 인력 방출','채용 확대와 조직 규모 확대'],0,'생산성과 구성원의 근로생활을 함께 고려한다.'],
+['비공식 집단과 소속감을 중시하는 관점은?',['경제적 인간','사회적 인간','복합적 인간'],1,'인간관계론은 집단과 사회적 관계에 주목한다.'],
+['직무충실화와 가장 가까운 것은?',['단순 반복 횟수 증가','의사결정 권한과 책임 확대','모든 업무의 감시 강화'],1,'직무충실화는 수직적 책임과 자율성을 확대한다.'],
+['차별화 전략에 맞춰 서비스 역량을 육성하는 것은?',['수직적 정합성','수평적 정합성만','정합성과 무관'],0,'사업 전략과 인사제도의 연결이다.'],
+['팀워크 교육과 개인 순위 보상이 충돌하는 문제는?',['수직적 정합성만','수평적 정합성','직무분석의 빈도'],1,'HR 제도 사이의 일관성을 살펴야 한다.'],
+['인사 관행의 상호 보완적 조합을 강조하는 접근은?',['보편주의','구성적 접근','경제적 인간관'],1,'구성적 접근은 관행의 조합과 적합성을 중시한다.']];
+let answers={};function score(){let n=Object.keys(answers).length,k=Object.keys(answers).filter(i=>answers[i]===qs[i][2]).length;document.getElementById('score').textContent='응답 '+n+' / '+qs.length+' · 정답 '+k}function renderQuiz(){let box=document.getElementById('questions');box.innerHTML='';qs.forEach((q,i)=>{let d=document.createElement('div');d.className='card quiz';let h=document.createElement('h4');h.textContent=(i+1)+'. '+q[0];d.append(h);q[1].forEach((s,j)=>{let l=document.createElement('label'),r=document.createElement('input');r.type='radio';r.name='q'+i;r.value=j;r.onchange=()=>{answers[i]=j;f.className='feedback';f.textContent=(j===q[2]?'정답. ':'오답. 정답 '+(q[2]+1)+'번. ')+q[3];score()};l.append(r,' '+(j+1)+'. '+s);d.append(l)});let f=document.createElement('div');f.setAttribute('aria-live','polite');d.append(f);box.append(d)});score()}document.getElementById('reset').onclick=()=>{answers={};renderQuiz()};renderQuiz();
+
+// 브라우저 음성 합성
+const synth=window.speechSynthesis;
+const statusEl=document.getElementById('audioStatus');
+const playBtn=document.getElementById('playAudio'),pauseBtn=document.getElementById('pauseAudio'),stopBtn=document.getElementById('stopAudio');
+const voiceSelect=document.getElementById('audioVoice'),rateSelect=document.getElementById('audioRate');
+let speechToken=0, speaking=false, paused=false, chunks=[], chunkIndex=0, activeUtterance=null;
+function fillVoices(){
+ if(!synth)return;
+ const selected=voiceSelect.value;voiceSelect.innerHTML='<option value="">기본 한국어 음성</option>';
+ synth.getVoices().filter(v=>/^ko(?:-|_)?/i.test(v.lang)).forEach(v=>{let o=document.createElement('option');o.value=v.voiceURI;o.textContent=v.name;voiceSelect.append(o)});
+ if([...voiceSelect.options].some(o=>o.value===selected))voiceSelect.value=selected;
+}
+function stopReading(message='재생 준비'){
+ speechToken++;speaking=false;paused=false;activeUtterance=null;
+ if(synth)synth.cancel();statusEl.textContent=message;pauseBtn.textContent='Ⅱ 일시정지';
+}
+function getChunks(target){
+ const panel=target||document.getElementById('p'+current),copy=panel.cloneNode(true);
+ copy.querySelectorAll('button,input,select,#caseFeedback,.feedback,.card-audio').forEach(e=>e.remove());
+ copy.hidden=false;copy.style.cssText='position:fixed;left:-10000px;top:0;width:900px;visibility:visible;pointer-events:none';document.body.append(copy);
+ const lines=copy.innerText || copy.textContent;copy.remove();
+ return lines.split(/[\n]+|(?<=[.!?。])\s+/).map(t=>t.trim()).filter(Boolean).flatMap(t=>t.match(/.{1,150}(?:\s|$)|.{1,150}/g)||[t]);
+}
+function speakChunk(token){
+ if(token!==speechToken||!speaking)return;
+ if(chunkIndex>=chunks.length){speaking=false;activeUtterance=null;statusEl.textContent='읽기 완료';return}
+ const u=new SpeechSynthesisUtterance(chunks[chunkIndex]);activeUtterance=u;u.lang='ko-KR';u.rate=Number(rateSelect.value);
+ const v=synth.getVoices().find(v=>v.voiceURI===voiceSelect.value)||synth.getVoices().find(v=>/^ko/i.test(v.lang));if(v)u.voice=v;
+ statusEl.textContent='읽는 중 · '+(chunkIndex+1)+' / '+chunks.length;
+ u.onend=()=>{if(token!==speechToken||!speaking)return;chunkIndex++;speakChunk(token)};
+ u.onerror=e=>{if(token!==speechToken)return;speaking=false;statusEl.textContent='음성 재생 오류 · 기기의 한국어 음성 설정을 확인하세요.'};
+ synth.speak(u);
+}
+function readTarget(target){
+ if(!synth||!window.SpeechSynthesisUtterance)return;
+ stopReading();chunks=getChunks(target);chunkIndex=0;speaking=true;speakChunk(speechToken);
+}
+playBtn.onclick=()=>readTarget();
+function addCardAudio(){
+ document.querySelectorAll('main .card').forEach(card=>{
+  if(card.querySelector(':scope > .card-audio'))return;
+  const button=document.createElement('button');button.type='button';button.className='card-audio no-print';button.textContent='▶ 이 부분 듣기';
+  button.disabled=!synth||!window.SpeechSynthesisUtterance;
+  button.onclick=()=>readTarget(card);
+  card.prepend(button);
+ });
+}
+addCardAudio();
+new MutationObserver(()=>addCardAudio()).observe(document.getElementById('questions'),{childList:true,subtree:false});
+pauseBtn.onclick=()=>{if(!synth||!speaking)return;if(paused){synth.resume();paused=false;pauseBtn.textContent='Ⅱ 일시정지';statusEl.textContent='읽는 중 · '+(chunkIndex+1)+' / '+chunks.length}else{synth.pause();paused=true;pauseBtn.textContent='▶ 계속';statusEl.textContent='일시정지'}};
+stopBtn.onclick=()=>stopReading('재생 정지');
+if(!synth||!window.SpeechSynthesisUtterance){[playBtn,pauseBtn,stopBtn].forEach(b=>b.disabled=true);statusEl.textContent='이 브라우저는 음성 합성을 지원하지 않습니다.'}
+else{fillVoices();synth.addEventListener('voiceschanged',fillVoices)}
+const originalShow=show;
+show=function(i){if(i!==current)stopReading('목차 변경 · 재생 준비');originalShow(i)};
+window.addEventListener('pagehide',()=>stopReading());
+</script></body></html>

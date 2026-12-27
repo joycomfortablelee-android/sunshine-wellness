@@ -1,0 +1,132 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>HRM 노사관계관리</title><style>
+*{box-sizing:border-box}body{margin:0;background:#f3f5f8;color:#182538;font-family:NanumGothic,'나눔고딕','Malgun Gothic',sans-serif;font-size:16px;line-height:1.65}h1,h2,h3,h4,nav{font-family:NanumSquare,'나눔스퀘어','Malgun Gothic',sans-serif}b,strong{font-weight:800}header{background:#172b46;color:white;padding:22px 20px}.lw{max-width:1160px;margin:auto}header h1{margin:3px 0;font-size:clamp(27px,4vw,43px)}header p{margin:3px 0;color:#dae5f2}.eyebrow{font-size:12px;letter-spacing:.12em;font-weight:bold;color:#91d6c9}.sticky{position:sticky;top:0;background:#fff;z-index:3;border-bottom:1px solid #ced7e2;box-shadow:0 2px 6px #172b4610}.navrow{display:flex;align-items:center;gap:7px;padding:8px 12px}.tabs{display:flex;gap:6px;overflow-x:auto;flex:1;scrollbar-width:thin}button{font:inherit;font-weight:700;cursor:pointer;border:1px solid #bdcbd8;background:white;color:#20344d;border-radius:8px;padding:7px 12px;white-space:nowrap}button:hover{background:#e9eff6}button:focus-visible,select:focus-visible{outline:3px solid #bd7600;outline-offset:2px}.tab[aria-selected=true]{background:#203c60;color:white;border-color:#203c60}.progress{height:4px;background:#e1e7ef}.bar{height:100%;background:#218778;transition:width .2s}main{padding:16px 12px 28px}.panel[hidden]{display:none}.card{background:white;border:1px solid #d4dce6;border-radius:13px;padding:18px 20px;margin:0 0 12px}.kicker{font-size:13px;font-weight:bold;color:#315c87;letter-spacing:.06em}h2{font-size:clamp(23px,3vw,32px);margin:2px 0 8px;line-height:1.35}h3{font-size:21px;margin:4px 0 9px}h4{font-size:17px;margin:0 0 4px}p{margin:5px 0 10px}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:10px}.tile{border:1px solid #d5deea;border-radius:10px;padding:13px;background:#f7f9fc}.blue{border-top:4px solid #396ca7}.teal{border-top:4px solid #218778}.purple{border-top:4px solid #7959a8}.amber{border-top:4px solid #bb791a}.tag{display:inline-block;border-radius:5px;background:#e5eef9;color:#234d7a;font-size:13px;font-weight:800;padding:2px 8px}.note{border-left:4px solid #bc851c;background:#fff3cb;padding:9px 12px;border-radius:5px;margin:10px 0}.flow{display:flex;align-items:stretch;gap:6px;overflow:auto;padding:4px 0}.flow .tile{flex:1;min-width:135px;text-align:center}.arrow{align-self:center;font-weight:bold;color:#426383}.scroll{overflow-x:auto}table{width:100%;border-collapse:collapse;font-size:15px}th,td{border-bottom:1px solid #d5deea;text-align:left;padding:9px;vertical-align:top}th{background:#e7eef7;color:#203c60}tr:nth-child(even) td{background:#f7f9fc}details{border:1px solid #d6dfe9;border-radius:8px;padding:9px 12px;margin:7px 0}summary{cursor:pointer;font-weight:800;color:#244c78}mark{background:#ffeb87;color:inherit;padding:1px 3px}.muted{color:#506277;font-size:14px}.foot{display:flex;justify-content:space-between;align-items:center;gap:8px}.quiz label{display:block;padding:5px 8px;border-radius:5px;cursor:pointer}.quiz label:hover{background:#eaf1fa}.feedback{margin-top:8px;padding:8px 11px;background:#e9f4f0;border-radius:6px}.compact p:last-child{margin-bottom:0}button:disabled{opacity:.45;cursor:default}footer{padding:8px 12px 24px;color:#526176;font-size:13px}
+@media(max-width:600px){.card{padding:13px}.navrow{padding:6px}.flow .tile{min-width:145px}body{font-size:15px}}
+@media print{.sticky,.foot,.no-print{display:none!important}.panel[hidden]{display:block!important}body{background:white}.card{break-inside:avoid;border-color:#aaa}header{background:white;color:#182538}header p,.eyebrow{color:#182538}}
+.roles td{width:38%;border:1px solid #d4dce6;padding:14px}.roles th{border:1px solid #d4dce6}.rp1{background:#e6ebff!important}.rp2{background:#e3f4ef!important}.rp3{background:#edf0f5!important}.rp4{background:#fff1d6!important}
+
+/* 넓은 강의 화면과 음성 안내 */
+.lw{max-width:1480px}
+.study-layout{display:grid;grid-template-columns:minmax(0,1fr) 280px;gap:18px;align-items:start;padding:16px 12px 28px}
+.study-layout main{padding:0;min-width:0;width:100%}
+.audio-rail{position:sticky;top:76px;min-width:0}
+.audio-box{background:#fff;border:1px solid #cbd8e7;border-radius:13px;padding:16px;box-shadow:0 3px 12px #172b4610}
+.audio-box h3{margin:0 0 5px}.audio-box button{padding:7px 10px}
+.audio-controls{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0}
+.audio-controls #playAudio{background:#203c60;color:white;border-color:#203c60}
+.audio-box select{width:100%;padding:6px;border:1px solid #bdcbd8;border-radius:6px;font:inherit}
+.audio-box label{display:block;font-size:14px;font-weight:bold;margin:9px 0 3px}
+#audioStatus{font-size:14px;color:#305e58;background:#e7f3ef;border-radius:6px;padding:8px;margin:8px 0}
+@media(min-width:1600px){.study-layout{grid-template-columns:minmax(0,1fr) 300px}}
+@media(max-width:900px){.study-layout{display:flex;flex-direction:column;gap:10px}.audio-rail{position:static;order:-1;width:100%}.study-layout main{width:100%}.audio-box{padding:12px}}
+@media print{.study-layout{display:block;padding:0}.audio-rail{display:none}}
+
+.flow .node{flex:1;min-width:130px;background:#e7eef7;border:1px solid #bed0e5;padding:14px;border-radius:9px;text-align:center;font-weight:bold}
+.card h2{color:#19395e}.card h3{color:#315c87}.card table td,.card table th{border:1px solid #d5deea}.card .grid.two,.grid.two{grid-template-columns:repeat(2,minmax(0,1fr))}.card .grid:not(.two){grid-template-columns:repeat(auto-fit,minmax(180px,1fr))}
+.card .card{background:#f7f9fc}.mint{background:#e3f4eb!important}.peach{background:#fff0df!important}.purple{background:#f0eaff!important}
+@media(max-width:650px){.card .grid.two{grid-template-columns:1fr}}
+
+:root{--reading-size:19px}
+body{font-family:'Malgun Gothic','맑은 고딕','Noto Sans KR','Apple SD Gothic Neo',system-ui,sans-serif;font-size:var(--reading-size);font-weight:500;line-height:1.8;letter-spacing:-.025em;color:#17283c;background:#edf2f8}
+h1,h2,h3,h4,nav{font-family:inherit;font-weight:750;letter-spacing:-.04em}
+h2{font-size:1.7em;color:#173e60}h3{font-size:1.15em;color:#174b75}
+p{word-break:keep-all;overflow-wrap:anywhere}
+.card{padding:22px 25px;box-shadow:0 3px 12px #203a5210}
+table{font-size:.95em;line-height:1.7}th,td{padding:12px 14px;word-break:keep-all;overflow-wrap:anywhere}
+th{color:#173e60;background:#dceaf6;font-weight:750}td:first-child{font-weight:700;color:#234b69}
+.note{color:#49360b;font-weight:650;background:#fff2bf}
+mark{background:#ffeb87;font-weight:750}
+.tile{font-size:1em;line-height:1.7}
+.audio-box{font-size:16px}.audio-box h3{font-size:20px}
+.fonttools{display:flex;gap:8px;align-items:center;flex-wrap:wrap;padding:9px 12px;font-size:16px;font-weight:700;color:#234765}
+.fonttools button{padding:5px 10px}
+@media(max-width:650px){.card{padding:14px}th,td{padding:8px 6px}h2{font-size:1.4em}}
+@media print{.fonttools{display:none}}
+</style></head><body><header><div class="lw"><div class="eyebrow">HUMAN RESOURCE MANAGEMENT · 12</div><h1>노사관계관리</h1><p>Industrial Relations · 호텔·관광경영 강의와 시험 대비</p></div></header><div class="lw fonttools"><span>본문 글자</span><button id="smaller" aria-label="글자 작게">A−</button><span id="fontSize">19px</span><button id="larger" aria-label="글자 크게">A+</button><button id="resetfont">기본 크기</button></div><div class="sticky"><div class="lw"><div class="navrow"><button id="prev" aria-label="이전 부분">‹</button><nav class="tabs" id="tabs" role="tablist" aria-label="강의 목차"></nav><button id="next" aria-label="다음 부분">›</button></div><div class="progress"><div class="bar" id="bar"></div></div></div>
+<div class="lw study-layout"><main><section class="panel" id="p0"><div class="card"><div class="kicker">01 · LABOR RELATIONS</div><h2>노사관계의 본질</h2><p>노사관계는 근로자와 사용자 사이에 형성되는 개별적·집단적 고용 관계다.</p><div class="scroll"><table><tr><th>협력적 관계</th><th>갈등적 관계</th></tr><tr><td>생산 과정에서 공동의 부가가치 창출</td><td>분배 과정에서 임금·근로조건과 이윤의 이해 조정</td></tr></table></div><div class="note">호텔 운영에서는 서비스 개선에 협력하면서 임금 교섭에서는 이해가 다를 수 있다.</div></div></section><section class="panel" id="p1" hidden><div class="card"><div class="kicker">02 · LABOR RELATIONS</div><h2>던롭의 시스템</h2><p>던롭(Dunlop)은 노사관계를 주체, 환경, 공통 이념과 규칙의 관계로 설명한다.</p><div class="scroll"><table><tr><th>요소</th><th>내용</th></tr><tr><td>주체 Actors</td><td>근로자·노조 / 사용자·단체 / 정부</td></tr><tr><td>환경 Context</td><td>기술, 시장·예산, 권력과 지위 관계</td></tr><tr><td>이념 Ideology</td><td>관계의 정당성에 관한 공통 신념</td></tr><tr><td>산출 Output</td><td>법·단체협약·작업장 규칙</td></tr></table></div><div class="note">호텔의 교대근무 규칙은 기술과 시장 조건, 노사 교섭의 영향을 받는다.</div></div></section><section class="panel" id="p2" hidden><div class="card"><div class="kicker">03 · LABOR RELATIONS</div><h2>노동조합의 기능</h2><div class="scroll"><table><tr><th>기능</th><th>내용</th></tr><tr><td>공제적 Mutual Aid</td><td>재해·질병 등에 대한 상호부조</td></tr><tr><td>경제적 Collective Bargaining</td><td>임금·근로조건 교섭</td></tr><tr><td>정치적 Political Action</td><td>노동 관련 입법과 정책에 의견 표명</td></tr></table></div><div class="note">웹 부부의 구분은 노조의 활동 목적을 정리하는 틀이다.</div></div></section><section class="panel" id="p3" hidden><div class="card"><div class="kicker">04 · LABOR RELATIONS</div><h2>노조 조직 형태</h2><div class="scroll"><table><tr><th>형태</th><th>가입 기반</th><th>유의점</th></tr><tr><td>직종별 Craft</td><td>직종·숙련</td><td>직종 간 연대 제약 가능</td></tr><tr><td>산업별 Industrial</td><td>같은 산업</td><td>기업별 사정 반영 필요</td></tr><tr><td>기업별 Enterprise</td><td>개별 기업</td><td>기업 간 격차 가능</td></tr><tr><td>일반 General</td><td>직종·산업을 폭넓게 포괄</td><td>이해관계 조정 필요</td></tr></table></div><div class="note">호텔산업 전체를 포괄하는 노조와 한 호텔의 기업별 노조를 비교해 보자.</div></div></section><section class="panel" id="p4" hidden><div class="card"><div class="kicker">05 · LABOR RELATIONS</div><h2>숍과 체크오프</h2><div class="scroll"><table><tr><th>제도</th><th>핵심 구분</th></tr><tr><td>오픈숍</td><td>조합 가입 여부를 고용 조건으로 삼지 않음</td></tr><tr><td>클로즈드숍</td><td>채용 전 조합원 자격 요구</td></tr><tr><td>유니온숍</td><td>채용 후 일정 조건에서 가입 요구</td></tr><tr><td>에이전시숍</td><td>가입 여부와 별개로 교섭 비용 부담 약정</td></tr><tr><td>프리퍼런셜숍</td><td>조합원 채용 등에 우선권</td></tr><tr><td>메인터넌스숍</td><td>가입한 조합원의 자격 유지 약정</td></tr><tr><td>체크오프</td><td>임금에서 조합비를 공제해 노조에 전달</td></tr></table></div><div class="note">숍 제도는 국가별 법적 허용 범위가 다르다. 체크오프는 조합비 징수 방식이다.</div></div></section><section class="panel" id="p5" hidden><div class="card"><div class="kicker">06 · LABOR RELATIONS</div><h2>단체교섭 구조</h2><div class="scroll"><table><tr><th>구조</th><th>교섭 당사자</th></tr><tr><td>기업별</td><td>개별 기업 노조와 사용자</td></tr><tr><td>통일</td><td>산업·직종 단위 노조와 사용자단체</td></tr><tr><td>대각선</td><td>상급 노조와 개별 사용자</td></tr><tr><td>집단</td><td>복수 노조와 복수 사용자 측 대표</td></tr></table></div></div></section><section class="panel" id="p6" hidden><div class="card"><div class="kicker">07 · LABOR RELATIONS</div><h2>교섭의 네 과정</h2><div class="scroll"><table><tr><th>월튼과 맥커시</th><th>핵심 질문</th></tr><tr><td>분배적 Distributive</td><td>정해진 자원을 어떻게 나눌까?</td></tr><tr><td>통합적 Integrative</td><td>공동 이익을 어떻게 늘릴까?</td></tr><tr><td>태도적 구조화 Attitudinal Structuring</td><td>상호 신뢰와 관계를 어떻게 형성할까?</td></tr><tr><td>조직 내 교섭 Intra-organizational</td><td>각 당사자 내부의 의견을 어떻게 조율할까?</td></tr></table></div><div class="note">임금 배분은 분배적 요소가 크다. 교대제 개선과 서비스 품질을 함께 논의하면 통합적 요소를 찾을 수 있다.</div></div></section><section class="panel" id="p7" hidden><div class="card"><div class="kicker">08 · LABOR RELATIONS</div><h2>쟁의와 대응</h2><div class="scroll"><table><tr><th>주체</th><th>수단</th><th>개념</th></tr><tr><td>근로자 측</td><td>파업</td><td>집단적 노무 제공 중단</td></tr><tr><td>근로자 측</td><td>태업</td><td>작업 능률 저하</td></tr><tr><td>근로자 측</td><td>피케팅·불매운동</td><td>설득 활동·소비자 불매 호소</td></tr><tr><td>사용자 측</td><td>직장폐쇄</td><td>쟁의에 대응한 노무 수령 거부</td></tr><tr><td>사용자 측</td><td>조업 유지</td><td>법적 제한을 검토하며 운영 지속</td></tr></table></div><div class="note">쟁의행위의 정당성, 대체근로 및 직장폐쇄의 요건은 현행 법령과 구체적 사안에 따라 확인한다. 시설 파괴는 정당한 쟁의 수단으로 취급하지 않는다.</div></div></section><section class="panel" id="p8" hidden><div class="card"><div class="kicker">09 · LABOR RELATIONS</div><h2>경영참가</h2><div class="scroll"><table><tr><th>방식</th><th>예</th></tr><tr><td>자본참가</td><td>우리사주, 주식매수선택권</td></tr><tr><td>성과참가</td><td>이익분배, 생산성 향상에 따른 성과배분</td></tr><tr><td>의사결정참가</td><td>노사협의회, 노동이사, 공동결정</td></tr><tr><td>현장 참여</td><td>제안제도, 품질분임조, 자율관리팀</td></tr></table></div><div class="note">스캔론·러커·임프로쉐어는 생산성 향상 성과를 배분하는 대표적 방식이다.</div></div></section><section class="panel" id="p9" hidden><div class="card"><div class="kicker">10 · LABOR RELATIONS</div><h2>부당노동행위</h2><div class="scroll"><table><tr><th>유형</th><th>개념 예시</th></tr><tr><td>불이익 취급</td><td>정당한 조합 활동을 이유로 불이익 부여</td></tr><tr><td>황견계약</td><td>노조 불가입 등을 고용 조건으로 요구</td></tr><tr><td>교섭 거부·해태</td><td>정당한 이유 없는 교섭 거부·지연</td></tr><tr><td>지배·개입</td><td>노조 운영에 부당하게 관여</td></tr><tr><td>경비원조</td><td>노조 자주성을 침해하는 재정 지원 문제</td></tr></table></div><div class="note">법적 판단은 예외와 구체적 사실에 따라 달라진다. 실제 사안은 현행 노동관계법을 확인한다.</div></div></section><section class="panel" id="p10" hidden><div class="card"><div class="kicker">11 · LABOR RELATIONS</div><h2>객관식 연습</h2><div id="quiz"></div><div class="foot"><b id="score"></b><button id="reset">다시 풀기</button></div></div></section><section class="panel" id="p11" hidden><div class="card"><div class="kicker">12 · LABOR RELATIONS</div><h2>서술형 실습</h2><p>호텔의 교대근무 개편을 사례로 분배적 교섭과 통합적 교섭을 비교하시오.</p><details><summary>모범답안</summary><p>분배적 교섭은 한정된 수당을 배분하는 문제에 초점을 둔다. 통합적 교섭은 직원의 예측 가능한 일정과 호텔의 서비스 연속성을 함께 고려한다. 근무표 공동 검토와 시범 운영으로 양측의 관심사를 확인할 수 있다.</p></details><div class="note">채점 예시 · 개념 구분 4점 · 호텔 사례 3점 · 실행 방안 3점</div></div></section><div class="foot no-print"><button id="back">이전 부분</button><span id="position"></span><button id="forward">다음 부분 →</button></div></main><aside class="audio-rail no-print" aria-label="강의 음성 듣기"><div class="audio-box">
+<div class="kicker">AUDIO · 강의 듣기</div><h3>현재 부분 듣기</h3>
+<p class="muted">현재 화면 전체 또는 소제목별로 한국어 음성을 들을 수 있습니다.</p>
+<div id="audioStatus" role="status" aria-live="polite">재생 준비</div>
+<label for="audioPart">듣기 구간</label><select id="audioPart"><option value="all">현재 화면 전체</option></select>
+<div class="audio-controls"><button id="playAudio">▶ 듣기</button><button id="pauseAudio">Ⅱ 일시정지</button><button id="stopAudio">■ 정지</button></div>
+<label for="audioRate">읽기 속도</label><select id="audioRate"><option value="0.8">0.8배 · 천천히</option><option value="1">1.0배 · 보통</option><option value="1.2">1.2배</option><option value="1.5" selected>1.5배</option></select>
+<label for="audioVoice">음성 선택</label><select id="audioVoice"><option value="">기본 한국어 음성</option></select>
+<p class="muted">브라우저와 운영체제의 음성 기능을 사용합니다. 한국어 음성의 종류와 지원 여부는 기기에 따라 달라집니다.</p>
+</div></aside></div><footer class="lw">제공된 노사관계관리 자료 기반 교육용 구성 · b tigerrr, 「[경영학 선지정리] 인적자원관리(HRM)-12.노사관계관리」, 2026. 10. 31. · 호텔 사례와 문제는 학습용 예시 · <a href="https://www.law.go.kr/LSW/lsInfoP.do?lsId=000143" target="_blank" rel="noopener">국가법령정보센터 노동조합 및 노동관계조정법</a></footer><script>const names=["노사관계의 본질", "던롭의 시스템", "노동조합의 기능", "노조 조직 형태", "숍과 체크오프", "단체교섭 구조", "교섭의 네 과정", "쟁의와 대응", "경영참가", "부당노동행위", "객관식 연습", "서술형 실습"];let current=0;
+const tabs=document.getElementById('tabs');
+names.forEach((n,i)=>{let b=document.createElement('button');b.className='tab';b.id='tab'+i;b.setAttribute('role','tab');b.textContent=String(i+1).padStart(2,'0')+' '+n;b.onclick=()=>show(i);tabs.append(b)});
+function show(i){current=Math.max(0,Math.min(names.length-1,i));names.forEach((n,j)=>{document.getElementById('p'+j).hidden=j!==current;document.getElementById('tab'+j).setAttribute('aria-selected',j===current)});document.getElementById('bar').style.width=(current+1)*100/names.length+'%';document.getElementById('position').textContent=(current+1)+' / '+names.length;['prev','back'].forEach(x=>document.getElementById(x).disabled=current===0);['next','forward'].forEach(x=>document.getElementById(x).disabled=current===names.length-1);document.getElementById('tab'+current).scrollIntoView({block:'nearest',inline:'nearest'})}
+['prev','back'].forEach(x=>document.getElementById(x).onclick=()=>show(current-1));['next','forward'].forEach(x=>document.getElementById(x).onclick=()=>show(current+1));
+const qs=[["던롭 모형의 산출물은?", ["규칙", "직무순환", "경력닻"], 0, "규칙이 시스템의 산출물이다."], ["조합원 상호부조는?", ["정치적 기능", "공제적 기능", "경제적 기능"], 1, "재해·질병 지원은 공제 기능이다."], ["채용 전 조합원 자격을 요구하는 숍은?", ["오픈숍", "클로즈드숍", "유니온숍"], 1, "클로즈드숍은 채용 전 자격과 관련된다."], ["공동 이익을 찾는 교섭은?", ["분배적", "통합적", "조직 내"], 1, "통합적 교섭은 공동 이익을 탐색한다."], ["조합비를 임금에서 공제하는 제도는?", ["체크오프", "직장폐쇄", "대각선 교섭"], 0, "체크오프는 조합비 공제 방식이다."], ["직접적인 성과배분 참여는?", ["자본참가", "성과참가", "의사결정참가"], 1, "성과참가는 이익이나 생산성 성과 배분과 관련된다."]];let answers={};
+function renderQuiz(){let box=document.getElementById('quiz');box.innerHTML='';qs.forEach(([t,opts,right,why],i)=>{let d=document.createElement('div');d.className='tile';d.style.marginBottom='12px';let h=document.createElement('h3');h.textContent=(i+1)+'. '+t;d.append(h);opts.forEach((o,j)=>{let b=document.createElement('button');b.style.display='block';b.style.margin='5px 0';b.textContent=(j+1)+'. '+o;b.onclick=()=>{answers[i]=j;renderQuiz()};d.append(b)});if(i in answers){let f=document.createElement('div');f.className='feedback';f.textContent=(answers[i]===right?'정답 · ':'오답 · 정답 '+(right+1)+'번 · ')+why;d.append(f)}box.append(d)});document.getElementById('score').textContent='응답 '+Object.keys(answers).length+' / '+qs.length+' · 정답 '+Object.keys(answers).filter(i=>answers[i]===qs[i][2]).length}
+document.getElementById('reset').onclick=()=>{answers={};renderQuiz()};renderQuiz();
+// 브라우저 음성 합성
+const synth=window.speechSynthesis;
+const statusEl=document.getElementById('audioStatus');
+const playBtn=document.getElementById('playAudio'),pauseBtn=document.getElementById('pauseAudio'),stopBtn=document.getElementById('stopAudio');
+const voiceSelect=document.getElementById('audioVoice'),rateSelect=document.getElementById('audioRate');
+let speechToken=0, speaking=false, paused=false, chunks=[], chunkIndex=0, activeUtterance=null;
+function fillVoices(){
+ if(!synth)return;
+ const selected=voiceSelect.value;voiceSelect.innerHTML='<option value="">기본 한국어 음성</option>';
+ synth.getVoices().filter(v=>/^ko(?:-|_)?/i.test(v.lang)).forEach(v=>{let o=document.createElement('option');o.value=v.voiceURI;o.textContent=v.name;voiceSelect.append(o)});
+ if([...voiceSelect.options].some(o=>o.value===selected))voiceSelect.value=selected;
+}
+function stopReading(message='재생 준비'){
+ speechToken++;speaking=false;paused=false;activeUtterance=null;
+ if(synth)synth.cancel();statusEl.textContent=message;pauseBtn.textContent='Ⅱ 일시정지';
+}
+const partSelect=document.getElementById('audioPart');
+let audioParts=[];
+function collectParts(){
+ const panel=document.getElementById('p'+current);
+ audioParts=[];
+ panel.querySelectorAll('.card').forEach(card=>{
+   const headings=[...card.querySelectorAll('h2,h3')];
+   if(!headings.length)return;
+   const first=headings[0];
+   if(headings.length===1){audioParts.push({title:first.textContent.trim(),text:card.innerText});return}
+   headings.forEach((h,i)=>{
+     const range=document.createRange();range.setStartBefore(h);
+     if(headings[i+1])range.setEndBefore(headings[i+1]);else range.setEndAfter(card.lastChild);
+     const frag=range.cloneContents();const box=document.createElement('div');box.append(frag);
+     audioParts.push({title:h.textContent.trim(),text:box.textContent});
+   });
+ });
+ partSelect.innerHTML='<option value="all">현재 화면 전체</option>';
+ audioParts.forEach((p,i)=>{let o=document.createElement('option');o.value=String(i);o.textContent=(i+1)+'. '+p.title;partSelect.append(o)});
+}
+function getChunks(){
+ const panel=document.getElementById('p'+current);
+ let lines;
+ if(partSelect.value==='all')lines=panel.innerText;
+ else lines=audioParts[Number(partSelect.value)]?.text||'';
+ return lines.split(/[\n]+|(?<=[.!?。])\s+/).map(t=>t.trim()).filter(Boolean).flatMap(t=>t.match(/.{1,150}(?:\s|$)|.{1,150}/g)||[t]);
+}
+partSelect.onchange=()=>stopReading('구간 변경 · 재생 준비');
+function speakChunk(token){
+ if(token!==speechToken||!speaking)return;
+ if(chunkIndex>=chunks.length){speaking=false;activeUtterance=null;statusEl.textContent='읽기 완료';return}
+ const u=new SpeechSynthesisUtterance(chunks[chunkIndex]);activeUtterance=u;u.lang='ko-KR';u.rate=Number(rateSelect.value);
+ const v=synth.getVoices().find(v=>v.voiceURI===voiceSelect.value)||synth.getVoices().find(v=>/^ko/i.test(v.lang));if(v)u.voice=v;
+ statusEl.textContent='읽는 중 · '+(chunkIndex+1)+' / '+chunks.length;
+ u.onend=()=>{if(token!==speechToken||!speaking)return;chunkIndex++;speakChunk(token)};
+ u.onerror=e=>{if(token!==speechToken)return;speaking=false;statusEl.textContent='음성 재생 오류 · 기기의 한국어 음성 설정을 확인하세요.'};
+ synth.speak(u);
+}
+playBtn.onclick=()=>{if(!synth||!window.SpeechSynthesisUtterance)return;stopReading();chunks=getChunks();chunkIndex=0;speaking=true;speakChunk(speechToken)};
+pauseBtn.onclick=()=>{if(!synth||!speaking)return;if(paused){synth.resume();paused=false;pauseBtn.textContent='Ⅱ 일시정지';statusEl.textContent='읽는 중 · '+(chunkIndex+1)+' / '+chunks.length}else{synth.pause();paused=true;pauseBtn.textContent='▶ 계속';statusEl.textContent='일시정지'}};
+stopBtn.onclick=()=>stopReading('재생 정지');
+if(!synth||!window.SpeechSynthesisUtterance){[playBtn,pauseBtn,stopBtn].forEach(b=>b.disabled=true);statusEl.textContent='이 브라우저는 음성 합성을 지원하지 않습니다.'}
+else{fillVoices();synth.addEventListener('voiceschanged',fillVoices)}
+const originalShow=show;
+show=function(i){if(i!==current)stopReading('목차 변경 · 재생 준비');originalShow(i);collectParts()};
+collectParts();
+window.addEventListener('pagehide',()=>stopReading());
+show(0);
+</script><script>
+let readingSize=19;
+function changeSize(n){readingSize=Math.max(16,Math.min(26,n));document.documentElement.style.setProperty('--reading-size',readingSize+'px');document.getElementById('fontSize').textContent=readingSize+'px';document.getElementById('smaller').disabled=readingSize===16;document.getElementById('larger').disabled=readingSize===26}
+document.getElementById('smaller').onclick=()=>changeSize(readingSize-1);
+document.getElementById('larger').onclick=()=>changeSize(readingSize+1);
+document.getElementById('resetfont').onclick=()=>changeSize(19);
+</script></body></html>

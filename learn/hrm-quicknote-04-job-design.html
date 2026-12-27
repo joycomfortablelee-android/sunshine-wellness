@@ -1,0 +1,160 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>HRM 직무설계</title><style>
+*{box-sizing:border-box}body{margin:0;background:#f3f5f8;color:#182538;font-family:NanumGothic,'나눔고딕','Malgun Gothic',sans-serif;font-size:16px;line-height:1.65}h1,h2,h3,h4,nav{font-family:NanumSquare,'나눔스퀘어','Malgun Gothic',sans-serif}b,strong{font-weight:800}header{background:#172b46;color:white;padding:22px 20px}.lw{max-width:1160px;margin:auto}header h1{margin:3px 0;font-size:clamp(27px,4vw,43px)}header p{margin:3px 0;color:#dae5f2}.eyebrow{font-size:12px;letter-spacing:.12em;font-weight:bold;color:#91d6c9}.sticky{position:sticky;top:0;background:#fff;z-index:3;border-bottom:1px solid #ced7e2;box-shadow:0 2px 6px #172b4610}.navrow{display:flex;align-items:center;gap:7px;padding:8px 12px}.tabs{display:flex;gap:6px;overflow-x:auto;flex:1;scrollbar-width:thin}button{font:inherit;font-weight:700;cursor:pointer;border:1px solid #bdcbd8;background:white;color:#20344d;border-radius:8px;padding:7px 12px;white-space:nowrap}button:hover{background:#e9eff6}button:focus-visible,select:focus-visible{outline:3px solid #bd7600;outline-offset:2px}.tab[aria-selected=true]{background:#203c60;color:white;border-color:#203c60}.progress{height:4px;background:#e1e7ef}.bar{height:100%;background:#218778;transition:width .2s}main{padding:16px 12px 28px}.panel[hidden]{display:none}.card{background:white;border:1px solid #d4dce6;border-radius:13px;padding:18px 20px;margin:0 0 12px}.kicker{font-size:13px;font-weight:bold;color:#315c87;letter-spacing:.06em}h2{font-size:clamp(23px,3vw,32px);margin:2px 0 8px;line-height:1.35}h3{font-size:21px;margin:4px 0 9px}h4{font-size:17px;margin:0 0 4px}p{margin:5px 0 10px}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:10px}.tile{border:1px solid #d5deea;border-radius:10px;padding:13px;background:#f7f9fc}.blue{border-top:4px solid #396ca7}.teal{border-top:4px solid #218778}.purple{border-top:4px solid #7959a8}.amber{border-top:4px solid #bb791a}.tag{display:inline-block;border-radius:5px;background:#e5eef9;color:#234d7a;font-size:13px;font-weight:800;padding:2px 8px}.note{border-left:4px solid #bc851c;background:#fff3cb;padding:9px 12px;border-radius:5px;margin:10px 0}.flow{display:flex;align-items:stretch;gap:6px;overflow:auto;padding:4px 0}.flow .tile{flex:1;min-width:135px;text-align:center}.arrow{align-self:center;font-weight:bold;color:#426383}.scroll{overflow-x:auto}table{width:100%;border-collapse:collapse;font-size:15px}th,td{border-bottom:1px solid #d5deea;text-align:left;padding:9px;vertical-align:top}th{background:#e7eef7;color:#203c60}tr:nth-child(even) td{background:#f7f9fc}details{border:1px solid #d6dfe9;border-radius:8px;padding:9px 12px;margin:7px 0}summary{cursor:pointer;font-weight:800;color:#244c78}mark{background:#ffeb87;color:inherit;padding:1px 3px}.muted{color:#506277;font-size:14px}.foot{display:flex;justify-content:space-between;align-items:center;gap:8px}.quiz label{display:block;padding:5px 8px;border-radius:5px;cursor:pointer}.quiz label:hover{background:#eaf1fa}.feedback{margin-top:8px;padding:8px 11px;background:#e9f4f0;border-radius:6px}.compact p:last-child{margin-bottom:0}button:disabled{opacity:.45;cursor:default}footer{padding:8px 12px 24px;color:#526176;font-size:13px}
+@media(max-width:600px){.card{padding:13px}.navrow{padding:6px}.flow .tile{min-width:145px}body{font-size:15px}}
+@media print{.sticky,.foot,.no-print{display:none!important}.panel[hidden]{display:block!important}body{background:white}.card{break-inside:avoid;border-color:#aaa}header{background:white;color:#182538}header p,.eyebrow{color:#182538}}
+.roles td{width:38%;border:1px solid #d4dce6;padding:14px}.roles th{border:1px solid #d4dce6}.rp1{background:#e6ebff!important}.rp2{background:#e3f4ef!important}.rp3{background:#edf0f5!important}.rp4{background:#fff1d6!important}
+
+/* 넓은 강의 화면과 음성 안내 */
+.lw{max-width:1480px}
+.study-layout{display:grid;grid-template-columns:minmax(0,1fr) 280px;gap:18px;align-items:start;padding:16px 12px 28px}
+.study-layout main{padding:0;min-width:0;width:100%}
+.audio-rail{position:sticky;top:76px;min-width:0}
+.audio-box{background:#fff;border:1px solid #cbd8e7;border-radius:13px;padding:16px;box-shadow:0 3px 12px #172b4610}
+.audio-box h3{margin:0 0 5px}.audio-box button{padding:7px 10px}
+.audio-controls{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0}
+.audio-controls #playAudio{background:#203c60;color:white;border-color:#203c60}
+.audio-box select{width:100%;padding:6px;border:1px solid #bdcbd8;border-radius:6px;font:inherit}
+.audio-box label{display:block;font-size:14px;font-weight:bold;margin:9px 0 3px}
+#audioStatus{font-size:14px;color:#305e58;background:#e7f3ef;border-radius:6px;padding:8px;margin:8px 0}
+@media(min-width:1600px){.study-layout{grid-template-columns:minmax(0,1fr) 300px}}
+@media(max-width:900px){.study-layout{display:flex;flex-direction:column;gap:10px}.audio-rail{position:static;order:-1;width:100%}.study-layout main{width:100%}.audio-box{padding:12px}}
+@media print{.study-layout{display:block;padding:0}.audio-rail{display:none}}
+
+.flow .node{flex:1;min-width:130px;background:#e7eef7;border:1px solid #bed0e5;padding:14px;border-radius:9px;text-align:center;font-weight:bold}
+.card h2{color:#19395e}.card h3{color:#315c87}.card table td,.card table th{border:1px solid #d5deea}.card .grid.two,.grid.two{grid-template-columns:repeat(2,minmax(0,1fr))}.card .grid:not(.two){grid-template-columns:repeat(auto-fit,minmax(180px,1fr))}
+.card .card{background:#f7f9fc}.mint{background:#e3f4eb!important}.peach{background:#fff0df!important}.purple{background:#f0eaff!important}
+@media(max-width:650px){.card .grid.two{grid-template-columns:1fr}}
+</style></head><body><header><div class="lw"><div class="eyebrow">HUMAN RESOURCE MANAGEMENT · 04</div><h1>직무설계</h1><p>Job Design · 호텔·관광경영 강의와 시험 대비</p></div></header><div class="sticky"><div class="lw"><div class="navrow"><button id="prev" aria-label="이전 부분">‹</button><nav class="tabs" id="tabs" role="tablist" aria-label="강의 목차"></nav><button id="next" aria-label="다음 부분">›</button></div><div class="progress"><div class="bar" id="bar"></div></div></div>
+<div class="lw study-layout"><main><section class="panel" id="p0"><div class="card"><div class="eyebrow">01 · OVERVIEW</div><h2>직무설계의 목적</h2>
+<div class="grid two"><div class="card"><h3>직무분석 Job Analysis</h3>현재 업무의 내용과 수행 요건을 파악한다. 직무기술서와 직무명세서가 대표 산출물이다.</div><div class="card mint"><h3>직무설계 Job Design</h3>과업, 수행 방법, 관계, 권한을 구성한다. 조직 효율과 구성원 만족을 함께 고려한다.</div></div>
+<div class="flow"><div class="node">현재 직무 파악</div><span class="arrow">→</span><div class="node">과업·권한 설계</div><span class="arrow">→</span><div class="node">성과·만족 점검</div></div>
+<div class="note"><b>호텔 사례</b> 프런트의 체크인 업무를 분석한 뒤, 반복 입력은 줄이고 직원이 객실 문제를 해결할 권한을 어디까지 가질지 결정한다.</div>
+<h3>학습 목표</h3><ul><li>직무설계 기법의 차이를 설명한다.</li><li>직무특성과 심리상태의 연결을 구분한다.</li><li>호텔 서비스 문제에 적합한 설계 방식을 제안한다.</li></ul></div></section><section class="panel" id="p1" hidden><div class="card"><div class="eyebrow">02 · APPROACHES</div><h2>직무설계 접근의 변화</h2>
+<div class="grid"><div class="card"><h3>과학적 관리</h3><small>Taylor</small><p>작업을 분석하고 표준화하여 효율을 높인다.</p>반복이 지나치면 단조로움이 생길 수 있다.</div><div class="card peach"><h3>인간관계 접근</h3><small>Mayo</small><p>사회적 관계, 인정, 비공식 집단의 역할을 살핀다.</p>작업 환경과 집단 관계에 주목한다.</div><div class="card mint"><h3>동기 중심 접근</h3><small>Herzberg · Hackman &amp; Oldham</small><p>과업의 의미, 자율성, 피드백을 통해 내재적 동기를 고려한다.</p></div></div>
+<div class="note">접근법은 시대에 따라 발전했지만 현장에서는 함께 활용된다. 호텔 위생 절차의 표준화와 직원의 자율적 고객 응대는 양립할 수 있다.</div></div></section><section class="panel" id="p2" hidden><div class="card"><div class="eyebrow">03 · INDIVIDUAL DESIGN</div><h2>순환·확대·충실화 비교</h2>
+<div class="scroll"><table><tr><th>구분</th><th>직무순환 Rotation</th><th>직무확대 Enlargement</th><th>직무충실화 Enrichment</th></tr>
+<tr><th>핵심</th><td>시간에 따라 다른 직무 경험</td><td>같은 수준의 과업 범위 확대</td><td>계획·판단·통제 권한 확대</td></tr>
+<tr><th>방향</th><td>직무 간 이동</td><td>수평적 확대</td><td>수직적 심화</td></tr>
+<tr><th>호텔 예</th><td>프런트와 예약 부서 교대 근무</td><td>체크인과 부대시설 안내를 함께 담당</td><td>직원이 정해진 범위 안에서 객실 변경을 판단</td></tr>
+<tr><th>주의</th><td>훈련 비용과 전문성 저하 가능성</td><td>권한 없이 업무량만 늘어날 위험</td><td>책임 부담과 관리자 저항 가능성</td></tr></table></div>
+<div class="flow"><div class="node">순환<br>직무 A ↔ B</div><div class="node">확대<br>실행 과업 A + B</div><div class="node">충실화<br>계획 → 실행 → 평가</div></div>
+<div class="note"><mark>판별 기준은 권한의 변화</mark>다. 충실화는 실제로 과업 범위도 넓힐 수 있다.</div></div></section><section class="panel" id="p3" hidden><div class="card"><div class="eyebrow">04 · TEAM DESIGN</div><h2>팀 단위 직무설계</h2>
+<div class="grid two"><div class="card mint"><h3>자율관리 작업팀</h3>팀이 과업 배분, 일정, 품질 점검 등을 맡는다. 호텔 연회팀이 행사 준비와 현장 문제를 조정하는 경우를 생각해 보자.</div><div class="card"><h3>통합적 작업팀</h3>생산·검사·유지 기능을 팀 안에서 연계한다. 팀의 공동 결과와 역할 조정이 중요하다.</div><div class="card peach"><h3>교차훈련 Cross-training</h3>서로의 업무를 배워 결원이나 성수기에 대응한다. 숙련 기준을 확인해야 한다.</div><div class="card purple"><h3>사회기술시스템 STS</h3>기술·공정과 사람·관계를 함께 최적화한다. 예약 시스템 도입 때 직원 역할과 협업도 함께 설계한다.</div></div>
+<div class="note">자율관리에는 역할 합의와 갈등 조정이 필요하다. 팀에 권한을 주는 것만으로 성과가 보장되지는 않는다.</div></div></section><section class="panel" id="p4" hidden><div class="card"><div class="eyebrow">05 · FLEXIBLE WORK</div><h2>근무시간과 장소의 유연화</h2>
+<div class="scroll"><table><tr><th>제도</th><th>방식</th><th>호텔 적용 시 점검</th></tr>
+<tr><td>선택적 근무시간 Flextime</td><td>합의된 조건 안에서 출퇴근 시간 선택</td><td>고객 응대 공백, 협업 시간</td></tr>
+<tr><td>압축근무 Compressed Workweek</td><td>주간 근무일을 줄이고 하루 근무시간을 늘리는 방식</td><td>피로, 안전, 근로시간 관련 법령</td></tr>
+<tr><td>직무공유 Job Sharing</td><td>한 직무를 둘 이상의 근로자가 나누어 수행</td><td>인수인계와 책임 분담</td></tr>
+<tr><td>원격근무 Telecommuting</td><td>정보통신기술을 이용해 사업장 밖에서 근무</td><td>예약·마케팅 업무 적합성, 개인정보 보호</td></tr></table></div>
+<div class="note">표의 명칭은 일반적인 HRM 개념이다. 한국의 탄력적·선택적 근로시간제는 법적 요건이 서로 다르므로 실제 도입 시 별도로 확인한다.</div></div></section><section class="panel" id="p5" hidden><div class="card"><div class="eyebrow">06 · JOB CHARACTERISTICS MODEL</div><h2>직무특성이론 JCM</h2><p>Hackman &amp; Oldham은 직무특성이 심리상태를 거쳐 동기와 성과에 연결되는 과정을 설명한다.</p>
+<div class="scroll"><table><tr><th>핵심 직무특성</th><th></th><th>중요 심리상태</th></tr>
+<tr><td>기술 다양성 · 과업 정체성 · 과업 중요성<br><small>Skill Variety · Task Identity · Task Significance</small></td><td>→</td><td>경험된 의미감<br><small>Experienced Meaningfulness</small></td></tr>
+<tr><td>자율성 Autonomy</td><td>→</td><td>경험된 책임감<br><small>Experienced Responsibility</small></td></tr>
+<tr><td>피드백 Feedback</td><td>→</td><td>결과에 대한 지식<br><small>Knowledge of Results</small></td></tr></table></div>
+<div class="flow"><div class="node">직무특성</div><span class="arrow">→</span><div class="node">심리상태</div><span class="arrow">→</span><div class="node">내재적 동기·만족·성과</div></div>
+<div class="note"><b>조건</b> 성장욕구 강도, 지식과 기술, 직무 맥락 만족도가 관계에 영향을 줄 수 있다. 모든 직원에게 같은 효과가 보장되지는 않는다.</div>
+<details><summary>호텔 사례 보기</summary>직원이 예약부터 퇴실까지 고객 경험을 담당하면 과업 정체성이 높아질 수 있다. 고객 문제 해결 재량은 자율성을, 고객 만족 결과 확인은 피드백을 높이는 설계 예다.</details></div></section><section class="panel" id="p6" hidden><div class="card"><div class="eyebrow">07 · MOTIVATING POTENTIAL</div><h2>잠재적 동기지수 MPS</h2>
+<div class="card purple"><h3>MPS = [(기술 다양성 + 과업 정체성 + 과업 중요성) ÷ 3] × 자율성 × 피드백</h3></div>
+<p>아래 값을 바꾸어 곱셈 항의 영향을 살펴보세요. 학습용 1~7점 예시입니다.</p>
+<div id="sliders"></div><div class="card mint"><h3 id="mps" aria-live="polite"></h3><div id="calc"></div></div>
+<div class="note">자율성과 피드백은 곱셈 항이다. 둘 중 하나가 낮으면 지수가 크게 낮아진다. MPS는 실제 성과를 확정하는 점수가 아니다.</div></div></section><section class="panel" id="p7" hidden><div class="card"><div class="eyebrow">08 · PROCESS</div><h2>BPR과 지속적 개선</h2>
+<div class="grid two"><div class="card"><h3>BPR</h3><small>Business Process Reengineering</small><p>비용·품질·서비스·속도의 큰 개선을 목표로 업무 흐름을 근본적으로 검토한다.</p></div><div class="card mint"><h3>지속적 개선</h3><small>Kaizen · TQM</small><p>현장의 참여와 품질 관리를 통해 문제를 지속적으로 개선한다. TQM은 조직 전반의 품질 관리도 포함한다.</p></div></div>
+<div class="flow"><div class="node">예약 접수</div><span class="arrow">→</span><div class="node">객실 배정</div><span class="arrow">→</span><div class="node">체크인</div><span class="arrow">→</span><div class="node">문제 해결</div></div>
+<div class="note">호텔의 중복 입력과 부서 간 대기를 없애도록 예약부터 체크인까지의 흐름을 다시 설계하는 것은 BPR의 예다. 기존 체크인 안내 문구를 지속적으로 개선하는 것은 점진적 개선의 예다.</div>
+<table><tr><th>비교</th><th>BPR</th><th>카이젠·지속 개선</th></tr><tr><td>변화 폭</td><td>근본적·큰 변화 지향</td><td>지속적·누적 개선 지향</td></tr><tr><td>위험</td><td>전환 비용과 실행 위험이 클 수 있음</td><td>작은 개선의 축적에 시간 필요</td></tr></table></div></section><section class="panel" id="p8" hidden><div class="card"><div class="eyebrow">09 · PRACTICE</div><h2>객관식 6문항</h2><p>답을 선택하면 해설이 표시됩니다.</p><div id="quiz"></div><div class="foot"><b id="score">응답 0 / 6</b><button id="reset">다시 풀기</button></div></div></section><section class="panel" id="p9" hidden><div class="card"><div class="eyebrow">10 · APPLICATION</div><h2>서술형 실습과 채점 기준</h2>
+<div class="card peach"><h3>문제</h3>관광호텔에서 고객 불만 처리 시간이 길다. 직무확대와 직무충실화를 비교하고, JCM을 활용하여 개선안을 제시하시오.</div>
+<details><summary>모범답안 보기</summary><p>직무확대는 유사 수준의 고객 안내 업무를 추가하는 방식이다. 직무충실화는 직원에게 일정 범위의 문제 해결 권한을 부여한다. 자율성이 책임감을 높이고, 처리 결과를 확인할 피드백이 결과에 대한 이해를 도울 수 있다. 권한 한도와 교육을 마련하고 처리 시간·고객 만족·직원 부담을 함께 점검한다.</p></details>
+<table><tr><th>채점 요소</th><th>배점 예시</th></tr><tr><td>수평·수직 차이</td><td>3점</td></tr><tr><td>직무특성과 심리상태 연결</td><td>3점</td></tr><tr><td>구체적 호텔 적용</td><td>2점</td></tr><tr><td>조건과 점검 지표</td><td>2점</td></tr></table>
+<h3>참고자료</h3><ul><li>Hackman, J. R., &amp; Oldham, G. R. (1976). Motivation through the design of work. <i>Organizational Behavior and Human Performance, 16</i>, 250–279.</li><li>Herzberg, F., Mausner, B., &amp; Snyderman, B. B. (1959). <i>The Motivation to Work.</i></li><li>Hammer, M., &amp; Champy, J. (1993). <i>Reengineering the Corporation.</i></li></ul>
+</div></section><div class="foot no-print"><button id="back">이전 부분</button><span id="position"></span><button id="forward">다음 부분 →</button></div></main><aside class="audio-rail no-print" aria-label="강의 음성 듣기"><div class="audio-box">
+<div class="kicker">AUDIO · 강의 듣기</div><h3>현재 부분 듣기</h3>
+<p class="muted">현재 화면 전체 또는 소제목별로 한국어 음성을 들을 수 있습니다.</p>
+<div id="audioStatus" role="status" aria-live="polite">재생 준비</div>
+<label for="audioPart">듣기 구간</label><select id="audioPart"><option value="all">현재 화면 전체</option></select>
+<div class="audio-controls"><button id="playAudio">▶ 듣기</button><button id="pauseAudio">Ⅱ 일시정지</button><button id="stopAudio">■ 정지</button></div>
+<label for="audioRate">읽기 속도</label><select id="audioRate"><option value="0.8">0.8배 · 천천히</option><option value="1">1.0배 · 보통</option><option value="1.2">1.2배</option><option value="1.5" selected>1.5배</option></select>
+<label for="audioVoice">음성 선택</label><select id="audioVoice"><option value="">기본 한국어 음성</option></select>
+<p class="muted">브라우저와 운영체제의 음성 기능을 사용합니다. 한국어 음성의 종류와 지원 여부는 기기에 따라 달라집니다.</p>
+</div></aside></div><footer class="lw">첨부 직무설계 자료 기반 교육용 구성 · 호텔 사례와 문제는 학습용 예시</footer><script>const names=["개념", "접근법", "개인 설계", "팀 설계", "유연근무", "JCM", "MPS", "BPR", "객관식", "서술형"];let current=0;
+const tabs=document.getElementById('tabs');
+names.forEach((n,i)=>{let b=document.createElement('button');b.className='tab';b.id='tab'+i;b.setAttribute('role','tab');b.textContent=String(i+1).padStart(2,'0')+' '+n;b.onclick=()=>show(i);tabs.append(b)});
+function show(i){current=Math.max(0,Math.min(names.length-1,i));names.forEach((n,j)=>{document.getElementById('p'+j).hidden=j!==current;document.getElementById('tab'+j).setAttribute('aria-selected',j===current)});document.getElementById('bar').style.width=(current+1)*100/names.length+'%';document.getElementById('position').textContent=(current+1)+' / '+names.length;['prev','back'].forEach(x=>document.getElementById(x).disabled=current===0);['next','forward'].forEach(x=>document.getElementById(x).disabled=current===names.length-1);document.getElementById('tab'+current).scrollIntoView({block:'nearest',inline:'nearest'})}
+['prev','back'].forEach(x=>document.getElementById(x).onclick=()=>show(current-1));['next','forward'].forEach(x=>document.getElementById(x).onclick=()=>show(current+1));
+const labels=['기술 다양성','과업 정체성','과업 중요성','자율성','피드백'];const values=[5,5,5,4,4];
+function calc(){let a=(values[0]+values[1]+values[2])/3;document.getElementById('mps').textContent='MPS '+(a*values[3]*values[4]).toFixed(1);document.getElementById('calc').textContent='평균 '+a.toFixed(2)+' × '+values[3]+' × '+values[4];}
+labels.forEach((n,i)=>{let d=document.createElement('div');d.style.margin='8px 0';d.innerHTML='<label>'+n+' <b>'+values[i]+'</b> <input style="width:50%;vertical-align:middle" type="range" min="1" max="7" value="'+values[i]+'"></label>';d.querySelector('input').oninput=e=>{values[i]=+e.target.value;d.querySelector('b').textContent=values[i];calc()};document.getElementById('sliders').append(d)});calc();
+const questions=[
+['직무충실화의 대표 특징은?',['유사 과업 수 증가','계획과 통제 권한 위임','정기적인 부서 이동','출퇴근 시간 선택'],1,'충실화는 자율성과 책임을 높이는 수직적 심화다.'],
+['프런트와 예약 부서를 일정 주기로 이동하는 방식은?',['직무순환','직무확대','직무공유','BPR'],0,'직무순환은 시간에 따라 다른 직무를 경험한다.'],
+['같은 수준의 안내 과업을 추가하는 방식은?',['직무충실화','직무공유','직무확대','사회기술시스템'],2,'확대는 수평적으로 과업 범위를 넓힌다.'],
+['JCM에서 자율성과 직접 연결되는 심리상태는?',['의미감','책임감','결과 지식','조직 공정성'],1,'자율성은 직무 결과에 대한 책임감 경험과 연결된다.'],
+['MPS의 곱셈 항에 해당하는 조합은?',['기술 다양성과 정체성','중요성과 기술 다양성','자율성과 피드백','정체성과 중요성'],2,'세 가지 의미감 관련 특성의 평균에 자율성과 피드백을 곱한다.'],
+['예약부터 체크인까지 전체 흐름의 근본적 개선을 지향하는 접근은?',['직무순환','직무공유','교차훈련','BPR'],3,'BPR은 프로세스 전체를 대상으로 큰 성과 개선을 지향한다.']];
+let answers={};
+function renderQuiz(){let q=document.getElementById('quiz');q.innerHTML='';questions.forEach(([title,opts,right,why],i)=>{let d=document.createElement('div');d.className='question';let h=document.createElement('h3');h.textContent=(i+1)+'. '+title;d.append(h);opts.forEach((o,j)=>{let b=document.createElement('button');b.className='option';b.textContent=(j+1)+'. '+o;if(i in answers){if(j===right)b.classList.add('correct');else if(j===answers[i])b.classList.add('wrong')}b.onclick=()=>{answers[i]=j;renderQuiz()};d.append(b)});if(i in answers){let a=document.createElement('div');a.className='answer';a.textContent=(answers[i]===right?'정답 · ':'오답 · 정답 '+(right+1)+'번 · ')+why;d.append(a)}q.append(d)});let n=Object.keys(answers).length;let correct=questions.filter((q,i)=>answers[i]===q[2]).length;document.getElementById('score').textContent='응답 '+n+' / 6 · 정답 '+correct+'개'}
+document.getElementById('reset').onclick=()=>{answers={};renderQuiz()};renderQuiz();
+// 브라우저 음성 합성
+const synth=window.speechSynthesis;
+const statusEl=document.getElementById('audioStatus');
+const playBtn=document.getElementById('playAudio'),pauseBtn=document.getElementById('pauseAudio'),stopBtn=document.getElementById('stopAudio');
+const voiceSelect=document.getElementById('audioVoice'),rateSelect=document.getElementById('audioRate');
+let speechToken=0, speaking=false, paused=false, chunks=[], chunkIndex=0, activeUtterance=null;
+function fillVoices(){
+ if(!synth)return;
+ const selected=voiceSelect.value;voiceSelect.innerHTML='<option value="">기본 한국어 음성</option>';
+ synth.getVoices().filter(v=>/^ko(?:-|_)?/i.test(v.lang)).forEach(v=>{let o=document.createElement('option');o.value=v.voiceURI;o.textContent=v.name;voiceSelect.append(o)});
+ if([...voiceSelect.options].some(o=>o.value===selected))voiceSelect.value=selected;
+}
+function stopReading(message='재생 준비'){
+ speechToken++;speaking=false;paused=false;activeUtterance=null;
+ if(synth)synth.cancel();statusEl.textContent=message;pauseBtn.textContent='Ⅱ 일시정지';
+}
+const partSelect=document.getElementById('audioPart');
+let audioParts=[];
+function collectParts(){
+ const panel=document.getElementById('p'+current);
+ audioParts=[];
+ panel.querySelectorAll('.card').forEach(card=>{
+   const headings=[...card.querySelectorAll('h2,h3')];
+   if(!headings.length)return;
+   const first=headings[0];
+   if(headings.length===1){audioParts.push({title:first.textContent.trim(),text:card.innerText});return}
+   headings.forEach((h,i)=>{
+     const range=document.createRange();range.setStartBefore(h);
+     if(headings[i+1])range.setEndBefore(headings[i+1]);else range.setEndAfter(card.lastChild);
+     const frag=range.cloneContents();const box=document.createElement('div');box.append(frag);
+     audioParts.push({title:h.textContent.trim(),text:box.textContent});
+   });
+ });
+ partSelect.innerHTML='<option value="all">현재 화면 전체</option>';
+ audioParts.forEach((p,i)=>{let o=document.createElement('option');o.value=String(i);o.textContent=(i+1)+'. '+p.title;partSelect.append(o)});
+}
+function getChunks(){
+ const panel=document.getElementById('p'+current);
+ let lines;
+ if(partSelect.value==='all')lines=panel.innerText;
+ else lines=audioParts[Number(partSelect.value)]?.text||'';
+ return lines.split(/[\n]+|(?<=[.!?。])\s+/).map(t=>t.trim()).filter(Boolean).flatMap(t=>t.match(/.{1,150}(?:\s|$)|.{1,150}/g)||[t]);
+}
+partSelect.onchange=()=>stopReading('구간 변경 · 재생 준비');
+function speakChunk(token){
+ if(token!==speechToken||!speaking)return;
+ if(chunkIndex>=chunks.length){speaking=false;activeUtterance=null;statusEl.textContent='읽기 완료';return}
+ const u=new SpeechSynthesisUtterance(chunks[chunkIndex]);activeUtterance=u;u.lang='ko-KR';u.rate=Number(rateSelect.value);
+ const v=synth.getVoices().find(v=>v.voiceURI===voiceSelect.value)||synth.getVoices().find(v=>/^ko/i.test(v.lang));if(v)u.voice=v;
+ statusEl.textContent='읽는 중 · '+(chunkIndex+1)+' / '+chunks.length;
+ u.onend=()=>{if(token!==speechToken||!speaking)return;chunkIndex++;speakChunk(token)};
+ u.onerror=e=>{if(token!==speechToken)return;speaking=false;statusEl.textContent='음성 재생 오류 · 기기의 한국어 음성 설정을 확인하세요.'};
+ synth.speak(u);
+}
+playBtn.onclick=()=>{if(!synth||!window.SpeechSynthesisUtterance)return;stopReading();chunks=getChunks();chunkIndex=0;speaking=true;speakChunk(speechToken)};
+pauseBtn.onclick=()=>{if(!synth||!speaking)return;if(paused){synth.resume();paused=false;pauseBtn.textContent='Ⅱ 일시정지';statusEl.textContent='읽는 중 · '+(chunkIndex+1)+' / '+chunks.length}else{synth.pause();paused=true;pauseBtn.textContent='▶ 계속';statusEl.textContent='일시정지'}};
+stopBtn.onclick=()=>stopReading('재생 정지');
+if(!synth||!window.SpeechSynthesisUtterance){[playBtn,pauseBtn,stopBtn].forEach(b=>b.disabled=true);statusEl.textContent='이 브라우저는 음성 합성을 지원하지 않습니다.'}
+else{fillVoices();synth.addEventListener('voiceschanged',fillVoices)}
+const originalShow=show;
+show=function(i){if(i!==current)stopReading('목차 변경 · 재생 준비');originalShow(i);collectParts()};
+collectParts();
+window.addEventListener('pagehide',()=>stopReading());
+show(0);
+</script></body></html>
